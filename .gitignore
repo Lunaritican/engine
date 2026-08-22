@@ -1,0 +1,10 @@
+*.lib
+*.exe
+*.pdb
+*.dbg
+WindowsClient/Win32
+RCCService/Win32
+RCCService/obj
+WindowsClient/obj
+.vs
+Client_2012.sdf

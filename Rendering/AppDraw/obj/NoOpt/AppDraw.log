@@ -1,0 +1,18 @@
+﻿Build started 28-Jan-16 01:09:23.
+     1>Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\AppDraw\AppDraw.vcxproj" on node 4 (Rebuild target(s)).
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /ID:\ROBLOX.P4V\Contrib2\SDL2\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\G3D\png /I..\g3d\include /I.\include /I..\g3d\include\zlib /I..\GfxBase\include /I..\RbxG3D\include /I..\..\app\include /ID:\ROBLOX.P4V\Contrib2\boost_1_55_0\include /I..\..\Log\include /I..\..\App.BulletPhysics /Zi /nologo /W3 /WX- /Od /Oy- /D BOOST_THREAD_BUILD_LIB /D __NEW_GRAPHICS__ /D _VC80_UPGRADE=0x0710 /D _USING_V110_SDK71_ /D _MBCS /Gm- /EHsc /MD /GS /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\NoOpt\\" /Fd"obj\NoOpt\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" Draw.cpp DrawAdorn.cpp HitTest.cpp
+         Draw.cpp
+         DrawAdorn.cpp
+         HitTest.cpp
+         Generating Code...
+       Lib:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\NoOpt\AppDraw.lib" /NOLOGO obj\NoOpt\Draw.obj
+         obj\NoOpt\DrawAdorn.obj
+         obj\NoOpt\HitTest.obj
+         AppDraw.vcxproj -> D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\AppDraw\bin\NoOpt\AppDraw.lib
+     1>Done Building Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\AppDraw\AppDraw.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:01:22.34

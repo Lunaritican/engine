@@ -1,0 +1,167 @@
+﻿Build started 23-Mar-16 17:43:16.
+     1>Project "D:\ROBLOX.P4V\Branches\CI-Copy\Client\QTitanRibbon\src\shared\ribbon\qtnribbon.vcxproj" on node 6 (Build target(s)).
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(346,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+     1>CustomBuild:
+         MOC ..\..\styles\QtnCommonStyle.h
+         MOC ..\..\ribbon\QtnOfficeFrameHelper_win.h
+         MOC ..\..\ribbon\QtnOfficePopupColorButton.h
+         MOC ..\..\ribbon\QtnOfficePopupMenu.h
+         MOC ..\..\ribbon\QtnOfficePopupWindow.h
+         MOC ..\..\styles\QtnOfficeStyle.h
+         MOC ..\..\styles\QtnOfficeStylePrivate.h
+         MOC ..\..\styles\QtnPopupHelpers.h
+         MOC ..\..\ribbon\QtnRibbonBackstageView.h
+         MOC ..\..\ribbon\QtnRibbonBackstageViewPrivate.h
+         MOC ..\..\ribbon\QtnRibbonBar.h
+         MOC ..\..\ribbon\QtnRibbonBarPrivate.h
+         MOC ..\..\ribbon\QtnRibbonButton.h
+         MOC ..\..\ribbon\QtnRibbonGallery.h
+         MOC ..\..\ribbon\QtnRibbonGalleryPrivate.h
+         MOC ..\..\ribbon\QtnRibbonGroup.h
+         MOC ..\..\ribbon\QtnRibbonGroupLayout.h
+         MOC ..\..\ribbon\QtnRibbonGroupPrivate.h
+         MOC ..\..\ribbon\QtnRibbonMainWindow.h
+         MOC ..\..\ribbon\QtnRibbonPage.h
+         MOC ..\..\ribbon\QtnRibbonPrivate.h
+         MOC ..\..\ribbon\QtnRibbonQuickAccessBar.h
+         MOC ..\..\ribbon\QtnRibbonSliderPane.h
+         MOC ..\..\ribbon\QtnRibbonStatusBar.h
+         MOC ..\..\styles\QtnRibbonStyle.h
+         MOC ..\..\styles\QtnRibbonStylePrivate.h
+         MOC ..\..\ribbon\QtnRibbonSystemPopupBar.h
+         MOC ..\..\ribbon\QtnRibbonTabBar.h
+         MOC ..\..\ribbon\QtnRibbonToolTip.h
+         RCC ..\..\ribbon\QtnRibbonResources.qrc
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /ID:\ROBLOX.P4V\Contrib2\Qt\4.8.5\win_VS2012\include\QtCore /ID:\ROBLOX.P4V\Contrib2\Qt\4.8.5\win_VS2012\include\QtGui /ID:\ROBLOX.P4V\Contrib2\Qt\4.8.5\win_VS2012\include /I..\..\..\include /ID:\ROBLOX.P4V\Contrib2\Qt\4.8.5\win_VS2012\include\ActiveQt /Irelease /Zi /nologo /W3 /WX- /O2 /Oy- /D _WINDOWS /D UNICODE /D WIN32 /D QTITAN_LIBRARY /D QT_NO_DEBUG /D QT_GUI_LIB /D QT_CORE_LIB /D QT_THREAD_SUPPORT /D NDEBUG /D _WINDLL /Gm- /MD /GS /fp:precise /Zc:wchar_t- /Zc:forScope /Fo"release\\" /Fd".\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt -Zm200 -w34100 -w34189 ..\..\styles\QtnCommonPaintManager.cpp ..\..\styles\QtnCommonStyle.cpp ..\..\styles\QtnCommonStyle_win.cpp ..\..\ribbon\QtnOfficeFrameHelper_win.cpp ..\..\styles\QtnOfficePaintManager.cpp ..\..\ribbon\QtnOfficePopupColorButton.cpp ..\..\ribbon\QtnOfficePopupMenu.cpp ..\..\ribbon\QtnOfficePopupWindow.cpp ..\..\styles\QtnOfficeStyle.cpp ..\..\styles\QtnPopupHelpers.cpp ..\..\ribbon\QtnRibbonBackstageView.cpp ..\..\ribbon\QtnRibbonBar.cpp ..\..\ribbon\QtnRibbonButton.cpp ..\..\ribbon\QtnRibbonGallery.cpp ..\..\ribbon\QtnRibbonGroup.cpp ..\..\ribbon\QtnRibbonGroupLayout.cpp ..\..\ribbon\QtnRibbonMainWindow.cpp ..\..\ribbon\QtnRibbonPage.cpp ..\..\styles\QtnRibbonPaintManager.cpp ..\..\ribbon\QtnRibbonPrivate.cpp ..\..\ribbon\QtnRibbonQuickAccessBar.cpp ..\..\ribbon\QtnRibbonSliderPane.cpp ..\..\ribbon\QtnRibbonStatusBar.cpp ..\..\styles\QtnRibbonStyle.cpp ..\..\ribbon\QtnRibbonSystemPopupBar.cpp ..\..\ribbon\QtnRibbonTabBar.cpp ..\..\ribbon\QtnRibbonToolTip.cpp ..\..\styles\QtnStyleHelpers.cpp release\moc_QtnCommonStyle.cpp release\moc_QtnOfficeFrameHelper_win.cpp release\moc_QtnOfficePopupColorButton.cpp release\moc_QtnOfficePopupMenu.cpp release\moc_QtnOfficePopupWindow.cpp release\moc_QtnOfficeStyle.cpp release\moc_QtnOfficeStylePrivate.cpp release\moc_QtnPopupHelpers.cpp release\moc_QtnRibbonBackstageView.cpp release\moc_QtnRibbonBackstageViewPrivate.cpp release\moc_QtnRibbonBar.cpp release\moc_QtnRibbonBarPrivate.cpp release\moc_QtnRibbonButton.cpp release\moc_QtnRibbonGallery.cpp release\moc_QtnRibbonGalleryPrivate.cpp release\moc_QtnRibbonGroup.cpp release\moc_QtnRibbonGroupLayout.cpp release\moc_QtnRibbonGroupPrivate.cpp release\moc_QtnRibbonMainWindow.cpp release\moc_QtnRibbonPage.cpp release\moc_QtnRibbonPrivate.cpp release\moc_QtnRibbonQuickAccessBar.cpp release\moc_QtnRibbonSliderPane.cpp release\moc_QtnRibbonStatusBar.cpp release\moc_QtnRibbonStyle.cpp release\moc_QtnRibbonStylePrivate.cpp release\moc_QtnRibbonSystemPopupBar.cpp release\moc_QtnRibbonTabBar.cpp release\moc_QtnRibbonToolTip.cpp release\qrc_QtnRibbonResources.cpp
+         QtnCommonPaintManager.cpp
+         QtnCommonStyle.cpp
+         QtnCommonStyle_win.cpp
+         QtnOfficeFrameHelper_win.cpp
+         QtnOfficePaintManager.cpp
+         QtnOfficePopupColorButton.cpp
+         QtnOfficePopupMenu.cpp
+         QtnOfficePopupWindow.cpp
+         QtnOfficeStyle.cpp
+         QtnPopupHelpers.cpp
+         QtnRibbonBackstageView.cpp
+         QtnRibbonBar.cpp
+         QtnRibbonButton.cpp
+         QtnRibbonGallery.cpp
+         QtnRibbonGroup.cpp
+         QtnRibbonGroupLayout.cpp
+         QtnRibbonMainWindow.cpp
+         QtnRibbonPage.cpp
+         QtnRibbonPaintManager.cpp
+         QtnRibbonPrivate.cpp
+         Generating Code...
+         Compiling...
+         QtnRibbonQuickAccessBar.cpp
+         QtnRibbonSliderPane.cpp
+         QtnRibbonStatusBar.cpp
+         QtnRibbonStyle.cpp
+         QtnRibbonSystemPopupBar.cpp
+         QtnRibbonTabBar.cpp
+         QtnRibbonToolTip.cpp
+         QtnStyleHelpers.cpp
+         moc_QtnCommonStyle.cpp
+         moc_QtnOfficeFrameHelper_win.cpp
+         moc_QtnOfficePopupColorButton.cpp
+         moc_QtnOfficePopupMenu.cpp
+         moc_QtnOfficePopupWindow.cpp
+         moc_QtnOfficeStyle.cpp
+         moc_QtnOfficeStylePrivate.cpp
+         moc_QtnPopupHelpers.cpp
+         moc_QtnRibbonBackstageView.cpp
+         moc_QtnRibbonBackstageViewPrivate.cpp
+         moc_QtnRibbonBar.cpp
+         moc_QtnRibbonBarPrivate.cpp
+         Generating Code...
+         Compiling...
+         moc_QtnRibbonButton.cpp
+         moc_QtnRibbonGallery.cpp
+         moc_QtnRibbonGalleryPrivate.cpp
+         moc_QtnRibbonGroup.cpp
+         moc_QtnRibbonGroupLayout.cpp
+         moc_QtnRibbonGroupPrivate.cpp
+         moc_QtnRibbonMainWindow.cpp
+         moc_QtnRibbonPage.cpp
+         moc_QtnRibbonPrivate.cpp
+         moc_QtnRibbonQuickAccessBar.cpp
+         moc_QtnRibbonSliderPane.cpp
+         moc_QtnRibbonStatusBar.cpp
+         moc_QtnRibbonStyle.cpp
+         moc_QtnRibbonStylePrivate.cpp
+         moc_QtnRibbonSystemPopupBar.cpp
+         moc_QtnRibbonTabBar.cpp
+         moc_QtnRibbonToolTip.cpp
+         qrc_QtnRibbonResources.cpp
+         Generating Code...
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1137,5): warning MSB8012: TargetPath(D:\ROBLOX.P4V\Branches\CI-Copy\Client\QTitanRibbon\src\shared\ribbon\..\..\..\roblox_build\qtnribbon.dll) does not match the Linker's OutputFile property value (D:\ROBLOX.P4V\Branches\CI-Copy\Client\QTitanRibbon\roblox_build\qtnribbon3.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1139,5): warning MSB8012: TargetName(qtnribbon) does not match the Linker's OutputFile property value (qtnribbon3). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\roblox_build\\qtnribbon3.dll" /VERSION:"3.21" /INCREMENTAL:NO /NOLOGO /LIBPATH:D:\ROBLOX.P4V\Contrib2\Qt\4.8.5\win_VS2012\lib user32.lib gdi32.lib shell32.lib QtGui4.lib QtCore4.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"..\..\..\roblox_build\qtnribbon.pdb" /TLBID:1 /DYNAMICBASE /NXCOMPAT /MACHINE:X86 /SAFESEH /DLL release\QtnCommonPaintManager.obj
+         release\QtnCommonStyle.obj
+         release\QtnCommonStyle_win.obj
+         release\QtnOfficeFrameHelper_win.obj
+         release\QtnOfficePaintManager.obj
+         release\QtnOfficePopupColorButton.obj
+         release\QtnOfficePopupMenu.obj
+         release\QtnOfficePopupWindow.obj
+         release\QtnOfficeStyle.obj
+         release\QtnPopupHelpers.obj
+         release\QtnRibbonBackstageView.obj
+         release\QtnRibbonBar.obj
+         release\QtnRibbonButton.obj
+         release\QtnRibbonGallery.obj
+         release\QtnRibbonGroup.obj
+         release\QtnRibbonGroupLayout.obj
+         release\QtnRibbonMainWindow.obj
+         release\QtnRibbonPage.obj
+         release\QtnRibbonPaintManager.obj
+         release\QtnRibbonPrivate.obj
+         release\QtnRibbonQuickAccessBar.obj
+         release\QtnRibbonSliderPane.obj
+         release\QtnRibbonStatusBar.obj
+         release\QtnRibbonStyle.obj
+         release\QtnRibbonSystemPopupBar.obj
+         release\QtnRibbonTabBar.obj
+         release\QtnRibbonToolTip.obj
+         release\QtnStyleHelpers.obj
+         release\moc_QtnCommonStyle.obj
+         release\moc_QtnOfficeFrameHelper_win.obj
+         release\moc_QtnOfficePopupColorButton.obj
+         release\moc_QtnOfficePopupMenu.obj
+         release\moc_QtnOfficePopupWindow.obj
+         release\moc_QtnOfficeStyle.obj
+         release\moc_QtnOfficeStylePrivate.obj
+         release\moc_QtnPopupHelpers.obj
+         release\moc_QtnRibbonBackstageView.obj
+         release\moc_QtnRibbonBackstageViewPrivate.obj
+         release\moc_QtnRibbonBar.obj
+         release\moc_QtnRibbonBarPrivate.obj
+         release\moc_QtnRibbonButton.obj
+         release\moc_QtnRibbonGallery.obj
+         release\moc_QtnRibbonGalleryPrivate.obj
+         release\moc_QtnRibbonGroup.obj
+         release\moc_QtnRibbonGroupLayout.obj
+         release\moc_QtnRibbonGroupPrivate.obj
+         release\moc_QtnRibbonMainWindow.obj
+         release\moc_QtnRibbonPage.obj
+         release\moc_QtnRibbonPrivate.obj
+         release\moc_QtnRibbonQuickAccessBar.obj
+         release\moc_QtnRibbonSliderPane.obj
+         release\moc_QtnRibbonStatusBar.obj
+         release\moc_QtnRibbonStyle.obj
+         release\moc_QtnRibbonStylePrivate.obj
+         release\moc_QtnRibbonSystemPopupBar.obj
+         release\moc_QtnRibbonTabBar.obj
+         release\moc_QtnRibbonToolTip.obj
+         release\qrc_QtnRibbonResources.obj
+            Creating library ..\..\..\roblox_build\\qtnribbon3.lib and object ..\..\..\roblox_build\\qtnribbon3.exp
+         qtnribbon.vcxproj -> D:\ROBLOX.P4V\Branches\CI-Copy\Client\QTitanRibbon\src\shared\ribbon\..\..\..\roblox_build\qtnribbon.dll
+     1>Done Building Project "D:\ROBLOX.P4V\Branches\CI-Copy\Client\QTitanRibbon\src\shared\ribbon\qtnribbon.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:01:13.10

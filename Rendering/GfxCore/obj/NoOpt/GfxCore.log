@@ -1,0 +1,73 @@
+﻿Build started 28-Jan-16 01:09:48.
+     1>Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxCore\GfxCore.vcxproj" on node 4 (Rebuild target(s)).
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /I.\glew /I.\include /ID:\ROBLOX.P4V\Contrib2\boost_1_55_0\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\..\App\Include /I..\..\ClientShared /ID:\ROBLOX.P4V\Contrib2\SDK\Include /I..\..\Log\include /Zi /nologo /W3 /WX- /Od /Oy- /D BOOST_THREAD_BUILD_LIB /D GLEW_STATIC /D WIN32 /D _WINDOWS /D NDEBUG /D _NOOPT /D _USING_V110_SDK71_ /D _MBCS /Gm- /EHsc /MD /GS /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\NoOpt\\" /Fd"obj\NoOpt\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" D3D11\DeviceContextD3D11.cpp D3D11\DeviceD3D11.cpp D3D11\FramebufferD3D11.cpp D3D11\GeometryD3D11.cpp D3D11\ShaderD3D11.cpp D3D11\TextureD3D11.cpp D3D9\DeviceContextD3D9.cpp D3D9\DeviceD3D9.cpp D3D9\FramebufferD3D9.cpp D3D9\GeometryD3D9.cpp D3D9\ShaderD3D9.cpp D3D9\TextureD3D9.cpp Device.cpp DeviceCreate.cpp Framebuffer.cpp Geometry.cpp glew\glew.cpp GL\ContextGLWin32.cpp GL\DeviceContextGL.cpp GL\DeviceGL.cpp GL\FramebufferGL.cpp GL\GeometryGL.cpp GL\ShaderGL.cpp GL\TextureGL.cpp pix.cpp Resource.cpp Shader.cpp States.cpp Texture.cpp
+         DeviceContextD3D11.cpp
+         DeviceD3D11.cpp
+         FramebufferD3D11.cpp
+         GeometryD3D11.cpp
+         ShaderD3D11.cpp
+         TextureD3D11.cpp
+         DeviceContextD3D9.cpp
+         DeviceD3D9.cpp
+         FramebufferD3D9.cpp
+         GeometryD3D9.cpp
+         ShaderD3D9.cpp
+         TextureD3D9.cpp
+         Device.cpp
+         DeviceCreate.cpp
+         Framebuffer.cpp
+         Geometry.cpp
+         glew.cpp
+         ContextGLWin32.cpp
+         DeviceContextGL.cpp
+         DeviceGL.cpp
+         Generating Code...
+         Compiling...
+         FramebufferGL.cpp
+         GeometryGL.cpp
+         ShaderGL.cpp
+         TextureGL.cpp
+         pix.cpp
+         Resource.cpp
+         Shader.cpp
+         States.cpp
+         Texture.cpp
+         Generating Code...
+       Lib:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\NoOpt\GfxCore.lib" /NOLOGO obj\NoOpt\DeviceContextD3D11.obj
+         obj\NoOpt\DeviceD3D11.obj
+         obj\NoOpt\FramebufferD3D11.obj
+         obj\NoOpt\GeometryD3D11.obj
+         obj\NoOpt\ShaderD3D11.obj
+         obj\NoOpt\TextureD3D11.obj
+         obj\NoOpt\DeviceContextD3D9.obj
+         obj\NoOpt\DeviceD3D9.obj
+         obj\NoOpt\FramebufferD3D9.obj
+         obj\NoOpt\GeometryD3D9.obj
+         obj\NoOpt\ShaderD3D9.obj
+         obj\NoOpt\TextureD3D9.obj
+         obj\NoOpt\Device.obj
+         obj\NoOpt\DeviceCreate.obj
+         obj\NoOpt\Framebuffer.obj
+         obj\NoOpt\Geometry.obj
+         obj\NoOpt\glew.obj
+         obj\NoOpt\ContextGLWin32.obj
+         obj\NoOpt\DeviceContextGL.obj
+         obj\NoOpt\DeviceGL.obj
+         obj\NoOpt\FramebufferGL.obj
+         obj\NoOpt\GeometryGL.obj
+         obj\NoOpt\ShaderGL.obj
+         obj\NoOpt\TextureGL.obj
+         obj\NoOpt\pix.obj
+         obj\NoOpt\Resource.obj
+         obj\NoOpt\Shader.obj
+         obj\NoOpt\States.obj
+         obj\NoOpt\Texture.obj
+     1>States.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
+         GfxCore.vcxproj -> D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxCore\bin\NoOpt\GfxCore.lib
+     1>Done Building Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxCore\GfxCore.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:58.58

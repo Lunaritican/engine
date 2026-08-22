@@ -1,0 +1,91 @@
+﻿Build started 28-Jan-16 01:09:35.
+     1>Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxRender\GfxRender.vcxproj" on node 3 (Rebuild target(s)).
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /ID:\ROBLOX.P4V\Contrib2\SDL2\include /I.\include /ID:\ROBLOX.P4V\Contrib2\boost_1_55_0\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\..\App\Include /I..\..\ClientShared /I..\GfxBase\include /I..\GfxCore\include /I..\g3d\include /I..\g3d\zlib /I..\AppDraw\include /I..\RbxG3D\include /ID:\ROBLOX.P4V\Contrib2\SDK\Include /I..\..\Log\include /I..\..\App.BulletPhysics /Zi /nologo /W3 /WX- /Od /Oy- /D BOOST_THREAD_BUILD_LIB /D WIN32 /D _WINDOWS /D NDEBUG /D _NOOPT /D _USING_V110_SDK71_ /D _MBCS /Gm- /EHsc /MD /GS /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Yc"stdafx.h" /Fp"obj\NoOpt\GfxRender.pch" /Fo"obj\NoOpt\\" /Fd"obj\NoOpt\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 stdafx.cpp
+         stdafx.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /ID:\ROBLOX.P4V\Contrib2\SDL2\include /I.\include /ID:\ROBLOX.P4V\Contrib2\boost_1_55_0\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\..\App\Include /I..\..\ClientShared /I..\GfxBase\include /I..\GfxCore\include /I..\g3d\include /I..\g3d\zlib /I..\AppDraw\include /I..\RbxG3D\include /ID:\ROBLOX.P4V\Contrib2\SDK\Include /I..\..\Log\include /I..\..\App.BulletPhysics /Zi /nologo /W3 /WX- /Od /Oy- /D BOOST_THREAD_BUILD_LIB /D WIN32 /D _WINDOWS /D NDEBUG /D _NOOPT /D _USING_V110_SDK71_ /D _MBCS /Gm- /EHsc /MD /GS /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Yu"stdafx.h" /Fp"obj\NoOpt\GfxRender.pch" /Fo"obj\NoOpt\\" /Fd"obj\NoOpt\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 AdornRender.cpp CullableSceneNode.cpp CustomEmitter.cpp Emitter.cpp EnvMap.cpp ExplosionEmitter.cpp FastCluster.cpp GeometryGenerator.cpp GlobalShaderData.cpp Image.cpp LightGrid.cpp LightObject.cpp Material.cpp MaterialGenerator.cpp MegaCluster.cpp ObjectExporter.cpp ParticleEmitter.cpp RenderCamera.cpp RenderNode.cpp RenderQueue.cpp RenderView.cpp SceneManager.cpp SceneUpdater.cpp ScreenSpaceEffect.cpp ShaderManager.cpp Sky.cpp SmoothCluster.cpp SpatialHashedScene.cpp SSAO.cpp SuperCluster.cpp TextureCompositor.cpp TextureManager.cpp TextureRef.cpp TypesetterBitmap.cpp VertexStreamer.cpp VisualEngine.cpp Water.cpp
+         AdornRender.cpp
+         CullableSceneNode.cpp
+         CustomEmitter.cpp
+         Emitter.cpp
+         EnvMap.cpp
+         ExplosionEmitter.cpp
+         FastCluster.cpp
+         GeometryGenerator.cpp
+         GlobalShaderData.cpp
+         Image.cpp
+         LightGrid.cpp
+         LightObject.cpp
+         Material.cpp
+         MaterialGenerator.cpp
+         MegaCluster.cpp
+         ObjectExporter.cpp
+         ParticleEmitter.cpp
+         RenderCamera.cpp
+         RenderNode.cpp
+         RenderQueue.cpp
+         Generating Code...
+         Compiling...
+         RenderView.cpp
+         SceneManager.cpp
+         SceneUpdater.cpp
+         ScreenSpaceEffect.cpp
+         ShaderManager.cpp
+         Sky.cpp
+         SmoothCluster.cpp
+         SpatialHashedScene.cpp
+         SSAO.cpp
+         SuperCluster.cpp
+         TextureCompositor.cpp
+         TextureManager.cpp
+         TextureRef.cpp
+         TypesetterBitmap.cpp
+         VertexStreamer.cpp
+         VisualEngine.cpp
+         Water.cpp
+         Generating Code...
+       Lib:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\NoOpt\GfxRender.lib" /NOLOGO obj\NoOpt\AdornRender.obj
+         obj\NoOpt\CullableSceneNode.obj
+         obj\NoOpt\CustomEmitter.obj
+         obj\NoOpt\Emitter.obj
+         obj\NoOpt\EnvMap.obj
+         obj\NoOpt\ExplosionEmitter.obj
+         obj\NoOpt\FastCluster.obj
+         obj\NoOpt\GeometryGenerator.obj
+         obj\NoOpt\GlobalShaderData.obj
+         obj\NoOpt\Image.obj
+         obj\NoOpt\LightGrid.obj
+         obj\NoOpt\LightObject.obj
+         obj\NoOpt\Material.obj
+         obj\NoOpt\MaterialGenerator.obj
+         obj\NoOpt\MegaCluster.obj
+         obj\NoOpt\ObjectExporter.obj
+         obj\NoOpt\ParticleEmitter.obj
+         obj\NoOpt\RenderCamera.obj
+         obj\NoOpt\RenderNode.obj
+         obj\NoOpt\RenderQueue.obj
+         obj\NoOpt\RenderView.obj
+         obj\NoOpt\SceneManager.obj
+         obj\NoOpt\SceneUpdater.obj
+         obj\NoOpt\ScreenSpaceEffect.obj
+         obj\NoOpt\ShaderManager.obj
+         obj\NoOpt\Sky.obj
+         obj\NoOpt\SmoothCluster.obj
+         obj\NoOpt\SpatialHashedScene.obj
+         obj\NoOpt\SSAO.obj
+         obj\NoOpt\stdafx.obj
+         obj\NoOpt\SuperCluster.obj
+         obj\NoOpt\TextureCompositor.obj
+         obj\NoOpt\TextureManager.obj
+         obj\NoOpt\TextureRef.obj
+         obj\NoOpt\TypesetterBitmap.obj
+         obj\NoOpt\VertexStreamer.obj
+         obj\NoOpt\VisualEngine.obj
+         obj\NoOpt\Water.obj
+         GfxRender.vcxproj -> D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxRender\bin\NoOpt\GfxRender.lib
+     1>Done Building Project "D:\ROBLOX.P4V\Branches\ClientIntegration\Client\Rendering\GfxRender\GfxRender.vcxproj" (Rebuild target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:02:19.31

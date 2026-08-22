@@ -1,0 +1,9 @@
+﻿Build started 8/21/2026 4:16:25 PM.
+     1>Project "C:\Trunk2012\Build\boostlibs\boost.static.vcxproj" on node 2 (Build target(s)).
+     1>Lib:
+         boost.static.vcxproj -> C:\Trunk2012\Build\boostlibs\bin\Release\boost.static\boost.static.lib
+     1>Done Building Project "C:\Trunk2012\Build\boostlibs\boost.static.vcxproj" (Build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.28
