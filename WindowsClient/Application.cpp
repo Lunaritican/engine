@@ -7,6 +7,7 @@
 #include "DumpErrorUploader.h"
 #include "RobloxServicesTools.h"
 #include "FunctionMarshaller.h"
+#include "discord/DiscordPresence.h"
 #include "gui/ProfanityFilter.h"
 #include "util/FileSystem.h"
 #include "util/Http.h"
@@ -25,6 +26,8 @@
 #include "v8datamodel/DebugSettings.h"
 #include "v8datamodel/Game.h"
 #include "v8datamodel/HackDefines.h"
+#include "Network/Players.h"
+#include "Network/Player.h"
 #include "V8Xml/XmlSerializer.h"
 #include "format_string.h"
 #include "VistaTools.h"
@@ -771,6 +774,10 @@ bool Application::Initialize(HWND hWnd, HINSTANCE hInstance)
 	if (startBootstrapperValidationThread)
 		validateBootstrapperVersionThread.reset(new boost::thread(boost::bind(&Application::validateBootstrapperVersion, this)));
 
+	//initialize rpc
+    LunarixRPC::Initialize();
+    LunarixRPC::SetMenuPresence();
+
 	return true;
 }
 
@@ -889,6 +896,7 @@ void Application::AboutToShutdown() {
 // destructor is called.
 void Application::Shutdown()
 {
+	LunarixRPC::Shutdown();
     shutdownVerbs();
 
     if (mainView)
@@ -1082,6 +1090,12 @@ bool Application::ParseArguments(const char* argv)
 // Posts a keyboard/mouse input message.
 void Application::HandleWindowsMessage(UINT uMsg, WPARAM wParam, LPARAM lParam)
 {
+    static DWORD lastRpcTick = 0;
+    DWORD now = GetTickCount();
+    if (now - lastRpcTick > 1000) {
+        LunarixRPC::RunCallbacks();
+        lastRpcTick = now;
+    }
     if (mainView)
         mainView->HandleWindowsMessage(uMsg, wParam, lParam);
     else
@@ -1428,6 +1442,7 @@ void Application::Teleport(const std::string& authenticationUrl,
 						   const std::string& ticket,
 						   const std::string& scriptUrl)
 {
+	LunarixRPC::SetMenuPresence();
     currentDocument->PrepareShutdown();
     mainView->Stop();
     shutdownVerbs();
@@ -1465,6 +1480,7 @@ void Application::InitializeNewGame(HWND hWnd)
 
     if (boost::shared_ptr<RBX::DataModel> datamodel = currentDocument->getGame()->getDataModel())
     {
+		datamodel->gameLoadedSignal.connect(boost::bind(&Application::onGameLoaded, this));
         // Connect our handlers to webview requests from the DM
         if (GuiService* guiService = datamodel->find<GuiService>())
         {
@@ -1499,6 +1515,7 @@ void Application::StartNewGame(HWND hWnd, HttpFuture& scriptResult, bool isTelep
 	if (boost::shared_ptr<RBX::DataModel> datamodel = currentDocument->getGame()->getDataModel())
 	{
 		currentDocument->startedSignal.connect(boost::bind(&Application::onDocumentStarted, this, _1));
+		datamodel->gameLoadedSignal.connect(boost::bind(&Application::onGameLoaded, this));
 		datamodel->submitTask(boost::bind(&Document::Start, currentDocument.get(), scriptResult, launchMode, isTeleport, getVRDeviceName()), DataModelJob::Write);
 
 		if (!isTeleport)
@@ -1577,6 +1594,48 @@ void Application::closeBrowser()
 {
 	if(marshaller)
 		marshaller->Submit(boost::bind(&Application::doCloseBrowser,this));
+}
+
+void Application::onGameLoaded()
+{
+    if (!currentDocument) return;
+    boost::shared_ptr<RBX::Game> game = currentDocument->getGame();
+    if (!game) return;
+    boost::shared_ptr<RBX::DataModel> dm = game->getDataModel();
+    if (!dm) return;
+    int placeId = dm->getPlaceID();
+    std::string playerName = "";
+    if (RBX::Network::Players* players = RBX::ServiceProvider::find<RBX::Network::Players>(dm.get()))
+        if (RBX::Network::Player* player = players->getLocalPlayer())
+            playerName = player->getName();
+    LunarixRPC::SetGamePresence("Loading in...", playerName.c_str());
+    boost::thread(boost::bind(&Application::fetchPlaceNameAndSetPresence, this, placeId, playerName));
+}
+
+void Application::fetchPlaceNameAndSetPresence(int placeId, std::string playerName)
+{
+    try
+    {
+        std::string url = RBX::format("%smarketplace/productinfo?assetId=%d", GetBaseURL().c_str(), placeId);
+        std::string response;
+        RBX::Http(url).get(response);
+        shared_ptr<const RBX::Reflection::ValueTable> json(rbx::make_shared<const RBX::Reflection::ValueTable>());
+        if (RBX::WebParser::parseJSONTable(response, json))
+        {
+            auto it = json->find("Name");
+            if (it != json->end())
+            {
+                std::string name = it->second.get<std::string>();
+                if (!name.empty())
+                {
+                    LunarixRPC::SetGamePresence(name.c_str(), playerName.c_str());
+                    return;
+                }
+            }
+        }
+    }
+    catch (...) {}
+    LunarixRPC::SetGamePresence("a game", playerName.c_str());
 }
 
 void Application::onDocumentStarted(bool isTeleport)

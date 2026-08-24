@@ -1,48 +1,48 @@
-﻿Build started 8/21/2026 4:16:29 PM.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" on node 4 (Build target(s)).
+﻿Build started 8/23/2026 10:00:42 AM.
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" on node 3 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2) on node 1 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 3 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 2 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5) on node 1 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (6) on node 3 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6) on node 3 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7) on node 2 (GetTargetPath target(s)).
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (7) on node 3 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8) on node 1 (GetTargetPath target(s)).
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8) on node 2 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (9) on node 4 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (9) on node 4 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetTargetPath target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:2) on node 1 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetNativeManifest target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5:2) on node 1 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 3 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 2 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:2) on node 1 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (9:2) on node 4 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:2) on node 2 (GetNativeManifest target(s)).
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetNativeManifest target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:2) on node 2 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetNativeManifest target(s)).
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetNativeManifest target(s)).
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (9:2) on node 4 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (6:2) on node 3 (GetNativeManifest target(s)).
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (7:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetNativeManifest target(s)).
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetNativeManifest target(s)).
      1>PreBuildEvent:
          @echo off
          set size=0
@@ -68,47 +68,44 @@
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:3) on node 1 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(345,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (9:3) on node 4 (GetResolvedLinkLibs target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:3) on node 2 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (9:3) on node 4 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 3 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 2 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetResolvedLinkLibs target(s)).
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetResolvedLinkLibs target(s)).
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5:3) on node 1 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetResolvedLinkLibs target(s)).
      5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (6:3) on node 3 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:3) on node 2 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:3) on node 1 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:3) on node 3 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetResolvedLinkLibs target(s)).
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (7:3) on node 3 (GetResolvedLinkLibs target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetResolvedLinkLibs target(s)).
      8>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Lib:
          App.vcxproj -> C:\Trunk2012\Build\App\bin\ReleaseRcc\App.lib
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:4) on node 1 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (9:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:4) on node 1 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (8:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      8>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (6:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (9:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      1>Done Building Project "C:\Trunk2012\Build\App\App.vcxproj" (Build target(s)).
 
 Build succeeded.
 
-Time Elapsed 00:00:03.54
+Time Elapsed 00:00:04.13

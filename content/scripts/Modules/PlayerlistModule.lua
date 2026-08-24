@@ -135,7 +135,10 @@ local SHADOW_SLICE_SIZE = 5
 local SHADOW_SLICE_RECT = Rect.new(SHADOW_SLICE_SIZE+1, SHADOW_SLICE_SIZE+1, SHADOW_SLICE_SIZE*2-1, SHADOW_SLICE_SIZE*2-1)
 
 local ADMINS = {	-- Admins with special icons
-    ['4'] = 'http://www.lunarix.pw/asset/?id=416' -- sukaira.nakamura
+    ['4'] = 'http://www.lunarix.pw/asset/?id=510', -- sukaira.nakamura
+    ['18'] = 'http://www.lunarix.pw/asset/?id=513', -- Kar
+    ['3'] = 'http://www.lunarix.pw/asset/?id=517', -- newuser
+    ['13'] = 'http://www.lunarix.pw/asset/?id=515' -- VandGD (aka MJ of the ORC)
 }
 
 local ABUSES = {

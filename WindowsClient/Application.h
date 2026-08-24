@@ -103,6 +103,9 @@ private:
 
 	void StartNewGame(HWND hWnd, HttpFuture& scriptResult, bool isTeleport);
 
+	void onGameLoaded();
+	void fetchPlaceNameAndSetPresence(int placeId, std::string playerName);
+
 	void initializeLogger();
 	void setWindowFrame();
 	void initializeCrashReporter();
