@@ -8,3 +8,8 @@ RCCService/obj
 WindowsClient/obj
 .vs
 Client_2012.sdf
+*.ipch 
+*.opensdf 
+ipch/ 
+*/obj/ 
+*.tlog 
