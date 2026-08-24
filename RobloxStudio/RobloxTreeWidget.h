@@ -43,7 +43,7 @@ class TreeWidgetDelegate;
 
 struct DepthCompare
 {
-	bool operator() (const RobloxTreeWidgetItem* lhs, const RobloxTreeWidgetItem* rhs);
+    bool operator() (RobloxTreeWidgetItem* lhs, RobloxTreeWidgetItem* rhs) const;
 };
 
 enum ItemRole

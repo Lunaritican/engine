@@ -65,12 +65,11 @@ FASTFLAG(TeamCreateOptimizeRemoteSelection)
 
 LOGGROUP(Explorer)
 
-bool DepthCompare::operator() (const RobloxTreeWidgetItem* lhs, const RobloxTreeWidgetItem* rhs)
+bool DepthCompare::operator() (RobloxTreeWidgetItem* lhs, RobloxTreeWidgetItem* rhs) const
 {
-	if (lhs->getTreeWidgetDepth() == rhs->getTreeWidgetDepth())
-		return lhs < rhs;
-
-	return rhs->getTreeWidgetDepth() < lhs->getTreeWidgetDepth();
+    if (lhs->getTreeWidgetDepth() == rhs->getTreeWidgetDepth())
+        return lhs < rhs;
+    return rhs->getTreeWidgetDepth() < lhs->getTreeWidgetDepth();
 }
 
 //--------------------------------------------------------------------------------------------
