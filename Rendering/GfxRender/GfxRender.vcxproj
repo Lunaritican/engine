@@ -483,7 +483,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AdornRender.h" />
-    <ClCompile Include="VideoTextureSink.h" />
+    <ClInclude Include="VideoTextureSink.h" />
     <ClInclude Include="CullableSceneNode.h" />
     <ClInclude Include="CustomEmitter.h" />
     <ClInclude Include="Emitter.h" />

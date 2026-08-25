@@ -81,6 +81,7 @@ public:
 private:
     FFmpegLoader();
     ~FFmpegLoader();
+	static void createInstance();
     bool loadAll();
     void unloadAll();
     bool available;

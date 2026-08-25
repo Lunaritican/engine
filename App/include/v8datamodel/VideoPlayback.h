@@ -6,10 +6,11 @@
 #include <boost/noncopyable.hpp>
 #include "G3D/Vector2.h"
 #include "GfxBase/TextureProxyBase.h"
+#include "Util/SoundService.h"
 
 namespace RBX {
 
-class SoundService;
+namespace Soundscape { class SoundService; }
 class DynamicTextureSink;
 
 class VideoPlayback : boost::noncopyable
@@ -23,7 +24,7 @@ public:
 		Playback_Ended,
 		Playback_Failed
 	};
-	explicit VideoPlayback(SoundService* soundService);
+	explicit VideoPlayback(Soundscape::SoundService* soundService);
 	~VideoPlayback();
 	bool open(const boost::shared_ptr<const std::string>& bytes);
 	void play();

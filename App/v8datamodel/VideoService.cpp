@@ -23,6 +23,7 @@ namespace {
 
 const int kDefaultMaxConcurrentDecoders = 4;
 const size_t kMaxCachedUrls = 256;
+
 std::string buildApiPath(const std::string& numericId)
 {
 	return "v1/videos/" + numericId;
@@ -78,6 +79,7 @@ bool extractUrlFromJson(const std::string& json, std::string& out)
 {
 	return extractJsonString(json, "location", out) || extractJsonString(json, "url", out);
 }
+
 bool isAllDigits(const std::string& s)
 {
 	if (s.empty())
@@ -228,11 +230,11 @@ VideoRequestRef VideoService::requestVideo(const ContentId& videoId, const Video
 	}
 	HttpRbxApiService* api = ServiceProvider::find<HttpRbxApiService>(this);
 	if (!api) {
-		fallBackToAssetUrl(request);
+		finishWithError(request, "no HttpRbxApiService available");
 		return request;
 	}
 	request->triedApi = true;
-	api->getAsync(buildApiPath(numericId), /*useHttps*/ true, HttpRbxApiService::PRIORITY_DEFAULT, boost::bind(&VideoService::onApiSucceeded, request, _1), boost::bind(&VideoService::onApiFailed, request, _1));
+	api->getAsync(buildApiPath(numericId), /*useHttps*/ true, PRIORITY_DEFAULT, boost::bind(&VideoService::onApiSucceeded, request, _1), boost::bind(&VideoService::onApiFailed, request, _1));
 	return request;
 }
 
@@ -243,7 +245,7 @@ void VideoService::onApiSucceeded(VideoRequestRef request, std::string body)
 	VideoService* self = request->service;
 	std::string url;
 	if (!extractUrlFromJson(body, url)) {
-		self->fallBackToAssetUrl(request);
+		self->finishWithError(request, "API response did not contain a video URL");
 		return;
 	}
 	if (self->urlCache.size() >= kMaxCachedUrls)
@@ -256,64 +258,32 @@ void VideoService::onApiFailed(VideoRequestRef request, std::string error)
 {
 	if (!request || request->isCancelled() || !request->service)
 		return;
-	request->service->fallBackToAssetUrl(request);
-}
-
-void VideoService::fallBackToAssetUrl(const VideoRequestRef& request)
-{
-	if (!request->videoId.isAssetId() && !looksLikeHttpUrl(request->videoId.toString())) {
-		finishWithError(request, "could not resolve VideoId " + request->videoId.toString());
-		return;
-	}
-	ContentProvider* contentProvider = ServiceProvider::find<ContentProvider>(this);
-	if (!contentProvider) {
-		finishWithError(request, "no ContentProvider available");
-		return;
-	}
-	const ContentId id = request->videoId;
-	contentProvider->preloadContentWithCallback(id, ContentProvider::PRIORITY_GUI, boost::bind(&VideoService::onContentFetched, request, id, _1), AsyncHttpQueue::AsyncInline);
+	request->service->finishWithError(request, "API request failed: " + error);
 }
 
 void VideoService::fetchBytes(const VideoRequestRef& request, const std::string& url)
 {
-	ContentProvider* contentProvider = ServiceProvider::find<ContentProvider>(this);
-	if (!contentProvider) {
-		finishWithError(request, "no ContentProvider available");
-		return;
-	}
-	const ContentId id = ContentId(url);
-	contentProvider->preloadContentWithCallback(id, ContentProvider::PRIORITY_GUI, boost::bind(&VideoService::onContentFetched, request, id, _1), AsyncHttpQueue::AsyncInline);
-}
+	try {
+		boost::shared_ptr<std::string> bytes(new std::string());
+		RBX::Http http(url);
+		http.get(*bytes);
 
-void VideoService::onContentFetched(VideoRequestRef request, ContentId contentId, AsyncHttpQueue::RequestResult result)
-{
-	if (!request || request->isCancelled() || !request->service)
-		return;
-	VideoService* self = request->service;
-	if (result != AsyncHttpQueue::Succeeded) {
-		if (request->triedApi) {
-			request->triedApi = false;
-			self->urlCache.erase(request->cacheKey);
-			self->fallBackToAssetUrl(request);
+		if (bytes->empty()) {
+			finishWithError(request, "video asset is empty: " + url);
 			return;
 		}
-		self->finishWithError(request, "could not download video " + contentId.toString());
-		return;
+
+		StandardOut::singleton()->printf(MESSAGE_WARNING,
+			"downloaded %s (%u bytes)", url.c_str(), static_cast<unsigned>(bytes->size()));
+
+		pendingRequests.erase(request.get());
+		VideoRequest::BytesCallback callback = request->onBytes;
+		if (callback)
+			callback(boost::shared_ptr<const std::string>(bytes));
 	}
-	ContentProvider* contentProvider = ServiceProvider::find<ContentProvider>(self);
-	if (!contentProvider) {
-		self->finishWithError(request, "no ContentProvider available");
-		return;
+	catch (RBX::base_exception& e) {
+		finishWithError(request, std::string("could not download video: ") + e.what());
 	}
-	boost::shared_ptr<const std::string> bytes = contentProvider->getContentString(contentId);
-	if (!bytes || bytes->empty()) {
-		self->finishWithError(request, "video asset is empty: " + contentId.toString());
-		return;
-	}
-	self->pendingRequests.erase(request.get());
-	VideoRequest::BytesCallback callback = request->onBytes;
-	if (callback)
-		callback(bytes);
 }
 
 void VideoService::finishWithError(const VideoRequestRef& request, const std::string& reason)

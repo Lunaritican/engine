@@ -8,7 +8,7 @@
 #include "fmod_errors.h"
 
 namespace RBX {
-
+using Soundscape::SoundService;
 namespace {
 
 const FMOD_SOUND_FORMAT kSampleFormat = FMOD_SOUND_FORMAT_PCMFLOAT;

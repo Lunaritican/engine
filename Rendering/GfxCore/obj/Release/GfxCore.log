@@ -1,5 +1,5 @@
-﻿Build started 8/24/2026 4:44:38 AM.
-     1>Project "C:\Trunk2012\Build\Rendering\GfxCore\GfxCore.vcxproj" on node 3 (Build target(s)).
+﻿Build started 8/25/2026 10:21:36 AM.
+     1>Project "C:\Trunk2012\Build\Rendering\GfxCore\GfxCore.vcxproj" on node 4 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>Lib:
          GfxCore.vcxproj -> C:\Trunk2012\Build\Rendering\GfxCore\bin\Release\GfxCore.lib
@@ -7,4 +7,4 @@
 
 Build succeeded.
 
-Time Elapsed 00:00:01.42
+Time Elapsed 00:00:00.47

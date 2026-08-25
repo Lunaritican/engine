@@ -3,6 +3,7 @@
 #include "V8DataModel/VideoFrame.h"
 #include "V8DataModel/VideoService.h"
 #include "V8DataModel/VideoPlayback.h"
+#include "Util/RunStateOwner.h"
 #include "Util/SoundService.h"
 #include "GfxBase/Adorn.h"
 #include "GfxBase/DynamicTextureSink.h"
@@ -33,25 +34,21 @@ static Reflection::EventDesc<VideoFrame, void()> event_Paused(&VideoFrame::pause
 static Reflection::EventDesc<VideoFrame, void()> event_DidLoop(&VideoFrame::didLoopSignal, "DidLoop", Security::None);
 REFLECTION_END();
 
+template<>
+bool StringConverter<VideoFrame::VideoStatus>::convertToValue(const std::string& text, VideoFrame::VideoStatus& value)
+{
+	return Reflection::EnumDesc<VideoFrame::VideoStatus>::singleton().convertToValue(text.c_str(), value);
+}
+
 namespace {
 
 const Vector2 kTexUL(0.0f, 0.0f);
 const Vector2 kTexBR(1.0f, 1.0f);
-bool isAllDigits(const std::string& s)
-{
-	if (s.empty())
-		return false;
-	for (size_t i = 0; i < s.size(); ++i) {
-		if (!isdigit(static_cast<unsigned char>(s[i])))
-			return false;
-	}
-	return true;
-}
 
 } // anonymous namespace
 
 VideoFrame::VideoFrame()
-	: Super("VideoFrame")
+	: Super(sVideoFrame, true)
 	, playing(false)
 	, looped(false)
 	, volume(1.0f)
@@ -70,9 +67,8 @@ VideoFrame::VideoFrame()
 
 VideoFrame::~VideoFrame()
 {
-	if (service) {
+	if (service)
 		service->unregisterFrame(this);
-	}
 	teardown();
 }
 
@@ -98,13 +94,9 @@ void VideoFrame::onServiceProvider(ServiceProvider* oldProvider, ServiceProvider
 
 void VideoFrame::setVideoId(const ContentId& value)
 {
-	ContentId normalised = value;
-	const std::string raw = value.toString();
-	if (isAllDigits(raw))
-		normalised = ContentId("rbxassetid://" + raw);
-	if (videoId == normalised)
+	if (videoId == value)
 		return;
-	videoId = normalised;
+	videoId = value;
 	beginLoad();
 	raisePropertyChanged(prop_VideoId);
 }
@@ -114,12 +106,8 @@ void VideoFrame::setPlaying(bool value)
 	if (playing == value)
 		return;
 	playing = value;
-	if (playback) {
-		if (playing)
-			playback->play();
-		else
-			playback->pause();
-	}
+	if (playback)
+		syncPlaybackToRunState();
 	if (playing && reportedEnded && playback) {
 		playback->seek(0.0);
 		reportedEnded = false;
@@ -163,9 +151,16 @@ void VideoFrame::setTimePosition(double value)
 {
 	if (value < 0.0)
 		value = 0.0;
+	if (timeLength > 0.0 && value > timeLength)
+		value = timeLength;
+
+	reportedEnded = false;
+
 	if (playback) {
 		playback->seek(value);
 		hasPendingSeek = false;
+		if (playing)
+			syncPlaybackToRunState();
 	} else {
 		hasPendingSeek = true;
 		pendingSeek = value;
@@ -194,6 +189,23 @@ void VideoFrame::play()
 void VideoFrame::pause()
 {
 	setPlaying(false);
+}
+
+bool VideoFrame::isInRunMode() const
+{
+	if (RunService* runService = ServiceProvider::find<RunService>(this))
+		return runService->getRunState() == RS_RUNNING;
+	return false;
+}
+
+void VideoFrame::syncPlaybackToRunState()
+{
+	if (!playback)
+		return;
+	if (playing && isInRunMode())
+		playback->play();
+	else
+		playback->pause();
 }
 
 void VideoFrame::setStatusInternal(VideoStatus value)
@@ -243,6 +255,8 @@ void VideoFrame::teardown()
 	reportedLoops = 0;
 	reportedEnded = false;
 	reportedLoaded = false;
+	hasPendingSeek = false;
+	pendingSeek = 0.0;
 }
 
 void VideoFrame::onVideoBytes(const boost::shared_ptr<const std::string>& bytes)
@@ -276,7 +290,7 @@ void VideoFrame::tryStartPlayback()
 	SoundService* soundService = ServiceProvider::find<SoundService>(this);
 	boost::shared_ptr<VideoPlayback> created(new VideoPlayback(soundService));
 	if (!created->open(pendingBytes)) {
-		StandardOut::singleton()->printf(MESSAGE_WARNING, "VideoFrame: could not open video %s: %s", videoId.c_str(), created->failureReason().c_str());
+		StandardOut::singleton()->printf(MESSAGE_WARNING, "could not open video %s: %s", videoId.c_str(), created->failureReason().c_str());
 		service->releaseDecoderSlot();
 		holdsDecoderSlot = false;
 		pendingBytes.reset();
@@ -291,8 +305,7 @@ void VideoFrame::tryStartPlayback()
 		playback->seek(pendingSeek);
 		hasPendingSeek = false;
 	}
-	if (playing)
-		playback->play();
+	syncPlaybackToRunState();
 }
 
 void VideoFrame::advance()
@@ -303,6 +316,7 @@ void VideoFrame::advance()
 	}
 	if (!playback)
 		return;
+
 	const VideoPlayback::PlaybackStatus playbackStatus = playback->status();
 
 	if (playbackStatus == VideoPlayback::Playback_Failed) {
@@ -336,12 +350,13 @@ void VideoFrame::advance()
 		++reportedLoops;
 		didLoopSignal();
 	}
-	if (playbackStatus == VideoPlayback::Playback_Ended && !reportedEnded) {
+	if (playbackStatus == VideoPlayback::Playback_Ended && !looped && !reportedEnded) {
 		reportedEnded = true;
 		if (playing) {
 			playing = false;
 			raisePropertyChanged(prop_Playing);
 		}
+		playback->pause();
 		endedSignal();
 	}
 }
@@ -373,6 +388,7 @@ void VideoFrame::render2d(Adorn* adorn)
 	TextureProxyBaseRef proxy = playback->present(sink.get());
 	if (!proxy)
 		return;
+
 	adorn->setTexture(0, proxy);
 	const Color4 color = Color4(Color3::white(), 1.0f);
 	GuiObject* clippingObject = firstAncestorClipping();
@@ -380,6 +396,7 @@ void VideoFrame::render2d(Adorn* adorn)
 		adorn->rect2d(getRect2D(), kTexUL, kTexBR, color, absoluteRotation);
 	else
 		adorn->rect2d(getRect2D(), kTexUL, kTexBR, color, clippingObject->getClippedRect());
+	adorn->setTexture(0, TextureProxyBaseRef());
 }
 
 } // namespace RBX

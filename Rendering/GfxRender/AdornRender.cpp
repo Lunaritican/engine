@@ -478,6 +478,7 @@ public:
 	}
 	virtual RBX::TextureProxyBaseRef current() const { return sink.currentProxy(); }
 	void releaseResources() { sink.releaseResources(); }
+	rbx::signals::scoped_connection unbindConnection;
 
 private:
 	static RBX::TextureProxyBaseRef makeProxy(const shared_ptr<Texture>& texture)
@@ -485,7 +486,6 @@ private:
 		return RBX::TextureProxyBaseRef(new TextureProxy(TextureRef(texture, TextureRef::Status_Loaded)));
 	}
 	VideoTextureSink sink;
-    rbx::signals::scoped_connection unbindConnection;
 };
 
 } // anonymous namespace

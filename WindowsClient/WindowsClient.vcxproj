@@ -428,12 +428,12 @@ echo placeholder &gt; ..\WindowsClient\$(Platform)\$(Configuration)\boost.pdb
     <PublishDLLDependency Include="..\SDL2\Win\2.0.4\SDL2.dll" />
     <PublishDLLDependency Include="..\SDL2\Win\2.0.4\SDL2.pdb" />
     <PublishDLLDependency Include="..\VMProtect\VMProtectSDK32.dll" />
+    <PublishDLLDependency Include="..\ffmpeg\bin\avcodec-58.dll" />
+    <PublishDLLDependency Include="..\ffmpeg\bin\avformat-58.dll" />
+    <PublishDLLDependency Include="..\ffmpeg\bin\avutil-56.dll" />
+    <PublishDLLDependency Include="..\ffmpeg\bin\swscale-5.dll" />
+    <PublishDLLDependency Include="..\ffmpeg\bin\swresample-3.dll" />
     <PublishDLLDependency Include="..\RbxDebug\bin\Debug\RbxDebug.dll">
-    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avcodec-58.dll" />
-    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avformat-58.dll" />
-    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avutil-56.dll" />
-    <PublishDLLDependency Include="..\Library\ffmpeg\bin\swscale-5.dll" />
-    <PublishDLLDependency Include="..\Library\ffmpeg\bin\swresample-3.dll" />
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='NoOpt|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
     </PublishDLLDependency>

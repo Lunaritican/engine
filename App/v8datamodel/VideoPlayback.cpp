@@ -9,7 +9,7 @@
 #include "gfxvideo/VideoDecoder.h"
 
 namespace RBX {
-
+using Soundscape::SoundService;
 namespace {
 
 const size_t kPoolBuffers = 5;

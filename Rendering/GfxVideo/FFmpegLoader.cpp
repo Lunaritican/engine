@@ -22,11 +22,6 @@ FFmpegLoader::LogSink gLogSink = 0;
 boost::once_flag gOnce = BOOST_ONCE_INIT;
 FFmpegLoader* gInstance = 0;
 
-void createInstance()
-{
-    gInstance = new FFmpegLoader();
-}
-
 std::string libraryFileName(const char* stem, int major)
 {
     char buf[64];
@@ -132,6 +127,11 @@ FFmpegLoader& FFmpegLoader::singleton()
 {
     boost::call_once(gOnce, &createInstance);
     return *gInstance;
+}
+
+void FFmpegLoader::createInstance()
+{
+    gInstance = new FFmpegLoader();
 }
 
 void FFmpegLoader::setLogSink(LogSink sink)

@@ -4,9 +4,10 @@
 #include "Util/ContentId.h"
 #include "GfxBase/TextureProxyBase.h"
 #include <boost/shared_ptr.hpp>
+#include "Util/SoundService.h"
 
 namespace RBX {
-
+using Soundscape::SoundService;
 extern const char* const sVideoFrame;
 
 class DynamicTextureSink;
@@ -64,6 +65,8 @@ private:
 	void teardown();
 	void setStatusInternal(VideoStatus value);
 	float effectiveVolume() const;
+	bool isInRunMode() const;
+	void syncPlaybackToRunState();
 	void tryStartPlayback();
 	void onVideoBytes(const boost::shared_ptr<const std::string>& bytes);
 	void onVideoError(const std::string& reason);

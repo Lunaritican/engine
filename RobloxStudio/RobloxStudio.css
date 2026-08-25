@@ -1,76 +1,68 @@
 QAbstractItemView
 {
-    border: 1px solid #C4C4C4;
+    border: 1px solid #3A3A3A;
     selection-color: white;
     selection-background-color: transparent;
-    alternate-background-color: #F9F9F9;
+    alternate-background-color: #2B2B2B;
+    background: #232323;
+    color: #E0E0E0;
 }
-
 QAbstractItemView::item 
 {
     border: 1px solid transparent;
 }
-
 QAbstractItemView::item:hover 
 {
-    border: 1px solid #BFCDE4;
-    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #E7EFFD, stop: 1 #CBDAF1);
+    border: 1px solid #4A5A78;
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #33465F, stop: 1 #263447);
 }
-
 QAbstractItemView::item:selected 
 {
-    border: 1px solid #567DBC;
+    border: 1px solid #5C86C4;
 }
-
 QAbstractItemView::item:selected:active
 {
-    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6EA1F1, stop: 1 #567DBC);
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #4C7CD1, stop: 1 #365688);
 }
-
 QAbstractItemView::item:selected:!active 
 {
-    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6B9BE8, stop: 1 #577FBF);
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #3F6FBF, stop: 1 #2F5182);
 }
-
 QComboBox QAbstractItemView
 {
-    selection-background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6EA1F1, stop: 1 #567DBC);
+    selection-background-color: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #4C7CD1, stop: 1 #365688);
 }
-
 /* Setting the TabBar's left and right arrow's background color explicitly because the Qt default is transparent
    which looks incorrect when overlapping tabs. */
 QTabBar QToolButton
 {
-    background: #EEEEEE;
+    background: #2A2A2A;
 }
-
 QTabBar
 {
-    background: #C4C4C4;
+    background: #1C1C1C;
 }
-
 QDockWidget::title
 {
-   background: #D0D0D0;
+   background: #262626;
    text-align: center;
+   color: #E0E0E0;
 }
-
 QTabBar::tab {
-    background: #F2F2F2;
-    border: 1px solid #C4C4C4;
+    background: #262626;
+    border: 1px solid #3A3A3A;
     min-width: 8ex;
     padding: 1px;
     padding-left: 6px;
     padding-right: 8px;
+    color: #C8C8C8;
 }
-
 QTabBar::tab:selected, QTabBar::tab:hover {
-    background: #F5F5F5;
-    border: 1px solid #C4C4C4;
+    background: #2E2E2E;
+    border: 1px solid #3A3A3A;
 }
-
 QTabBar::tab:selected {
-    background: #FFFFFF;
-    border: 1px solid #FFFFFF;
+    background: #383838;
+    border: 1px solid #383838;
+    color: #FFFFFF;
 }
-

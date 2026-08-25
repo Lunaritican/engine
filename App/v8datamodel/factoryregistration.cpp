@@ -220,7 +220,8 @@
 #include "v8datamodel/NumberRange.h"
 #include "v8datamodel/ColorSequence.h"
 
-
+#include "V8DataModel/VideoFrame.h"
+#include "V8DataModel/VideoService.h"
 
 using namespace RBX;
 
@@ -568,6 +569,9 @@ RBX_REGISTER_CLASS(Soundscape::SoundChannel);
 RBX_REGISTER_CLASS(GamepadService);
 RBX_REGISTER_CLASS(LuaSourceContainer);
 RBX_REGISTER_CLASS(HapticService);
+//video frames
+RBX_REGISTER_CLASS(VideoFrame);
+RBX_REGISTER_CLASS(VideoService);
 
 // Xbox
 #if defined(RBX_PLATFORM_DURANGO)
@@ -722,6 +726,7 @@ RBX_REGISTER_ENUM(Pose::PoseEasingStyle);
 RBX_REGISTER_ENUM(Pose::PoseEasingDirection);
 RBX_REGISTER_ENUM(HapticService::VibrationMotor);
 RBX_REGISTER_ENUM(UserInputService::UserCFrame);
+RBX_REGISTER_ENUM(VideoFrame::VideoStatus);
 
 #if defined(RBX_PLATFORM_DURANGO)
 RBX_REGISTER_ENUM(XboxKeyBoardType)
