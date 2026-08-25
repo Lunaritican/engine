@@ -24,6 +24,10 @@
 
 #include "rbx/Profiler.h"
 
+#include "VideoTextureSink.h"
+#include "GfxBase/DynamicTextureSink.h"
+#include <boost/bind.hpp>
+
 #ifdef _WIN32
 #define alloca _alloca
 #endif
@@ -456,6 +460,43 @@ Vector2 AdornRender::get2DStringBounds(const std::string& s, float size, Text::F
         return Vector2::zero();
     
     return typesetter->measure(s, size, availableSpace, NULL);
+}
+
+namespace {
+
+class AdornDynamicTextureSink : public RBX::DynamicTextureSink
+{
+public:
+	AdornDynamicTextureSink(Device* device, int width, int height) : sink(device, width, height, &AdornDynamicTextureSink::makeProxy)
+	{
+	}
+	virtual int width() const { return sink.width(); }
+	virtual int height() const { return sink.height(); }
+	virtual RBX::TextureProxyBaseRef update(const void* data, unsigned int size, int stride)
+	{
+		return sink.present(data, size, stride);
+	}
+	virtual RBX::TextureProxyBaseRef current() const { return sink.currentProxy(); }
+	void releaseResources() { sink.releaseResources(); }
+
+private:
+	static RBX::TextureProxyBaseRef makeProxy(const shared_ptr<Texture>& texture)
+	{
+		return RBX::TextureProxyBaseRef(new TextureProxy(TextureRef(texture, TextureRef::Status_Loaded)));
+	}
+	VideoTextureSink sink;
+    rbx::signals::scoped_connection unbindConnection;
+};
+
+} // anonymous namespace
+
+shared_ptr<RBX::DynamicTextureSink> AdornRender::createDynamicTextureSink(int width, int height)
+{
+	if (width <= 0 || height <= 0 || !visualEngine)
+		return shared_ptr<RBX::DynamicTextureSink>();
+	shared_ptr<AdornDynamicTextureSink> result(new AdornDynamicTextureSink(visualEngine->getDevice(), width, height));
+	result->unbindConnection = unbindResourcesSignal.connect(boost::bind(&AdornDynamicTextureSink::releaseResources, result.get()));
+	return result;
 }
 
 TextureProxyBaseRef AdornRender::createTextureProxy(const ContentId& id, bool& waiting, bool bBlocking, const std::string& context)

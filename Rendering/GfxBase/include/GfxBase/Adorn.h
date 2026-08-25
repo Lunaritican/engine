@@ -4,6 +4,7 @@
 
 #include "GfxBase/Type.h"
 #include "GfxBase/TextureProxyBase.h"
+#include "GfxBase/DynamicTextureSink.h"
 #include "Util/Extents.h"
 #include "Util/G3DCore.h"
 #include "Util/ContentId.h"
@@ -56,6 +57,11 @@ public:
 
 	virtual TextureProxyBaseRef createTextureProxy(const ContentId& id,
 		bool& waiting, bool bBlocking = false, const std::string& context = "") = 0;
+
+	virtual shared_ptr<DynamicTextureSink> createDynamicTextureSink(int width, int height)
+	{
+		return shared_ptr<DynamicTextureSink>();
+	}
 
 	// Listen to this signal if you need a hint about when to release your
 	// TextureProxys.

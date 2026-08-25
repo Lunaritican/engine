@@ -3617,6 +3617,15 @@
     </Item>
     <Item class="ReflectionMetadataClass">
       <Properties>
+        <string name="Name">VideoFrame</string>
+        <string name="summary">A GUI object that plays video content</string>
+        <string name="ExplorerOrder">15</string>
+        <string name="ExplorerImageIndex">60</string>
+        <string name="PreferredParent">StarterGui</string>
+      </Properties>
+    </Item>
+    <Item class="ReflectionMetadataClass">
+      <Properties>
         <string name="Name">ScrollingFrame</string>
         <string name="summary">A container object used to layout other GUI objects, and allows for scrolling.</string>
         <string name="ExplorerOrder">15</string>

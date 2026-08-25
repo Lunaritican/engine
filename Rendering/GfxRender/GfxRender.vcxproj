@@ -36,6 +36,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AdornRender.cpp" />
+    <ClCompile Include="VideoTextureSink.cpp" />
     <ClCompile Include="CullableSceneNode.cpp" />
     <ClCompile Include="CustomEmitter.cpp" />
     <ClCompile Include="Emitter.cpp" />
@@ -482,6 +483,7 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="AdornRender.h" />
+    <ClCompile Include="VideoTextureSink.h" />
     <ClInclude Include="CullableSceneNode.h" />
     <ClInclude Include="CustomEmitter.h" />
     <ClInclude Include="Emitter.h" />

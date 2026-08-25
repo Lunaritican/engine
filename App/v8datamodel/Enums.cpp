@@ -6,6 +6,7 @@
 #include "V8DataModel/PyramidInstance.h"
 #include "V8DataModel/Handles.h"
 #include "V8DataModel/GuiObject.h"
+#include "V8DataModel/VideoFrame.h"
 #include "Reflection/EnumConverter.h"
 
 namespace RBX {
@@ -82,6 +83,18 @@ EnumDesc<RBX::GuiObject::ImageScale>::EnumDesc()
 {
 	addPair(RBX::GuiObject::SCALE_STRETCH, "Stretch");
 	addPair(RBX::GuiObject::SCALE_SLICED, "Slice");
+}
+
+template<>
+EnumDesc<RBX::VideoFrame::VideoStatus>::EnumDesc()
+:EnumDescriptor("VideoStatus")
+{
+	addPair(RBX::VideoFrame::VIDEO_IDLE, "Idle");
+	addPair(RBX::VideoFrame::VIDEO_RESOLVING, "Resolving");
+	addPair(RBX::VideoFrame::VIDEO_LOADING, "Loading");
+	addPair(RBX::VideoFrame::VIDEO_READY, "Ready");
+	addPair(RBX::VideoFrame::VIDEO_NO_CODEC, "NoCodec");
+	addPair(RBX::VideoFrame::VIDEO_FAILED, "Failed");
 }
 }//namespace Reflection
 }//namespace RBX

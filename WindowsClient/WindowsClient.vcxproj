@@ -81,7 +81,7 @@
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
     <ClCompile>
       <Optimization>Disabled</Optimization>
-      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\TBB_4_1\include;..\Rendering\GfxBase\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\TBB_4_1\include;..\Rendering\GfxBase\include;..\Rendering\GfxVideo\include;..\Rendering\GfxVideo\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PreprocessorDefinitions>BOOST_THREAD_BUILD_LIB;WIN32;_DEBUG;_WINDOWS;_SECURE_SCL=0;WINVER=0x0501;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <MinimalRebuild>true</MinimalRebuild>
       <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
@@ -114,7 +114,7 @@
     <ClCompile>
       <Optimization>MaxSpeed</Optimization>
       <IntrinsicFunctions>true</IntrinsicFunctions>
-      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\Rendering\GfxBase\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;discord;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\Rendering\GfxBase\include;..\Rendering\GfxVideo\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;discord;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PreprocessorDefinitions>BOOST_THREAD_BUILD_LIB;WIN32;NDEBUG;_WINDOWS;_SECURE_SCL=0;WINVER=0x0501;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <PrecompiledHeader>Use</PrecompiledHeader>
@@ -177,7 +177,7 @@ echo placeholder &gt; ..\WindowsClient\$(Platform)\$(Configuration)\boost.pdb
       <Optimization>Disabled</Optimization>
       <IntrinsicFunctions>false</IntrinsicFunctions>
       <WholeProgramOptimization>false</WholeProgramOptimization>
-      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\TBB_4_1\include;..\Rendering\GfxBase\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\ClientBase;$(CONTRIB_PATH)\boost_1_56_0\include;$(CONTRIB_PATH)\SDL2.0.4\include;..\Win;..\App.BulletPhysics;..\App\include;..\Base\include;..\Network\include;..\Log\include;..\TBB_4_1\include;..\Rendering\GfxBase\include;..\Rendering\GfxVideo\include;..\Rendering\g3d\include;..\Rendering\RbxG3D\include;$(CONTRIB_PATH)\DSBaseClasses\Sources;$(CONTRIB_PATH)\SDK\Include;..\ClientShared;..\Rendering\AppDraw\include;$(CONTRIB_PATH)\VMProtectWin_2.13;..\fmod\include;.;..\Rendering\GfxCore\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <PreprocessorDefinitions>BOOST_THREAD_BUILD_LIB;WIN32;NDEBUG;_WINDOWS;_SECURE_SCL=0;_NOOPT;WINVER=0x0501;_WIN32_WINNT=0x0501;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
       <FloatingPointModel>Fast</FloatingPointModel>
@@ -429,6 +429,11 @@ echo placeholder &gt; ..\WindowsClient\$(Platform)\$(Configuration)\boost.pdb
     <PublishDLLDependency Include="..\SDL2\Win\2.0.4\SDL2.pdb" />
     <PublishDLLDependency Include="..\VMProtect\VMProtectSDK32.dll" />
     <PublishDLLDependency Include="..\RbxDebug\bin\Debug\RbxDebug.dll">
+    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avcodec-58.dll" />
+    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avformat-58.dll" />
+    <PublishDLLDependency Include="..\Library\ffmpeg\bin\avutil-56.dll" />
+    <PublishDLLDependency Include="..\Library\ffmpeg\bin\swscale-5.dll" />
+    <PublishDLLDependency Include="..\Library\ffmpeg\bin\swresample-3.dll" />
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='NoOpt|Win32'">true</ExcludedFromBuild>
       <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">true</ExcludedFromBuild>
     </PublishDLLDependency>
@@ -485,6 +490,9 @@ echo placeholder &gt; ..\WindowsClient\$(Platform)\$(Configuration)\boost.pdb
     </ProjectReference>
     <ProjectReference Include="..\Rendering\GfxRender\GfxRender.vcxproj">
       <Project>{9b7cce5d-2877-4321-8910-3c8e3936f62f}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\Rendering\GfxVideo\GfxVideo.vcxproj">
+      <Project>{6b1e9a24-3d57-4c8e-9f02-7a5d14b8c3e1}</Project>
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>

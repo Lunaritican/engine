@@ -59,6 +59,7 @@ public:
     TextureProxyBaseRef createTextureProxy(const ContentId& id, bool& waiting, bool bBlocking = false, const std::string& context = "");
 
     virtual void setTexture(int id, const RBX::TextureProxyBaseRef& t);
+    virtual shared_ptr<RBX::DynamicTextureSink> createDynamicTextureSink(int width, int height);
     virtual Rect2D getTextureSize(const TextureProxyBaseRef& texture) const;
 
     virtual void rect2dImpl(const Vector2& x0y0, const Vector2& x1y0, const Vector2& x0y1, const Vector2& x1y1, const Vector2& tex0, const Vector2& tex1, const Color4 & color);

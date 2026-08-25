@@ -143,6 +143,9 @@
     <ClCompile Include="TextureAtlas.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="VideoTextureSink.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClCompile Include="freetype\src\base\ftbbox.c">
       <Filter>Freetype\Source Files\FT_MODULES</Filter>
     </ClCompile>
@@ -386,6 +389,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="TextureAtlas.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VideoTextureSink.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="freetype\include\ft2build.h">
