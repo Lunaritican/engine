@@ -9,14 +9,17 @@
 #include "V8Tree/Instance.h"
 #include "rbx/Debug.h"
 #include <boost/bind.hpp>
+#include <boost/thread.hpp>
 
 namespace RBX {
-
 const char* const sVideoService = "VideoService";
 REFLECTION_BEGIN();
-static Reflection::PropDescriptor<VideoService, bool> prop_Muted("Muted", category_Data, &VideoService::getMuted, &VideoService::setMuted);
-static Reflection::PropDescriptor<VideoService, bool> prop_CodecAvailable("CodecAvailable", category_Data, &VideoService::getCodecAvailable, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
-static Reflection::PropDescriptor<VideoService, std::string> prop_CodecStatusMessage("CodecStatusMessage", category_Data, &VideoService::getCodecStatusMessage, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
+static Reflection::PropDescriptor<VideoService, bool>
+    prop_Muted("Muted", category_Data, &VideoService::getMuted, &VideoService::setMuted);
+static Reflection::PropDescriptor<VideoService, bool>
+    prop_CodecAvailable("CodecAvailable", category_Data, &VideoService::getCodecAvailable, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
+static Reflection::PropDescriptor<VideoService, std::string>
+    prop_CodecStatusMessage("CodecStatusMessage", category_Data, &VideoService::getCodecStatusMessage, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
 REFLECTION_END();
 
 namespace {
@@ -120,14 +123,11 @@ VideoRequest::VideoRequest(VideoService* service, const ContentId& videoId, cons
 void VideoRequest::cancel()
 {
 	cancelled = true;
-	onBytes = BytesCallback();
-	onError = ErrorCallback();
+	onBytes   = BytesCallback();
+	onError   = ErrorCallback();
 }
 
-VideoService::VideoService()
-	: activeDecoders(0)
-	, maxConcurrentDecoders(kDefaultMaxConcurrentDecoders)
-	, muted(false)
+VideoService::VideoService() : activeDecoders(0), maxConcurrentDecoders(kDefaultMaxConcurrentDecoders), muted(false)
 {
 	setName(sVideoService);
 	Video::setFFmpegLogSink(&ffmpegLogSink);
@@ -157,6 +157,28 @@ void VideoService::unregisterFrame(VideoFrame* frame)
 
 void VideoService::onHeartbeat(const Heartbeat& event)
 {
+	{
+		std::vector<PendingResult> results;
+		{
+			boost::mutex::scoped_lock lock(pendingResultsMutex);
+			results.swap(pendingResults);
+		}
+		for (size_t i = 0; i < results.size(); ++i) {
+			PendingResult& r = results[i];
+			if (r.request->isCancelled())
+				continue;
+			pendingRequests.erase(r.request.get());
+			if (!r.error.empty()) {
+				VideoRequest::ErrorCallback cb = r.request->onError;
+				if (cb)
+					cb(r.error);
+			} else {
+				VideoRequest::BytesCallback cb = r.request->onBytes;
+				if (cb)
+					cb(r.bytes);
+			}
+		}
+	}
 	std::vector<VideoFrame*> snapshot(frames.begin(), frames.end());
 	for (size_t i = 0; i < snapshot.size(); ++i) {
 		VideoFrame* frame = snapshot[i];
@@ -225,27 +247,24 @@ VideoRequestRef VideoService::requestVideo(const ContentId& videoId, const Video
 	else if (isAllDigits(raw))
 		numericId = raw;
 	if (numericId.empty() || !isAllDigits(numericId)) {
-		finishWithError(request, "VideoId is not a video id or a URL: " + raw);
 		return request;
 	}
 	HttpRbxApiService* api = ServiceProvider::find<HttpRbxApiService>(this);
 	if (!api) {
-		finishWithError(request, "no HttpRbxApiService available");
 		return request;
 	}
 	request->triedApi = true;
-	api->getAsync(buildApiPath(numericId), /*useHttps*/ true, PRIORITY_DEFAULT, boost::bind(&VideoService::onApiSucceeded, request, _1), boost::bind(&VideoService::onApiFailed, request, _1));
+	api->getAsync(buildApiPath(numericId), /*useHttps*/ true, PRIORITY_DEFAULT, boost::bind(&VideoService::onApiSucceeded, request, _1), boost::bind(&VideoService::onApiFailed,    request, _1));
 	return request;
 }
 
-void VideoService::onApiSucceeded(VideoRequestRef request, std::string body)
+/*static*/ void VideoService::onApiSucceeded(VideoRequestRef request, std::string body)
 {
 	if (!request || request->isCancelled() || !request->service)
 		return;
 	VideoService* self = request->service;
 	std::string url;
 	if (!extractUrlFromJson(body, url)) {
-		self->finishWithError(request, "API response did not contain a video URL");
 		return;
 	}
 	if (self->urlCache.size() >= kMaxCachedUrls)
@@ -254,36 +273,39 @@ void VideoService::onApiSucceeded(VideoRequestRef request, std::string body)
 	self->fetchBytes(request, url);
 }
 
-void VideoService::onApiFailed(VideoRequestRef request, std::string error)
+/*static*/ void VideoService::onApiFailed(VideoRequestRef request, std::string error)
 {
 	if (!request || request->isCancelled() || !request->service)
 		return;
-	request->service->finishWithError(request, "API request failed: " + error);
 }
 
 void VideoService::fetchBytes(const VideoRequestRef& request, const std::string& url)
 {
-	try {
+	boost::thread([request, url, this]() mutable {
 		boost::shared_ptr<std::string> bytes(new std::string());
-		RBX::Http http(url);
-		http.get(*bytes);
-
-		if (bytes->empty()) {
-			finishWithError(request, "video asset is empty: " + url);
+		try {
+			RBX::Http http(url);
+			http.get(*bytes);
+		} catch (RBX::base_exception& e) {
 			return;
 		}
+		if (bytes->empty()) {
+			return;
+		}
+		scheduleBytes(request, boost::shared_ptr<const std::string>(bytes));
+	}).detach();
+}
 
-		StandardOut::singleton()->printf(MESSAGE_WARNING,
-			"downloaded %s (%u bytes)", url.c_str(), static_cast<unsigned>(bytes->size()));
+void VideoService::scheduleBytes(const VideoRequestRef& request, const boost::shared_ptr<const std::string>& bytes)
+{
+	boost::mutex::scoped_lock lock(pendingResultsMutex);
+	pendingResults.push_back(PendingResult(request, bytes, std::string()));
+}
 
-		pendingRequests.erase(request.get());
-		VideoRequest::BytesCallback callback = request->onBytes;
-		if (callback)
-			callback(boost::shared_ptr<const std::string>(bytes));
-	}
-	catch (RBX::base_exception& e) {
-		finishWithError(request, std::string("could not download video: ") + e.what());
-	}
+void VideoService::scheduleError(const VideoRequestRef& request, const std::string& reason)
+{
+	boost::mutex::scoped_lock lock(pendingResultsMutex);
+	pendingResults.push_back(PendingResult(request, boost::shared_ptr<const std::string>(), reason));
 }
 
 void VideoService::finishWithError(const VideoRequestRef& request, const std::string& reason)

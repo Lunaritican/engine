@@ -6,6 +6,8 @@
 #include <vector>
 #include <boost/shared_ptr.hpp>
 #include <boost/function.hpp>
+#include <boost/thread/mutex.hpp>
+#include <boost/thread.hpp>
 #include "V8Tree/Service.h"
 #include "Util/HeartbeatInstance.h"
 #include "Util/ContentId.h"
@@ -39,11 +41,7 @@ private:
 };
 
 typedef boost::shared_ptr<VideoRequest> VideoRequestRef;
-
-class VideoService
-	: public DescribedNonCreatable<VideoService, Instance, sVideoService, Reflection::ClassDescriptor::RUNTIME_LOCAL>
-	, public Service
-	, public HeartbeatInstance
+class VideoService : public DescribedNonCreatable<VideoService, Instance, sVideoService, Reflection::ClassDescriptor::RUNTIME_LOCAL>, public Service, public HeartbeatInstance
 {
 private:
 	typedef DescribedNonCreatable<VideoService, Instance, sVideoService, Reflection::ClassDescriptor::RUNTIME_LOCAL> Super;
@@ -69,15 +67,25 @@ public:
 	std::string getCodecStatusMessage() const;
 
 private:
+	struct PendingResult {
+		VideoRequestRef request;
+		boost::shared_ptr<const std::string> bytes;
+		std::string error;
+		PendingResult(const VideoRequestRef& req, const boost::shared_ptr<const std::string>& b, const std::string& e) : request(req), bytes(b), error(e) {}
+	};
 	static void onApiSucceeded(VideoRequestRef request, std::string body);
 	static void onApiFailed(VideoRequestRef request, std::string error);
 	static void onContentFetched(VideoRequestRef request, ContentId contentId, AsyncHttpQueue::RequestResult result);
 	void fetchBytes(const VideoRequestRef& request, const std::string& url);
 	void fallBackToAssetUrl(const VideoRequestRef& request);
 	void finishWithError(const VideoRequestRef& request, const std::string& reason);
+	void scheduleBytes(const VideoRequestRef& request, const boost::shared_ptr<const std::string>& bytes);
+	void scheduleError(const VideoRequestRef& request, const std::string& reason);
 	std::set<VideoFrame*> frames;
 	std::map<std::string, std::string> urlCache;
 	std::set<VideoRequest*> pendingRequests;
+	std::vector<PendingResult> pendingResults;
+	boost::mutex pendingResultsMutex;
 	int activeDecoders;
 	int maxConcurrentDecoders;
 	bool muted;

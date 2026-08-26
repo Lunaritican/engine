@@ -1,13 +1,8 @@
-﻿Build started 8/25/2026 3:14:15 AM.
-     1>Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" on node 4 (Build target(s)).
+﻿Build started 8/26/2026 11:48:00 AM.
+     1>Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" on node 5 (Rebuild target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Lib:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\AppDraw.lib" /NOLOGO obj\Release\Draw.obj
-         obj\Release\DrawAdorn.obj
-         obj\Release\HitTest.obj
-         AppDraw.vcxproj -> C:\Trunk2012\Build\Rendering\AppDraw\bin\Release\AppDraw.lib
-     1>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (Build target(s)).
+     1>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (Rebuild target(s)) -- FAILED.
 
-Build succeeded.
+Build FAILED.
 
-Time Elapsed 00:00:00.68
+Time Elapsed 00:00:00.02

@@ -16,22 +16,36 @@
 namespace RBX {
 
 const char* const sVideoFrame = "VideoFrame";
+
 REFLECTION_BEGIN();
-static Reflection::PropDescriptor<VideoFrame, ContentId> prop_VideoId("VideoId", category_Data, &VideoFrame::getVideoId, &VideoFrame::setVideoId);
-static Reflection::PropDescriptor<VideoFrame, bool> prop_Playing("Playing", category_Data, &VideoFrame::getPlaying, &VideoFrame::setPlaying);
-static Reflection::PropDescriptor<VideoFrame, bool> prop_Looped("Looped", category_Data, &VideoFrame::getLooped, &VideoFrame::setLooped);
-static Reflection::PropDescriptor<VideoFrame, float> prop_Volume("Volume", category_Data, &VideoFrame::getVolume, &VideoFrame::setVolume);
-static Reflection::PropDescriptor<VideoFrame, double> prop_TimePosition("TimePosition", category_Data, &VideoFrame::getTimePosition, &VideoFrame::setTimePosition);
-static Reflection::PropDescriptor<VideoFrame, double> prop_TimeLength("TimeLength", category_Data, &VideoFrame::getTimeLength, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
-static Reflection::PropDescriptor<VideoFrame, Vector2> prop_Resolution("Resolution", category_Data, &VideoFrame::getResolution, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
-static Reflection::EnumPropDescriptor<VideoFrame, VideoFrame::VideoStatus> prop_Status("Status", category_Data, &VideoFrame::getStatus, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
-static Reflection::BoundFuncDesc<VideoFrame, void()> func_Play(&VideoFrame::play, "Play", Security::None);
-static Reflection::BoundFuncDesc<VideoFrame, void()> func_Pause(&VideoFrame::pause, "Pause", Security::None);
-static Reflection::EventDesc<VideoFrame, void()> event_Loaded(&VideoFrame::loadedSignal, "Loaded", Security::None);
-static Reflection::EventDesc<VideoFrame, void()> event_Ended(&VideoFrame::endedSignal, "Ended", Security::None);
-static Reflection::EventDesc<VideoFrame, void()> event_Played(&VideoFrame::playedSignal, "Played", Security::None);
-static Reflection::EventDesc<VideoFrame, void()> event_Paused(&VideoFrame::pausedSignal, "Paused", Security::None);
-static Reflection::EventDesc<VideoFrame, void()> event_DidLoop(&VideoFrame::didLoopSignal, "DidLoop", Security::None);
+static Reflection::PropDescriptor<VideoFrame, ContentId>
+    prop_VideoId("VideoId", category_Data, &VideoFrame::getVideoId, &VideoFrame::setVideoId);
+static Reflection::PropDescriptor<VideoFrame, bool>
+    prop_Playing("Playing", category_Data, &VideoFrame::getPlaying, &VideoFrame::setPlaying);
+static Reflection::PropDescriptor<VideoFrame, float>
+    prop_Volume("Volume", category_Data, &VideoFrame::getVolume, &VideoFrame::setVolume);
+static Reflection::PropDescriptor<VideoFrame, double>
+    prop_TimePosition("TimePosition", category_Data, &VideoFrame::getTimePosition, &VideoFrame::setTimePosition);
+static Reflection::PropDescriptor<VideoFrame, double>
+    prop_TimeLength("TimeLength", category_Data, &VideoFrame::getTimeLength, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
+static Reflection::PropDescriptor<VideoFrame, Vector2>
+    prop_Resolution("Resolution", category_Data, &VideoFrame::getResolution, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
+static Reflection::EnumPropDescriptor<VideoFrame, VideoFrame::VideoStatus>
+    prop_Status("Status", category_Data, &VideoFrame::getStatus, NULL, Reflection::PropertyDescriptor::STANDARD, Security::None);
+static Reflection::BoundFuncDesc<VideoFrame, void()>
+    func_Play(&VideoFrame::play, "Play", Security::None);
+static Reflection::BoundFuncDesc<VideoFrame, void()>
+    func_Pause(&VideoFrame::pause, "Pause", Security::None);
+static Reflection::EventDesc<VideoFrame, void()>
+    event_Loaded(&VideoFrame::loadedSignal, "Loaded", Security::None);
+static Reflection::EventDesc<VideoFrame, void()>
+    event_Ended(&VideoFrame::endedSignal, "Ended", Security::None);
+static Reflection::EventDesc<VideoFrame, void()>
+    event_Played(&VideoFrame::playedSignal, "Played", Security::None);
+static Reflection::EventDesc<VideoFrame, void()>
+    event_Paused(&VideoFrame::pausedSignal, "Paused", Security::None);
+static Reflection::EventDesc<VideoFrame, void()>
+    event_DidLoop(&VideoFrame::didLoopSignal, "DidLoop", Security::None);
 REFLECTION_END();
 
 template<>
@@ -60,7 +74,6 @@ VideoFrame::VideoFrame()
 	, service(NULL)
 	, holdsDecoderSlot(false)
 	, reportedLoops(0)
-	, reportedEnded(false)
 	, reportedLoaded(false)
 {
 }
@@ -106,27 +119,16 @@ void VideoFrame::setPlaying(bool value)
 	if (playing == value)
 		return;
 	playing = value;
+
 	if (playback)
 		syncPlaybackToRunState();
-	if (playing && reportedEnded && playback) {
-		playback->seek(0.0);
-		reportedEnded = false;
-	}
+
 	raisePropertyChanged(prop_Playing);
+
 	if (playing)
 		playedSignal();
 	else
 		pausedSignal();
-}
-
-void VideoFrame::setLooped(bool value)
-{
-	if (looped == value)
-		return;
-	looped = value;
-	if (playback)
-		playback->setLooping(looped);
-	raisePropertyChanged(prop_Looped);
 }
 
 void VideoFrame::setVolume(float value)
@@ -154,8 +156,6 @@ void VideoFrame::setTimePosition(double value)
 	if (timeLength > 0.0 && value > timeLength)
 		value = timeLength;
 
-	reportedEnded = false;
-
 	if (playback) {
 		playback->seek(value);
 		hasPendingSeek = false;
@@ -163,7 +163,7 @@ void VideoFrame::setTimePosition(double value)
 			syncPlaybackToRunState();
 	} else {
 		hasPendingSeek = true;
-		pendingSeek = value;
+		pendingSeek    = value;
 	}
 	raisePropertyChanged(prop_TimePosition);
 }
@@ -232,7 +232,6 @@ void VideoFrame::beginLoad()
 		return;
 	}
 	setStatusInternal(VIDEO_RESOLVING);
-
 	pendingRequest = service->requestVideo(videoId, boost::bind(&VideoFrame::onVideoBytes, this, _1), boost::bind(&VideoFrame::onVideoError, this, _1));
 }
 
@@ -253,7 +252,6 @@ void VideoFrame::teardown()
 	timeLength = 0.0;
 	resolution = Vector2::zero();
 	reportedLoops = 0;
-	reportedEnded = false;
 	reportedLoaded = false;
 	hasPendingSeek = false;
 	pendingSeek = 0.0;
@@ -299,7 +297,7 @@ void VideoFrame::tryStartPlayback()
 	}
 	playback = created;
 	pendingBytes.reset();
-	playback->setLooping(looped);
+	playback->setLooping(true);
 	playback->setVolume(effectiveVolume());
 	if (hasPendingSeek) {
 		playback->seek(pendingSeek);
@@ -316,9 +314,7 @@ void VideoFrame::advance()
 	}
 	if (!playback)
 		return;
-
 	const VideoPlayback::PlaybackStatus playbackStatus = playback->status();
-
 	if (playbackStatus == VideoPlayback::Playback_Failed) {
 		if (status != VIDEO_FAILED) {
 			StandardOut::singleton()->printf(MESSAGE_WARNING, "decode failed for %s: %s", videoId.c_str(), playback->failureReason().c_str());
@@ -350,15 +346,6 @@ void VideoFrame::advance()
 		++reportedLoops;
 		didLoopSignal();
 	}
-	if (playbackStatus == VideoPlayback::Playback_Ended && !looped && !reportedEnded) {
-		reportedEnded = true;
-		if (playing) {
-			playing = false;
-			raisePropertyChanged(prop_Playing);
-		}
-		playback->pause();
-		endedSignal();
-	}
 }
 
 void VideoFrame::renderBackground2d(Adorn* adorn)
@@ -373,8 +360,8 @@ void VideoFrame::render2d(Adorn* adorn)
 		return;
 	if (!playback->hasResolution())
 		return;
-	const Vector2 videoSize = playback->resolution();
-	const int videoWidth = static_cast<int>(videoSize.x);
+	const Vector2 videoSize  = playback->resolution();
+	const int videoWidth  = static_cast<int>(videoSize.x);
 	const int videoHeight = static_cast<int>(videoSize.y);
 	if (videoWidth <= 0 || videoHeight <= 0)
 		return;
@@ -388,7 +375,6 @@ void VideoFrame::render2d(Adorn* adorn)
 	TextureProxyBaseRef proxy = playback->present(sink.get());
 	if (!proxy)
 		return;
-
 	adorn->setTexture(0, proxy);
 	const Color4 color = Color4(Color3::white(), 1.0f);
 	GuiObject* clippingObject = firstAncestorClipping();

@@ -1,21 +1,8 @@
-﻿Build started 8/21/2026 7:49:39 AM.
-     1>Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" on node 5 (Build target(s)).
+﻿Build started 8/26/2026 11:47:59 AM.
+     1>Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" on node 4 (Rebuild target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>ClCompile:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /I.\include /I..\..\Base\include /I..\RbxG3D\include /I..\GfxBase /I..\GfxBase\include /I..\RenderLibNew\include /I..\G3D\png /I..\g3d\include /I..\g3d\include\zlib /IC:\Trunk2012\Contribs\boost_1_56_0\include /I..\..\TBB_4_1\include /I..\..\app\include /I..\..\Rendering\AppDraw /I..\..\Rendering\AppDraw\include /I..\..\log\include /IC:\Trunk2012\Contribs\SDK\Include /Zi /nologo /W3 /WX /O2 /Ob2 /Oi /Oy- /D WIN32 /D NDEBUG /D _LIB /D _VC80_UPGRADE=0x0710 /D _MBCS /GF /Gm- /EHsc /MD /GS- /Gy- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" Frustum.cpp RbxCamera.cpp RbxRay.cpp
-         Frustum.cpp
-         RbxCamera.cpp
-         RbxRay.cpp
-         Generating Code...
-     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1299,5): warning MSB8012: TargetPath(C:\Trunk2012\Build\Rendering\RbxG3D\bin\Release\RbxG3D.lib) does not match the Library's OutputFile property value (C:\Trunk2012\Build\Rendering\RbxG3D\bin\Release\RenderLib.lib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
-     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1301,5): warning MSB8012: TargetName(RbxG3D) does not match the Library's OutputFile property value (RenderLib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
-       Lib:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\RenderLib.lib" /NOLOGO obj\Release\Frustum.obj
-         obj\Release\RbxCamera.obj
-         obj\Release\RbxRay.obj
-         RbxG3D.vcxproj -> C:\Trunk2012\Build\Rendering\RbxG3D\bin\Release\RbxG3D.lib
-     1>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (Build target(s)).
+     1>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (Rebuild target(s)) -- FAILED.
 
-Build succeeded.
+Build FAILED.
 
-Time Elapsed 00:00:31.09
+Time Elapsed 00:00:00.00
