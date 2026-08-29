@@ -1,8 +1,17 @@
-﻿Build started 8/26/2026 11:48:00 AM.
-     1>Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" on node 5 (Rebuild target(s)).
+﻿Build started 8/26/2026 4:08:47 PM.
+     1>Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" on node 5 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (Rebuild target(s)) -- FAILED.
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\G3D\png /I..\g3d\include /I.\include /I..\g3d\include\zlib /I..\GfxBase\include /I..\RbxG3D\include /I..\..\app\include /I..\..\Log\include /I..\..\App.BulletPhysics /IC:\Trunk2012\Contribs\boost_1_56_0 /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D NDEBUG /D _LIB /D _RELEASE /D RBX_TEST_BUILD /D _VC80_UPGRADE=0x0710 /D _MBCS /GF /Gm- /EHsc /MD /GS- /Gy- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /MP Draw.cpp DrawAdorn.cpp
+         Draw.cpp
+         DrawAdorn.cpp
+       Lib:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\AppDraw.lib" /NOLOGO obj\Release\Draw.obj
+         obj\Release\DrawAdorn.obj
+         obj\Release\HitTest.obj
+         AppDraw.vcxproj -> C:\Trunk2012\Build\Rendering\AppDraw\bin\Release\AppDraw.lib
+     1>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (Build target(s)).
 
-Build FAILED.
+Build succeeded.
 
-Time Elapsed 00:00:00.02
+Time Elapsed 00:02:46.03

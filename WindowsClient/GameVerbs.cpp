@@ -84,28 +84,9 @@ void ScreenshotVerb::screenshotFinished(const std::string &filename)
 
 	boost::shared_ptr<DataModel> dataModel = game->getDataModel();
 	dataModel->submitTask(boost::bind(&DataModel::ShowMessage,
-		weak_ptr<DataModel>(dataModel), 0, "Screenshot saved", 2.0),
+		weak_ptr<DataModel>(dataModel), 0, "Saved Screenshot", 2.0),
 		DataModelJob::Write);
-
-	
-	switch (RBX::GameSettings::singleton().getPostImageSetting()) {
-		case RBX::GameSettings::ASK:
-		{
-			// TODO We should ASK user here from UI thread.
-			// image upload is disabled anyway on web site, so it looks OK just to file bug to fix this later
-			// deffect id - DE3515
-			doc.GetMarshaller()->Submit(boost::bind(&ScreenshotVerb::askUploadScreenshot, this, filename));
-			break;
-		}
-		case RBX::GameSettings::ALWAYS:
-		{
-			uploadScreenshot(filename);
-			break;
-		}
-		case RBX::GameSettings::NEVER:
-			break;
-	}
-	
+	//do not open a web pop up when making a ss
 }
 
 void ScreenshotVerb::askUploadScreenshot(std::string filename)
@@ -251,11 +232,6 @@ void RecordToggleVerb::stopAction()
 	GameBasicSettings& settings = GameBasicSettings::singleton();
 
 	RBX::GameSettings::singleton().videoRecordingSignal(false);
-
-	if (settings.getUploadVideoSetting() == GameSettings::NEVER)
-		return;
-
-	doc.GetMarshaller()->Submit(boost::bind(&RecordToggleVerb::uploadVideo, this));
 }
 
 void RecordToggleVerb::abortCapture()

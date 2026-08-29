@@ -25,9 +25,9 @@ local HealthGui = nil
 local lastHealth = 100
 local HealthPercentageForOverlay = 5
 local maxBarTweenTime = 0.3
-local greenColor = Color3.new(0.2, 1, 0.2)
+local greenColor = Color3.new(1, 1, 1)
 local redColor = Color3.new(1, 0.2, 0.2)
-local yellowColor = Color3.new(1, 1, 0.2)
+local yellowColor = Color3.new(1, 1, 1)
 
 local guiEnabled = false
 local healthChangedConnection = nil

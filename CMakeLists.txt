@@ -67,6 +67,12 @@ if(NOT RBX_SETTINGS_INITIALIZED)
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -mfloat-abi=softfp -MMD -MP" CACHE STRING "" FORCE)
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -mfloat-abi=softfp -MMD -MP" CACHE STRING "" FORCE)
 
+    # because we're compiling for armeabi-v7a then enable neon
+    if(ANDROID_ABI STREQUAL "armeabi-v7a")
+        set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -mfpu=neon" CACHE STRING "" FORCE)
+        set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -mfpu=neon" CACHE STRING "" FORCE)
+    endif()
+
     # Because we want to use breakpad, let's even put debug symbols into our release builds.
     # These will be stripped out by the NDK when we package up an APK.
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -g" CACHE STRING "" FORCE)
@@ -76,6 +82,7 @@ if(NOT RBX_SETTINGS_INITIALIZED)
   # By default, try to get all warnings.  In the future, treat them as errors.
   # Ignore some warnings that currently are in a lot of our code base.
   # set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall -Werror" CACHE STRING "" FORCE)
+  set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -include stddef.h" CACHE STRING "" FORCE)
   set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wall" CACHE STRING "" FORCE)
   set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -Wno-unknown-pragmas -Wno-unused-variable -Wno-unused-local-typedefs -Wno-main" CACHE STRING "" FORCE)
   set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wno-reorder -Wno-unused-local-typedefs" CACHE STRING "" FORCE)
@@ -152,6 +159,7 @@ add_library(roblox SHARED
   $<TARGET_OBJECTS:GfxBase>
   $<TARGET_OBJECTS:GfxCore>
   $<TARGET_OBJECTS:GfxRender>
+  $<TARGET_OBJECTS:GfxVideo>
   $<TARGET_OBJECTS:Android>
   $<TARGET_OBJECTS:App.BulletPhysics>)
 set_target_properties(roblox PROPERTIES LINKER_LANGUAGE CXX)

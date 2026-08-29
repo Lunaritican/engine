@@ -1,14 +1,4 @@
-buildscript {
-    repositories {
-        maven { url 'https://maven.fabric.io/public' }
-    }
-
-    dependencies {
-        classpath 'io.fabric.tools:gradle:1.+'
-    }
-}
 apply plugin: 'android'
-apply plugin: 'io.fabric'
 
 def getVersionCode = { ->
     def code = project.hasProperty('versionCode') ? versionCode.toInteger() : 100
@@ -16,7 +6,7 @@ def getVersionCode = { ->
 }
 
 def getVersionName = { ->
-    def name = project.hasProperty('versionName') ? versionName : "2.99.99"
+    def name = project.hasProperty('versionName') ? versionName : "1.0.0"
     return name
 }
 
@@ -32,7 +22,6 @@ def getReleaseGroups = { ->
 
 repositories {
     mavenCentral()
-    maven { url 'https://maven.fabric.io/public' }
 }
 
 dependencies {
@@ -48,14 +37,7 @@ dependencies {
     }
     compile 'com.android.support:design:23.2.0'
     compile 'com.facebook.android:facebook-android-sdk:4.2.0'
-    compile('com.crashlytics.sdk.android:crashlytics:2.5.1@aar') {
-        transitive = true;
-    }
-    compile('com.crashlytics.sdk.android:crashlytics-ndk:1.1.1@aar') {
-        transitive = true
-    }
     compile 'de.hdodenhof:circleimageview:1.3.0'
-
     compile 'com.android.support:multidex:1.0.0'
 
     // for testing
@@ -204,14 +186,8 @@ android {
     }
 }
 
-crashlytics {
-    enableNdk true
-    androidNdkOut 'jni/jniLibs/local/armeabi/'
-    androidNdkLibsOut 'libs/'
-}
-
 task runNDKBuild(type:Exec) { //, 'NDK_OUT=libsDebug',
-    commandLine '/usr/local/android/android-ndk-r10e/ndk-build', '-C', 'jni', 'NDK_APP_OUT=jniLibs', 'NDK_OUT=libsDebug', 'RELEASE=1', 'PATH_PREFIX=../'
+    commandLine 'C:/android/ndk/ndk-build.cmd', '-C', 'jni', 'NDK_APP_OUT=jniLibs', 'NDK_OUT=libsDebug', 'RELEASE=1', 'PATH_PREFIX=../'
     //commandLine 'ndk-build', '-C', 'jni', 'RELEASE=1'
 }
 

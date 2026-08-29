@@ -48,6 +48,9 @@ EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Network", "Network\Network.vcxproj", "{9B9EB5C6-15D1-4765-BCC7-8A42F2C9F6CC}"
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "RCCService", "RCCService\RCCService.vcxproj", "{6DD8FDCA-DB72-4886-AF4A-4A85611EDF37}"
+	ProjectSection(ProjectDependencies) = postProject
+		{6B1E9A24-3D57-4C8E-9F02-7A5D14B8C3E1} = {6B1E9A24-3D57-4C8E-9F02-7A5D14B8C3E1}
+	EndProjectSection
 EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Base", "Base\Base.vcxproj", "{3025C00A-7746-469B-A279-96127C72ABEE}"
 EndProject

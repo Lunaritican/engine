@@ -611,6 +611,24 @@ void Http::httpGetPost(bool isPost, std::istream& dataStream,
 					   bool forceNativeHttp)
 {
     RBX::Timer<RBX::Time::Fast> httpTimer;
+	//the /asset endpoint no longer exists, change it's host to assetdelivery
+    {
+        boost::scoped_ptr<char> chost(HTParse(url.c_str(), NULL, PARSE_HOST));
+        boost::scoped_ptr<char> cpath(HTParse(url.c_str(), NULL, PARSE_PATH));
+        std::string host = chost.get();
+        std::string path = cpath.get();
+        std::transform(host.begin(), host.end(), host.begin(), ::tolower);
+        if (("roblox.com" == host || hasEnding(host, ".roblox.com")) && (path == "/asset" || path == "/asset/"))
+        {
+            std::string newUrl = "https://assetdelivery.roblox.com/v1/asset";
+            size_t qpos = url.find('?');
+            if (qpos != std::string::npos)
+            {
+                newUrl += url.substr(qpos);
+            }
+            url = newUrl;
+        }
+    }
 #ifdef __APPLE__
 	if (!useCurlHttpImpl || forceNativeHttp)
     {
@@ -1081,12 +1099,12 @@ bool Http::isStrictlyRobloxSite(const char* url)
     {
         RBX::Url parsed = RBX::Url::fromString(url);
     
-        return parsed.isSubdomainOf("lunarix.pw") || parsed.isSubdomainOf("robloxlabs.com");
+        return parsed.isSubdomainOf("lunarix.pw") || parsed.isSubdomainOf("roblox.com");
     }
 
     std::string host(HTParse(url, NULL, PARSE_HOST));
     if ("lunarix.pw" != host && !hasEnding(host, ".lunarix.pw") 
-        && "robloxlabs.com" != host && !hasEnding(host, ".robloxlabs.com"))
+        && "roblox.com" != host && !hasEnding(host, ".roblox.com"))
     {
         return false;
     }
@@ -1159,7 +1177,7 @@ bool Http::isRobloxSite(const char* url)
     
         const bool isRoblox =
             parsed.isSubdomainOf("lunarix.pw") ||
-            parsed.isSubdomainOf("robloxlabs.com");
+            parsed.isSubdomainOf("roblox.com");
 
         const bool isFacebook =
             ("login.facebook.com" == parsed.host()
@@ -1206,7 +1224,7 @@ bool Http::isRobloxSite(const char* url)
 
     return
         "lunarix.pw" == host || hasEnding(host, ".lunarix.pw") ||
-        "robloxlabs.com" == host || hasEnding(host, ".robloxlabs.com") ||
+        "roblox.com" == host || hasEnding(host, ".roblox.com") ||
         // trust facebook login
         ("login.facebook.com" == host && "/login.php") ||
         ("ssl.facebook.com" == host && "/connect/uiserver.php" == path) ||
@@ -1240,7 +1258,7 @@ bool Http::isExternalRequest(const char* url)
 
         std::string hostname = urlParsed.GetHostName();
 
-        if(hostname.find("lunarix.pw") != std::string::npos || hostname.find("robloxlabs.com") != std::string::npos)
+        if(hostname.find("lunarix.pw") != std::string::npos || hostname.find("roblox.com") != std::string::npos)
             return false;
 
         return true;
@@ -1256,7 +1274,7 @@ bool Http::isExternalRequest(const char* url)
         }
 
         return !parsed.isSubdomainOf("lunarix.pw")
-            && !parsed.isSubdomainOf("robloxlabs.com");
+            && !parsed.isSubdomainOf("roblox.com");
     }
 
     std::string host;
@@ -1274,7 +1292,7 @@ bool Http::isExternalRequest(const char* url)
 
     return
         "lunarix.pw" != host && !hasEnding(host, ".lunarix.pw") &&
-        "robloxlabs.com" != host && !hasEnding(host, ".robloxlabs.com");
+        "roblox.com" != host && !hasEnding(host, ".roblox.com");
 }
 
 void Http::setProxy(const std::string& host, long port)

@@ -33,41 +33,45 @@ void ContentProviderJob::abort()
 {
 	aborted = true;
 }
+//widened cuz other shits just cause ThumbnailGenerator to hang mid render
 void ContentProviderJob::addTask(const std::string& id, 
-								 AsyncHttpQueue::RequestResult result, std::istream* filestream, shared_ptr<const std::string> data)
+                                 AsyncHttpQueue::RequestResult result, std::istream* filestream, shared_ptr<const std::string> data)
 {
-	try
-	{
-		if(result == AsyncHttpQueue::Succeeded){
-			if(!data){
-				std::ostringstream strbuffer;
-				strbuffer << filestream->rdbuf();
-				data.reset(new std::string(strbuffer.str()));
-			}
-		}
-		else{
-			data.reset();
-		}
-
-		ContentProviderTask task;
-		task.id = id;
-		task.data = data;
-
-		switch(execMode)
-		{
-		case JobMode:
-			tasks.push(task);
-			break;
-		case ImmediateMode:
-			processTask(task);
-			break;
-		}
-	}
-	catch(RBX::base_exception& e)
-	{
-		RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to load %s because %s", name.c_str(), id.c_str(), e.what());
-		errorFunc(id);
-	}
+    try
+    {
+        if(result == AsyncHttpQueue::Succeeded){
+            if(!data){
+                std::ostringstream strbuffer;
+                strbuffer << filestream->rdbuf();
+                data.reset(new std::string(strbuffer.str()));
+            }
+        }
+        else{
+            data.reset();
+        }
+        ContentProviderTask task;
+        task.id = id;
+        task.data = data;
+        switch(execMode)
+        {
+        case JobMode:
+            tasks.push(task);
+            break;
+        case ImmediateMode:
+            processTask(task);
+            break;
+        }
+    }
+    catch(RBX::base_exception& e)
+    {
+        RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to load %s because %s", name.c_str(), id.c_str(), e.what());
+        errorFunc(id);
+    }
+    catch(...)
+    {
+        RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to load %s because of an unknown exception", name.c_str(), id.c_str());
+        errorFunc(id);
+    }
 }
 
 Time::Interval ContentProviderJob::sleepTime(const Stats& stats)
@@ -81,19 +85,25 @@ TaskScheduler::Job::Error ContentProviderJob::error(const Stats& stats)
 	result.error = tasks.size() * stats.timespanSinceLastStep.seconds();
 	return result;
 }
+//same with this function aswell
 TaskScheduler::StepResult ContentProviderJob::processTask(const ContentProviderTask& task)
 {
-	try
-	{
-		if(processFunc(task.id, task.data) == TaskScheduler::Done)
-			return TaskScheduler::Done;
-	}
-	catch(RBX::base_exception& e)
-	{
-		errorFunc(task.id);
-		RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to process %s because %s", name.c_str(), task.id.c_str(), e.what());
-	}
-	return TaskScheduler::Stepped;
+    try
+    {
+        if(processFunc(task.id, task.data) == TaskScheduler::Done)
+            return TaskScheduler::Done;
+    }
+    catch(RBX::base_exception& e)
+    {
+        errorFunc(task.id);
+        RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to process %s because %s", name.c_str(), task.id.c_str(), e.what());
+    }
+    catch(...)
+    {
+        errorFunc(task.id);
+        RBX::StandardOut::singleton()->printf(RBX::MESSAGE_ERROR, "%s failed to process %s because of an unknown exception", name.c_str(), task.id.c_str());
+    }
+    return TaskScheduler::Stepped;
 }
 TaskScheduler::StepResult ContentProviderJob::stepDataModelJob(const Stats& stats)
 {
