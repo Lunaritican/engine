@@ -114,18 +114,18 @@ private:
 		QString subLabel = index.data(SubLabelRole).toString();
 		if (!subLabel.isEmpty())
 		{
-			painter->setPen(QColor(Qt::black));
+			painter->setPen(QApplication::palette().color(QPalette::Text));
 			painter->drawText(adjustedRect, Qt::AlignLeft|Qt::AlignTop|Qt::ElideRight, index.data(Qt::DisplayRole).toString());
 
 			QFont updatedFont(option.font);
 			updatedFont.setPointSize(option.font.pointSize() - 2);
 			painter->setFont(updatedFont);
-			painter->setPen(QColor(Qt::gray));
+			painter->setPen(QApplication::palette().color(QPalette::Disabled, QPalette::Text));
 			painter->drawText(adjustedRect, Qt::AlignLeft|Qt::AlignBottom|Qt::ElideRight, subLabel);
 		}
 		else
 		{
-			painter->setPen(QColor(Qt::black));
+			painter->setPen(QApplication::palette().color(QPalette::Text));
 			painter->drawText(adjustedRect, Qt::AlignLeft|Qt::AlignVCenter|Qt::ElideRight, index.data(Qt::DisplayRole).toString());
 		}
 
@@ -159,7 +159,7 @@ private:
 		QRect adjustedRect(optionV4.rect);
 		adjustedRect.setRight(adjustedRect.right() - 20);
 
-		painter->setPen(QColor(Qt::black));
+		painter->setPen(QApplication::palette().color(QPalette::Text));
 		QString userName(index.data(Qt::DisplayRole).toString());
 		painter->drawText(optionV4.rect, Qt::AlignLeft|Qt::AlignVCenter|Qt::ElideRight, userName.left(userName.indexOf(':')));
 
@@ -223,7 +223,7 @@ void GroupItem::groupThumbnailLoaded(RBX::HttpFuture future)
 		if (image.loadFromData((uchar*)imageContent.c_str(), imageContent.size()))
 		{
 			QImage resultingImage(QSize(32, 32), image.format());
-			resultingImage.fill(Qt::lightGray);
+			resultingImage.fill(QApplication::palette().color(QPalette::Base));
 			QPainter painter(&resultingImage);
 			painter.drawImage(0, 0, image.scaled(QSize(32, 32), Qt::IgnoreAspectRatio, Qt::SmoothTransformation));
 			setData(0, Qt::DecorationRole, resultingImage);

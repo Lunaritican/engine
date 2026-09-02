@@ -848,7 +848,7 @@ void PropertyTreeWidget::drawRow(QPainter *painter, const QStyleOptionViewItem &
 	PropertyItem *pItem = propertyItemFromIndex(index);
 	if (!pItem)
 	{
-		const QColor c = QColor(233, 233, 233);
+		const QColor c = QColor(45, 45, 45);
         painter->fillRect(option.rect, c);
         opt.palette.setColor(QPalette::AlternateBase, c);
 	}

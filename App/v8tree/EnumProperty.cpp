@@ -13,6 +13,7 @@
 #include "Util/BinaryString.h"
 #include "Util/base64.hpp"
 #include "Util/PhysicalProperties.h"
+#include "Util/ContentId.h"
 #include "v8tree/Instance.h"
 #include "Script/ThreadRef.h"
 #include "rbx/make_shared.h"

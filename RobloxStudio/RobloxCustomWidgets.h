@@ -80,7 +80,7 @@ public:
 		setWindowFlags(Qt::Popup);
 		setFrameShape(QFrame::StyledPanel);
 		setMouseTracking(true);
-		setStyleSheet( "QFrame{background-color: rgb(255, 255, 255);border-color: rgb(0, 0, 0);}" );
+		setStyleSheet( "QFrame{background-color: rgb(30, 30, 30);border-color: rgb(70, 70, 70);}" );
 	}
 
     virtual ~PickerFrame() {}

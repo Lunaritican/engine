@@ -474,7 +474,7 @@ IRibbonPaintManager* RibbonStylePrivate::ribbonPaintManager() const
 void RibbonStylePrivate::makePaintManager()
 {
     QTN_P(RibbonStyle)
-    if (p.getTheme() == OfficeStyle::Office2013White || p.getTheme() == OfficeStyle::Office2013Gray)
+    if (p.getTheme() == OfficeStyle::Office2013White || p.getTheme() == OfficeStyle::Office2013Gray || p.getTheme() == OfficeStyle::Office2013Black)
         setPaintManager(*new RibbonPaintManager2013(&p));
     else
         setPaintManager(*new RibbonPaintManager(&p));
@@ -536,6 +536,49 @@ static void resetPolished(QWidget* w)
 }
 
 /*! \reimp */
+void RibbonStyle::setTheme(Theme theme)
+{
+    QTN_D(RibbonStyle);
+    if (d.m_themeType != theme)
+    {
+        d.m_themeType = theme;
+        clearCache();
+
+        // RibbonStylePrivate and OfficeStylePrivate each have their OWN
+        // separate, non-virtual updateColors() with different members
+        // (e.g. m_clrTabNormalText/m_clrSelectedText/etc. belong to
+        // OfficeStylePrivate; m_clrRibbonGroupCaptionText/m_clrGroupClientText/
+        // m_clrFileButtonText/etc. belong to RibbonStylePrivate). `d` here is
+        // a RibbonStylePrivate&, so a plain `d.updateColors()` call only
+        // reaches RibbonStylePrivate::updateColors() -- the base class's
+        // version (and everything it sets, including ribbon TAB TEXT COLOR)
+        // never runs on a theme switch unless called explicitly like this.
+        d.OfficeStylePrivate::updateColors();
+        d.updateColors();
+
+        d.makePaintManager();
+        d.refreshMetrics(Q_NULL);
+
+        // Same re-polish sweep as OfficeStyle::setTheme() -- see the comment
+        // on the declaration in QtnRibbonStyle.h, and the fuller comment in
+        // OfficeStyle::setTheme(), for why `w->style() == this` must NOT be
+        // used as a filter here: setTheme() commonly runs before
+        // qApp->setStyle(this), so every widget's style() still reports the
+        // old style at this point.
+        QWidgetList widgets = QApplication::allWidgets();
+        for (int i = 0; i < widgets.size(); ++i)
+        {
+            QWidget* w = widgets.at(i);
+            if (w)
+            {
+                unpolish(w);
+                polish(w);
+                w->update();
+            }
+        }
+    }
+}
+
 void RibbonStyle::polish(QApplication* application)
 {
     OfficeStyle::polish(application);

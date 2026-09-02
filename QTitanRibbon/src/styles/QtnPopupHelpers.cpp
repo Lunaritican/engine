@@ -814,10 +814,10 @@ void PopupMSNDrawHelper::drawPrimitive(PrimitiveElement element, const QStyleOpt
             {
                 QRect rect = optFrame->rect;
 
-                DrawHelpers::draw3DRect(*p, QColor(166, 180, 207), QColor(69, 86, 144), 
+                DrawHelpers::draw3DRect(*p, QColor(60, 66, 90), QColor(20, 24, 40), 
                     rect.x(), rect.y(), rect.width()-1, rect.height()-1, true);
                 rect.adjust(1, 1, -1, -1);
-                DrawHelpers::draw3DRect(*p, QColor(255, 255, 255), QColor(207, 222, 244), 
+                DrawHelpers::draw3DRect(*p, QColor(30, 30, 30), QColor(45, 48, 58), 
                     rect.x(), rect.y(), rect.width()-1, rect.height()-1, true);
                 rect.adjust(1, 1, -1, -1);
 
@@ -825,18 +825,18 @@ void PopupMSNDrawHelper::drawPrimitive(PrimitiveElement element, const QStyleOpt
 
                 QRect rcBackground = rect;
                 rcBackground.setHeight(12); 
-                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(207, 215, 236), QColor(255, 255, 255), true);
+                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(45, 48, 58), QColor(30, 30, 30), true);
 
                 rcBackground.setHeight(titleBarHeight + 1); 
-                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(255, 255, 255), QColor(207, 221, 244), true);
+                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(30, 30, 30), QColor(40, 45, 55), true);
 
                 rcBackground.setHeight(40); 
-                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(207, 221, 244), QColor(255, 255, 255), true);
+                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(40, 45, 55), QColor(30, 30, 30), true);
 
 //                rcBackground = CRect(rcClient.left, rcBackground.bottom, rcClient.right, rcClient.bottom);
                 rcBackground.setTop(rcBackground.bottom());
                 rcBackground.setBottom(rect.bottom());
-                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(255, 255, 255), QColor(207, 221, 244), true);
+                DrawHelpers::drawGradientFill(*p, rcBackground, QColor(30, 30, 30), QColor(40, 45, 55), true);
 
                 QRect rcFrame = rect;//(rcClient.left, rcClient.top + 22, rcClient.right, rcClient.bottom);
                 rcFrame.setTop(rect.top() + titleBarHeight); 

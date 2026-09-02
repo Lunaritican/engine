@@ -218,6 +218,25 @@ int main(int argc, char *argv[])
 #endif
         
     RobloxApplication app(argc,argv);
+    QPalette darkPalette;
+    darkPalette.setColor(QPalette::Window, QColor("#1E1E1E"));
+    darkPalette.setColor(QPalette::WindowText, QColor("#DCDCDC"));
+    darkPalette.setColor(QPalette::Base, QColor("#1E1E1E"));
+    darkPalette.setColor(QPalette::AlternateBase, QColor("#252525"));
+    darkPalette.setColor(QPalette::ToolTipBase, QColor("#2A2A2A"));
+    darkPalette.setColor(QPalette::ToolTipText, QColor("#DCDCDC"));
+    darkPalette.setColor(QPalette::Text, QColor("#DCDCDC"));
+    darkPalette.setColor(QPalette::Button, QColor("#2A2A2A"));
+    darkPalette.setColor(QPalette::ButtonText, QColor("#DCDCDC"));
+    darkPalette.setColor(QPalette::BrightText, Qt::white);
+    darkPalette.setColor(QPalette::Highlight, QColor("#3E6DAE"));
+    darkPalette.setColor(QPalette::HighlightedText, Qt::white);
+    darkPalette.setColor(QPalette::Disabled, QPalette::WindowText, QColor("#777777"));
+    darkPalette.setColor(QPalette::Disabled, QPalette::Text, QColor("#777777"));
+    darkPalette.setColor(QPalette::Disabled, QPalette::ButtonText, QColor("#777777"));
+    darkPalette.setColor(QPalette::Disabled, QPalette::Button, QColor("#252525"));
+    darkPalette.setColor(QPalette::Disabled, QPalette::Highlight, QColor("#333333"));
+    app.setPalette(darkPalette);
     Q_INIT_RESOURCE(RobloxStudio);
 	
 	// Platform independent settings

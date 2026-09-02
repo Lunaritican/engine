@@ -1,13 +1,108 @@
-﻿Build started 8/24/2026 4:44:41 AM.
+﻿Build started 9/2/2026 2:48:29 AM.
      1>Project "C:\Trunk2012\Build\QTitanRibbon\src\shared\ribbon\qtnribbon.vcxproj" on node 5 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(346,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+     1>CustomBuild:
+         MOC ..\..\styles\QtnOfficeStyle.h
+         MOC ..\..\styles\QtnRibbonStyle.h
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\Qt\4.8.5\win_VS2012\include\QtCore /IC:\Trunk2012\Contribs\Qt\4.8.5\win_VS2012\include\QtGui /IC:\Trunk2012\Contribs\Qt\4.8.5\win_VS2012\include /I..\..\..\include /IC:\Trunk2012\Contribs\Qt\4.8.5\win_VS2012\include\ActiveQt /Irelease /Zi /nologo /W3 /WX- /O2 /Oy- /D _WINDOWS /D UNICODE /D WIN32 /D QTITAN_LIBRARY /D QT_NO_DEBUG /D QT_GUI_LIB /D QT_CORE_LIB /D QT_THREAD_SUPPORT /D NDEBUG /D _WINDLL /Gm- /MD /GS /fp:precise /Zc:wchar_t- /Zc:forScope /Fo"release\\" /Fd".\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt -Zm200 -w34100 -w34189 ..\..\ribbon\QtnOfficeFrameHelper_win.cpp ..\..\ribbon\QtnOfficePopupMenu.cpp ..\..\ribbon\QtnOfficePopupWindow.cpp ..\..\ribbon\QtnRibbonBackstageView.cpp ..\..\ribbon\QtnRibbonBar.cpp ..\..\ribbon\QtnRibbonButton.cpp ..\..\ribbon\QtnRibbonGallery.cpp ..\..\ribbon\QtnRibbonGroup.cpp ..\..\ribbon\QtnRibbonMainWindow.cpp ..\..\ribbon\QtnRibbonPage.cpp ..\..\ribbon\QtnRibbonPrivate.cpp ..\..\ribbon\QtnRibbonQuickAccessBar.cpp ..\..\ribbon\QtnRibbonSliderPane.cpp ..\..\ribbon\QtnRibbonSystemPopupBar.cpp ..\..\ribbon\QtnRibbonTabBar.cpp ..\..\ribbon\QtnRibbonToolTip.cpp ..\..\styles\QtnCommonStyle_win.cpp ..\..\styles\QtnOfficePaintManager.cpp ..\..\styles\QtnOfficeStyle.cpp ..\..\styles\QtnPopupHelpers.cpp ..\..\styles\QtnRibbonPaintManager.cpp ..\..\styles\QtnRibbonStyle.cpp release\moc_QtnOfficePopupWindow.cpp release\moc_QtnOfficeStyle.cpp release\moc_QtnOfficeStylePrivate.cpp release\moc_QtnPopupHelpers.cpp release\moc_QtnRibbonStyle.cpp release\moc_QtnRibbonStylePrivate.cpp
+         QtnOfficeFrameHelper_win.cpp
+         QtnOfficePopupMenu.cpp
+         QtnOfficePopupWindow.cpp
+         QtnRibbonBackstageView.cpp
+         QtnRibbonBar.cpp
+         QtnRibbonButton.cpp
+         QtnRibbonGallery.cpp
+         QtnRibbonGroup.cpp
+         QtnRibbonMainWindow.cpp
+         QtnRibbonPage.cpp
+         QtnRibbonPrivate.cpp
+         QtnRibbonQuickAccessBar.cpp
+         QtnRibbonSliderPane.cpp
+         QtnRibbonSystemPopupBar.cpp
+         QtnRibbonTabBar.cpp
+         QtnRibbonToolTip.cpp
+         QtnCommonStyle_win.cpp
+         QtnOfficePaintManager.cpp
+         QtnOfficeStyle.cpp
+         QtnPopupHelpers.cpp
+         Generating Code...
+         Compiling...
+         QtnRibbonPaintManager.cpp
+         QtnRibbonStyle.cpp
+         moc_QtnOfficePopupWindow.cpp
+         moc_QtnOfficeStyle.cpp
+         moc_QtnOfficeStylePrivate.cpp
+         moc_QtnPopupHelpers.cpp
+         moc_QtnRibbonStyle.cpp
+         moc_QtnRibbonStylePrivate.cpp
+         Generating Code...
      1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1137,5): warning MSB8012: TargetPath(C:\Trunk2012\Build\QTitanRibbon\src\shared\ribbon\..\..\..\roblox_build\qtnribbon.dll) does not match the Linker's OutputFile property value (C:\Trunk2012\Build\QTitanRibbon\roblox_build\qtnribbon3.dll). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
      1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1139,5): warning MSB8012: TargetName(qtnribbon) does not match the Linker's OutputFile property value (qtnribbon3). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Link.OutputFile).
-     1>Link:
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"..\..\..\roblox_build\\qtnribbon3.dll" /VERSION:"3.21" /INCREMENTAL:NO /NOLOGO /LIBPATH:C:\Trunk2012\Contribs\Qt\4.8.5\win_VS2012\lib user32.lib gdi32.lib shell32.lib QtGui4.lib QtCore4.lib kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"..\..\..\roblox_build\qtnribbon.pdb" /TLBID:1 /DYNAMICBASE /NXCOMPAT /MACHINE:X86 /SAFESEH /DLL release\QtnCommonPaintManager.obj
+         release\QtnCommonStyle.obj
+         release\QtnCommonStyle_win.obj
+         release\QtnOfficeFrameHelper_win.obj
+         release\QtnOfficePaintManager.obj
+         release\QtnOfficePopupColorButton.obj
+         release\QtnOfficePopupMenu.obj
+         release\QtnOfficePopupWindow.obj
+         release\QtnOfficeStyle.obj
+         release\QtnPopupHelpers.obj
+         release\QtnRibbonBackstageView.obj
+         release\QtnRibbonBar.obj
+         release\QtnRibbonButton.obj
+         release\QtnRibbonGallery.obj
+         release\QtnRibbonGroup.obj
+         release\QtnRibbonGroupLayout.obj
+         release\QtnRibbonMainWindow.obj
+         release\QtnRibbonPage.obj
+         release\QtnRibbonPaintManager.obj
+         release\QtnRibbonPrivate.obj
+         release\QtnRibbonQuickAccessBar.obj
+         release\QtnRibbonSliderPane.obj
+         release\QtnRibbonStatusBar.obj
+         release\QtnRibbonStyle.obj
+         release\QtnRibbonSystemPopupBar.obj
+         release\QtnRibbonTabBar.obj
+         release\QtnRibbonToolTip.obj
+         release\QtnStyleHelpers.obj
+         release\moc_QtnCommonStyle.obj
+         release\moc_QtnOfficeFrameHelper_win.obj
+         release\moc_QtnOfficePopupColorButton.obj
+         release\moc_QtnOfficePopupMenu.obj
+         release\moc_QtnOfficePopupWindow.obj
+         release\moc_QtnOfficeStyle.obj
+         release\moc_QtnOfficeStylePrivate.obj
+         release\moc_QtnPopupHelpers.obj
+         release\moc_QtnRibbonBackstageView.obj
+         release\moc_QtnRibbonBackstageViewPrivate.obj
+         release\moc_QtnRibbonBar.obj
+         release\moc_QtnRibbonBarPrivate.obj
+         release\moc_QtnRibbonButton.obj
+         release\moc_QtnRibbonGallery.obj
+         release\moc_QtnRibbonGalleryPrivate.obj
+         release\moc_QtnRibbonGroup.obj
+         release\moc_QtnRibbonGroupLayout.obj
+         release\moc_QtnRibbonGroupPrivate.obj
+         release\moc_QtnRibbonMainWindow.obj
+         release\moc_QtnRibbonPage.obj
+         release\moc_QtnRibbonPrivate.obj
+         release\moc_QtnRibbonQuickAccessBar.obj
+         release\moc_QtnRibbonSliderPane.obj
+         release\moc_QtnRibbonStatusBar.obj
+         release\moc_QtnRibbonStyle.obj
+         release\moc_QtnRibbonStylePrivate.obj
+         release\moc_QtnRibbonSystemPopupBar.obj
+         release\moc_QtnRibbonTabBar.obj
+         release\moc_QtnRibbonToolTip.obj
+         release\qrc_QtnRibbonResources.obj
+            Creating library ..\..\..\roblox_build\\qtnribbon3.lib and object ..\..\..\roblox_build\\qtnribbon3.exp
          qtnribbon.vcxproj -> C:\Trunk2012\Build\QTitanRibbon\src\shared\ribbon\..\..\..\roblox_build\qtnribbon.dll
      1>Done Building Project "C:\Trunk2012\Build\QTitanRibbon\src\shared\ribbon\qtnribbon.vcxproj" (Build target(s)).
 
 Build succeeded.
 
-Time Elapsed 00:00:00.74
+Time Elapsed 00:01:28.80

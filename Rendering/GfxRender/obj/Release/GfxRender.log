@@ -1,5 +1,5 @@
-﻿Build started 8/26/2026 4:09:06 PM.
-     1>Project "C:\Trunk2012\Build\Rendering\GfxRender\GfxRender.vcxproj" on node 5 (Build target(s)).
+﻿Build started 8/31/2026 4:40:10 AM.
+     1>Project "C:\Trunk2012\Build\Rendering\GfxRender\GfxRender.vcxproj" on node 2 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>ClCompile:
          C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /I.\include /I.\freetype\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I..\..\Base\include /I..\..\TBB_4_1\include /I..\..\App\Include /I..\..\ClientShared /I..\GfxBase\include /I..\GfxCore\include /I..\g3d\include /I..\g3d\zlib /I..\AppDraw\include /I..\RbxG3D\include /IC:\Trunk2012\Contribs\SDK\Include /I..\..\Log\include /I..\..\App.BulletPhysics /Zi /nologo /W3 /WX /O2 /Ob2 /Oi /Oy- /D WIN32 /D NDEBUG /D _LIB /D _RELEASE /D FT2_BUILD_LIBRARY /D _CRT_SECURE_NO_WARNINGS /D _MBCS /GF /Gm- /EHsc /MD /GS- /Gy- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Yc"stdafx.h" /Fp"obj\Release\GfxRender.pch" /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 stdafx.cpp
@@ -134,4 +134,4 @@
 
 Build succeeded.
 
-Time Elapsed 00:10:30.70
+Time Elapsed 00:09:12.82

@@ -62,6 +62,7 @@ namespace Qtitan
             Office2010Black,
             Office2013White,
             Office2013Gray,
+            Office2013Black,
         };
 
         enum OfficePopupDecoration
@@ -100,7 +101,7 @@ namespace Qtitan
         void setAccentColor(AccentColor indexcolor);
         QColor accentColor() const;
 
-        void setTheme(Theme theme);
+        virtual void setTheme(Theme theme);
         Theme getTheme() const;
 
         void setAnimationEnabled(bool enable = true);

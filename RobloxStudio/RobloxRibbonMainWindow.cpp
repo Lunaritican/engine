@@ -1747,6 +1747,8 @@ void RobloxRibbonMainWindow::handleStyleChange(QAction* pAction)
 		themeId = Qtitan::OfficeStyle::Office2013White;
 	else if (pAction->objectName() == "Office2013Gray")
 		themeId = Qtitan::OfficeStyle::Office2013Gray;
+	else if (pAction->objectName() == "Office2013Black")
+		themeId = Qtitan::OfficeStyle::Office2013Black;
 
 	setTheme(themeId);	
 }
@@ -1783,9 +1785,29 @@ void RobloxRibbonMainWindow::initialize()
 	
 	// create default style
 	m_pRibbonStyle = new Qtitan::RibbonStyle();
-	m_pRibbonStyle->setTheme(Qtitan::OfficeStyle::Office2013White);
+	m_pRibbonStyle->setTheme(Qtitan::OfficeStyle::Office2013Black);
 	m_pRibbonStyle->setAnimationEnabled(false);
+	QPalette palette;
+	palette.setColor(QPalette::Window, QColor(30, 30, 30));
+	palette.setColor(QPalette::Base, QColor(25, 25, 25));
+	palette.setColor(QPalette::AlternateBase, QColor(30, 30, 30));
+	palette.setColor(QPalette::WindowText, QColor(220, 220, 220));
+	palette.setColor(QPalette::Text, QColor(220, 220, 220));
+	palette.setColor(QPalette::ButtonText, QColor(220, 220, 220));
+	palette.setColor(QPalette::BrightText, QColor(235, 235, 235));
+	palette.setColor(QPalette::Button, QColor(30, 30, 30));
+	palette.setColor(QPalette::Mid, QColor(55, 55, 55));
+	palette.setColor(QPalette::Dark, QColor(20, 20, 20));
+	palette.setColor(QPalette::Shadow, QColor(15, 15, 15));
+	palette.setColor(QPalette::Light, QColor(45, 45, 45));
+	palette.setColor(QPalette::Highlight, QColor(55, 75, 115));
+	palette.setColor(QPalette::HighlightedText, QColor(235, 235, 235));
+	palette.setColor(QPalette::Disabled, QPalette::WindowText, QColor(119, 119, 119));
+	palette.setColor(QPalette::Disabled, QPalette::Text, QColor(119, 119, 119));
+	palette.setColor(QPalette::Disabled, QPalette::ButtonText, QColor(119, 119, 119));
+	palette.setColor(QPalette::Disabled, QPalette::BrightText, QColor(119, 119, 119));
 	qApp->setStyle(m_pRibbonStyle);
+	qApp->setPalette(palette);
 
 	//  ribbon bar object (MUST)
 	setRibbonBar(new RibbonBar(this));

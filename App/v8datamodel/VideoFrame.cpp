@@ -11,6 +11,7 @@
 #include "Reflection/Event.h"
 #include "Reflection/Function.h"
 #include "V8Tree/Service.h"
+#include "Network/Players.h"
 #include <boost/bind.hpp>
 
 namespace RBX {
@@ -193,9 +194,24 @@ void VideoFrame::pause()
 
 bool VideoFrame::isInRunMode() const
 {
-	if (RunService* runService = ServiceProvider::find<RunService>(this))
+	RunService* runService = ServiceProvider::find<RunService>(this);
+	if (!runService)
+		return false;
+
+	switch (Network::Players::getGameMode(this))
+	{
+	case Network::VISIT_SOLO:
+	case Network::EDIT:
+	case Network::GAME_SERVER:
+	case Network::DPHYS_GAME_SERVER:
 		return runService->getRunState() == RS_RUNNING;
-	return false;
+	case Network::CLIENT:
+	case Network::DPHYS_CLIENT:
+	case Network::WATCH_ONLINE:
+		return true;
+	default:
+		return false;
+	}
 }
 
 void VideoFrame::syncPlaybackToRunState()

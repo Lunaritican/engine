@@ -575,7 +575,7 @@ public:
         bottomBarFrame->setSizePolicy(sizePolicy);
         bottomBarFrame->setMinimumSize(QSize(0, 20));
         bottomBarFrame->setMaximumSize(QSize(16777215, 20));
-        bottomBarFrame->setStyleSheet(QString::fromUtf8("background-color: #e6e6e6;"));
+        bottomBarFrame->setStyleSheet(QString::fromUtf8("background-color: #1E1E1E;"));
         bottomBarFrame->setFrameShape(QFrame::Box);
         bottomBarFrame->setFrameShadow(QFrame::Raised);
         gridLayout = new QGridLayout(bottomBarFrame);

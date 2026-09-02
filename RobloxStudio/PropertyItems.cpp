@@ -401,7 +401,7 @@ QWidget* DoublePropertyItem::createEditor(QWidget *parent, const QStyleOptionVie
 		layout->setSpacing(0);
 
 		m_Slider = new QSlider(Qt::Horizontal);
-		m_Slider->setStyleSheet(STRINGIFY(QSlider{ background: white; } ));
+		m_Slider->setStyleSheet(STRINGIFY(QSlider{ background: #2A2A2A; } ));
 		m_Slider->setRange(minimum * m_SliderDivisor, maximum * m_SliderDivisor);
 		m_Slider->setFocusPolicy(Qt::WheelFocus);
 		m_Slider->installEventFilter(this);

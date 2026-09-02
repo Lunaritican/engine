@@ -106,6 +106,16 @@ namespace Qtitan
         virtual void polish(QWidget* widget);
         virtual void unpolish(QWidget* widget);
 
+        // ROBLOX CHANGE START
+        // OfficeStyle::setTheme() does not know about RibbonStylePrivate's
+        // separate updateColors() (group caption/client text, file button
+        // text, etc. -- see RibbonStylePrivate::updateColors()), so without
+        // this override, calling setTheme() on a RibbonStyle instance left
+        // those colors stuck at whatever the constructor computed for the
+        // initial default theme, even after switching to a different theme.
+        virtual void setTheme(Theme theme);
+        // ROBLOX CHANGE END
+
         virtual void drawPrimitive(PrimitiveElement element, const QStyleOption* option, QPainter* painter, const QWidget* widget = 0) const;
         virtual void drawControl(ControlElement element, const QStyleOption* opt, QPainter* p, const QWidget* w = 0 ) const;
         virtual void drawComplexControl(ComplexControl cc, const QStyleOptionComplex* option, QPainter* p, const QWidget* widget = 0) const;

@@ -844,7 +844,7 @@
             </size>
            </property>
            <property name="styleSheet">
-            <string notr="true">background-color: #e6e6e6;</string>
+            <string notr="true">background-color: #1E1E1E;</string>
            </property>
            <property name="frameShape">
             <enum>QFrame::Box</enum>

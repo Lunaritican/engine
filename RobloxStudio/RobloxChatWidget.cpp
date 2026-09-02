@@ -107,7 +107,7 @@ void ChatMessageItem::paint(QPainter* painter, const QStyleOptionViewItem& optio
 	// draw message polygon
 	QPainterPath path;
 	path.addPolygon(getMessageBoxPolygon(adjustedRect, pointingRight));
-	painter->fillPath(path, pointingRight ? QBrush(QColor("#99daff")) : QBrush(QColor("#e3e3e3")));
+	painter->fillPath(path, pointingRight ? QBrush(QColor("#99daff")) : QBrush(QColor("#2A2A2A")));
 
 	// draw message text	
 	if (!sublabelText.isEmpty())
@@ -137,7 +137,7 @@ void ChatMessageItem::paint(QPainter* painter, const QStyleOptionViewItem& optio
 			}
 		}
 
-		painter->setPen(QPen(QColor(Qt::black)));
+		painter->setPen(QPen(QApplication::palette().color(QPalette::Text)));
 		painter->setFont(subLabelFont);
 		painter->drawText(subLabelRect, Qt::AlignLeft | Qt::TextWordWrap, sublabelText);
 
@@ -152,7 +152,7 @@ void ChatMessageItem::paint(QPainter* painter, const QStyleOptionViewItem& optio
 	}
 
 	painter->setFont(option.font);
-	painter->setPen(QColor(Qt::black));
+	painter->setPen(QApplication::palette().color(QPalette::Text));
 	painter->drawText(adjustedRect, Qt::AlignLeft | Qt::TextWordWrap, messageText);
 
 	painter->restore();
@@ -257,7 +257,7 @@ public:
 		updatedFont.setPointSize(option.font.pointSize() - 1);
 		painter->setFont(updatedFont);
 
-		painter->setPen(QColor(Qt::black));
+		painter->setPen(QApplication::palette().color(QPalette::Text));
 		adjustedRect = adjustedRect.adjusted(kMessageBoxHMargin, kMessageBoxVMargin, -kMessageBoxHMargin, -kMessageBoxVMargin);
 		painter->drawText(adjustedRect, Qt::AlignLeft|Qt::TextWordWrap, data(Qt::DisplayRole).toString());
 		painter->restore();

@@ -168,7 +168,7 @@ void RobloxPrizeAwarder::handleImageRequestFinished()
 	box.setWindowTitle("You found a prize!");
 	box.setFixedSize(275, 275);
 	QPalette palette;
-	palette.setColor(QPalette::Window, QColor("white"));
+	palette.setColor(QPalette::Window, QApplication::palette().color(QPalette::Window));
 	box.setPalette(palette);
 	QLayout* layout = new QGridLayout();
 	QLabel* label = new QLabel("");  

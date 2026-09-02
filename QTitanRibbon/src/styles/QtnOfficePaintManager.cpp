@@ -187,7 +187,7 @@ bool OfficePaintManager::drawIndicatorToolBarSeparator(const QStyleOption* opt, 
 
     QStyleOption* option = (QStyleOption*)opt;
     option->palette.setColor(QPalette::Dark, d.m_clrToolbarSeparator);
-    option->palette.setColor(QPalette::Light, QColor(255, 255, 255));
+    option->palette.setColor(QPalette::Light, QColor(70, 70, 70));
     return true; 
 }
 
@@ -361,9 +361,9 @@ bool OfficePaintManager::drawPanelTipLabel(const QStyleOption* opt, QPainter* p,
     QColor clrLight = d.m_clrTooltipLight;
     QColor clrDark = d.m_clrTooltipDark;
     if (!clrLight.isValid()) 
-        clrLight = QColor(255, 255, 255);
+        clrLight = QColor(45, 45, 45);
     if (!clrDark.isValid()) 
-        clrDark = QColor(201, 217, 239);
+        clrDark = QColor(20, 20, 20);
     // [1]
     DrawHelpers::drawGradientFill(*p, opt->rect, clrLight, clrDark, true);
 
@@ -1874,7 +1874,7 @@ bool OfficePaintManager2013::drawIndicatorCheckRadioButton(QStyle::PrimitiveElem
         else if (pressed || highlighted)
             p->fillRect(rc, d.m_clrHighlight);
         else
-            p->fillRect(rc, QColor(255, 255, 255));
+            p->fillRect(rc, QColor(30, 30, 30));
 
         QColor clrBorder = !enabled ? m_clrBarShadow : (highlighted || pressed) ? m_clrHighlightDn : m_clrBarDkShadow;
 
@@ -2522,7 +2522,7 @@ bool OfficePaintManager2013::drawHeaderSection(const QStyleOption* opt, QPainter
     if (isPressed)
     {
         clrFill  = m_clrHighlightDn;
-        clrBorder = QColor(255, 255, 255);
+        clrBorder = QColor(230, 230, 230);
     }
     else if (isHighlighted)
     {
@@ -2674,7 +2674,7 @@ bool OfficePaintManager2013::drawGalleryToolButton(const QStyleOption* opt, QPai
                 else if ((pressed || highlighted) && enabled)
                     p->fillRect(rect, d.m_clrHighlight);
                 else
-                    p->fillRect(rect, QColor(255, 255, 255));
+                    p->fillRect(rect, QColor(30, 30, 30));
 
                 drawIcon(p, rect, id, OfficePaintManager2013::White);
                 drawIcon(p, rect, id, enabled ? OfficePaintManager2013::Black : OfficePaintManager2013::Gray);
@@ -2828,9 +2828,9 @@ void OfficePaintManager2013::modifyColors()
     d.m_clrEditCtrlBorder    = QColor(171, 171, 171);
 
     d.m_clrMenubarBorder     = DrawHelpers::colorMakeLighter(m_clrBarDkShadow.rgb()); // m_clrMenuBorder
-    d.m_clrStatusBarText     = QColor(255, 255, 255);
-    d.m_clrBackgroundLight   = QColor(255, 255, 255); // m_clrMenuLight
-    d.m_clrDockBar           = QColor(255, 255, 255); 
+    d.m_clrStatusBarText     = QColor(220, 220, 220);
+    d.m_clrBackgroundLight   = QColor(30, 30, 30); // m_clrMenuLight
+    d.m_clrDockBar           = QColor(30, 30, 30); 
     d.m_clrControlGalleryLabel = m_clrBarShadow;
     d.m_crBorderShadow = m_clrBarShadow;
     d.m_clrGridLineColor = m_clrBarShadow;

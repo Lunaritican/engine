@@ -673,7 +673,7 @@ void EmbeddedFindReplaceWidget::initDialog()
 {
 	setWindowFlags(Qt::Window | Qt::Dialog | Qt::FramelessWindowHint);
 
-	setStyleSheet("background-color: #f3f3f3");
+	setStyleSheet("background-color: #262626");
 
 	setMinimumWidth(280);
 	setMaximumHeight(0);
@@ -687,13 +687,13 @@ void EmbeddedFindReplaceWidget::initDialog()
 
 	QPushButton:hover 
 	{
-		background: #E4EEFE;
+		background: #3A4E6E;
 	}
 
 	QPushButton:checked
 	{
-		border: 1px solid #B8B8B8;
-		background: #DBDBDB;
+		border: 1px solid #555555;
+		background: #3D3D3D;
 	}
 	);
 
@@ -787,7 +787,7 @@ void EmbeddedFindReplaceWidget::initDialog()
 	m_pNumberOfResultsFound->setPalette(palette);
 	
 	QFrame* bottomFrame = new QFrame();
-	bottomFrame->setStyleSheet("background-color: #c4c4c4");
+	bottomFrame->setStyleSheet("background-color: #3C3C3C");
 	bottomFrame->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Minimum);
 	bottomFrame->setFixedHeight(4);
 

@@ -351,6 +351,9 @@ QString OfficeStylePrivate::theme(const QString& str) const
         case OfficeStyle::Office2013Gray:
             strStyle += ":/res/Office2013Gray/";
             break;
+        case OfficeStyle::Office2013Black:
+            strStyle += ":/res/Office2013Black/";
+            break;
         default:
             Q_ASSERT(false);
             break;
@@ -372,7 +375,7 @@ IOfficePaintManager* OfficeStylePrivate::officePaintManager() const
 void OfficeStylePrivate::makePaintManager()
 {
     QTN_P(OfficeStyle)
-    if (p.getTheme() == OfficeStyle::Office2013White || p.getTheme() == OfficeStyle::Office2013Gray)
+    if (p.getTheme() == OfficeStyle::Office2013White || p.getTheme() == OfficeStyle::Office2013Gray || p.getTheme() == OfficeStyle::Office2013Black)
         setPaintManager(*new OfficePaintManager2013(&p));
     else
         setPaintManager(*new OfficePaintManager(&p));
@@ -509,8 +512,39 @@ void OfficeStyle::setTheme(Theme theme)
     {
         d.m_themeType = theme;
         clearCache();
+        d.updateColors();
         d.makePaintManager();
         d.refreshMetrics();
+
+        // Existing widgets were polish()'d with the colors computed for the
+        // PREVIOUS theme (or the constructor's default theme, if this is the
+        // first setTheme() call) -- updateColors() above only refreshes the
+        // style's own cached QColor members, it does not touch any widget's
+        // QPalette. Without a re-polish, already-created widgets (ribbon
+        // group captions, buttons, etc.) keep showing stale/default colors,
+        // which is why text can look wrong even though newly drawn
+        // (non-palette-based) fills already reflect the new theme.
+        //
+        // NOTE: deliberately NOT filtering by `w->style() == this` here.
+        // Callers (see RobloxRibbonMainWindow::initialize()) commonly call
+        // setTheme() BEFORE qApp->setStyle(this) has run, so at this point
+        // every widget's style() still reports the OLD/default style, not
+        // `this` -- a `w->style() == this` filter would make this loop a
+        // no-op for the exact case it exists to fix. Calling polish(w) with
+        // `this` explicitly (rather than relying on w->style()) is what
+        // actually applies this style's palette, regardless of what
+        // QApplication::style() happens to be at the moment this runs.
+        QWidgetList widgets = QApplication::allWidgets();
+        for (int i = 0; i < widgets.size(); ++i)
+        {
+            QWidget* w = widgets.at(i);
+            if (w)
+            {
+                unpolish(w);
+                polish(w);
+                w->update();
+            }
+        }
     }
 }
 

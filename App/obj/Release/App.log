@@ -1,48 +1,48 @@
-﻿Build started 8/27/2026 3:30:15 AM.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" on node 3 (Build target(s)).
+﻿Build started 8/31/2026 7:22:49 AM.
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" on node 4 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2) on node 4 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2) on node 5 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 2 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 5 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5) on node 1 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5) on node 4 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetTargetPath target(s)).
+     5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (7) on node 1 (GetTargetPath target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6) on node 3 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7) on node 4 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (9) on node 3 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8) on node 3 (GetTargetPath target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (8) on node 2 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9) on node 2 (GetTargetPath target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:2) on node 4 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:2) on node 5 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5:2) on node 1 (GetNativeManifest target(s)).
+     8>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (7:2) on node 1 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:2) on node 4 (GetNativeManifest target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 2 (GetNativeManifest target(s)).
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 5 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetNativeManifest target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8:2) on node 3 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (8:2) on node 2 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:2) on node 2 (GetNativeManifest target(s)).
+     8>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (9:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetNativeManifest target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:2) on node 4 (GetNativeManifest target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetNativeManifest target(s)).
      1>PreBuildEvent:
          @echo off
          set size=0
@@ -66,47 +66,1131 @@
          Comparing files tmp.h and INCLUDE\SECURITY\RANDOMCONSTANT.H
          FC: no differences encountered
          
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (5:3) on node 1 (GetResolvedLinkLibs target(s)).
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yc"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP util\stdafx.cpp
+         stdafx.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP ..\ClientShared\CountersClient.cpp ..\ClientShared\RobloxServicesTools.cpp Gui\ChatOutput.cpp Gui\EquationDisplay.cpp Gui\GUI.cpp Gui\GuiDraw.cpp Gui\Widget.cpp Tool\AxisMoveTool.cpp Tool\AxisRotateTool.cpp Tool\CloneTool.cpp Tool\DragTool.cpp Tool\DragUtilities.cpp Tool\Dragger.cpp Tool\GameTool.cpp Tool\GrabTool.cpp Tool\GroupDragTool.cpp Tool\HammerTool.cpp Tool\MegaDragger.cpp Tool\PartDragTool.cpp Tool\RunDragger.cpp Tool\ToolsArrow.cpp Util\ContentProvider.cpp Util\Extents.cpp Util\Math.cpp Util\NormalId.cpp Util\Quaternion.cpp Util\RunStateOwner.cpp Util\UserInputBase.cpp Util\Utilities.cpp V8DataModel\Commands.cpp V8DataModel\DataModel.cpp V8DataModel\Explosion.cpp V8DataModel\JointInstance.cpp V8DataModel\ToolsSurface.cpp V8DataModel\Workspace.cpp V8Kernel\Body.cpp V8Kernel\Connector.cpp V8Kernel\Constants.cpp V8Kernel\Pair.cpp V8World\Ball.cpp V8World\Block.cpp V8World\Contact.cpp V8World\ContactStage.cpp V8World\IPipelined.cpp V8World\Joint.cpp V8World\Mechanism.cpp V8World\SleepStage.cpp V8World\World.cpp V8Xml\XmlElement.cpp V8Xml\XmlSerializer.cpp gui\ChatWidget.cpp gui\ProfanityFilter.cpp humanoid\Balancing.cpp humanoid\FallingDown.cpp humanoid\Flying.cpp humanoid\Freefall.cpp humanoid\GettingUp.cpp humanoid\Humanoid.cpp humanoid\HumanoidState.cpp humanoid\Jumping.cpp humanoid\MovingNoPhysicsBase.cpp humanoid\Ragdoll.cpp humanoid\Running.cpp humanoid\RunningBase.cpp humanoid\RunningNoPhysics.cpp humanoid\Seated.cpp humanoid\StatusInstance.cpp humanoid\StrafingNoPhysics.cpp humanoid\Swimming.cpp reflection\Callback.cpp reflection\Event.cpp reflection\reflection_function.cpp reflection\reflection_object.cpp reflection\reflection_property.cpp script\CoreScript.cpp script\DebuggerManager.cpp script\LuaArguments.cpp script\LuaAtomicClasses.cpp script\LuaBridge.cpp script\LuaCoreFunctions.cpp script\LuaEnum.cpp script\LuaInstanceBridge.cpp script\LuaLibrary.cpp script\LuaMemory.cpp script\LuaSettings.cpp script\LuaSignalBridge.cpp script\LuaSourceContainer.cpp script\LuaVM.cpp script\ModuleScript.cpp script\Script.cpp script\ScriptAnalyzer.cpp script\ScriptContext.cpp script\ScriptEvent.cpp script\ScriptStats.cpp script\ThreadRef.cpp security\FuzzyTokens.cpp security\SecurityContext.cpp solver\Constraint.cpp solver\ConstraintJacobian.cpp solver\Solver.cpp solver\SolverBody.cpp solver\SolverConfig.cpp solver\SolverKernel.cpp tool\AdvDragTool.cpp tool\AdvLuaDragTool.cpp tool\AdvLuaDragger.cpp tool\AdvMoveTool.cpp tool\AdvRotateTool.cpp tool\AdvRunDragger.cpp tool\DropTool.cpp tool\GroupDropTool.cpp tool\LuaDragTool.cpp tool\LuaDragger.cpp tool\MoveResizeJoinTool.cpp tool\NullTool.cpp tool\PartDropTool.cpp tool\ResizeTool.cpp util\Action.cpp util\Analytics.cpp util\AnimationId.cpp util\AsyncHttpQueue.cpp util\Axes.cpp util\Base64BinaryInputStream.cpp util\Base64BinaryOutputStream.cpp util\BrickColor.cpp util\CacheableContentProvider.cpp util\CameraSubject.cpp util\CellID.cpp util\Color.cpp util\ContentFilter.cpp util\ContentId.cpp util\ContentProviderJob.cpp util\Face.cpp util\Faces.cpp util\FileSystemIndependent.cpp util\Guid.cpp util\Handle.cpp util\HeartbeatInstance.cpp util\HitTest.cpp util\HttpAsync.cpp util\IndexBox.cpp util\IndexedMesh.cpp util\IndexedTree.cpp util\KeyCode.cpp util\KeywordFilter.cpp util\LegacyContentTable.cpp util\LuaWebService.cpp util\MD5Hasher.cpp util\MachineIdUploader.cpp util\MachineIdUploader_Windows.cpp util\MemoryStatsCommon.cpp util\MeshContentProvider.cpp util\MeshId.cpp util\MovementHistory.cpp util\Name.cpp util\NamedMutex.cpp util\PathInterpolatedCFrame.cpp util\PhysicalProperties.cpp util\Profiling.cpp util\ProgramMemoryChecker.cpp util\ProtectedString.cpp util\Rect.cpp util\Region2.cpp util\Region3.cpp util\Region3int16.cpp util\Region3int32.cpp util\RobloxGoogleAnalytics.cpp util\RunningAverage.cpp util\ScriptInformationProvider.cpp util\Sound.cpp util\SoundChannel.cpp util\SoundService.cpp util\SoundWorld.cpp util\SpanningEdge.cpp util\SpanningNode.cpp util\SpanningTree.cpp util\SpatialRegion.cpp util\Statistics.cpp util\SteppedInstance.cpp util\StreamRegion.cpp util\SystemAddress.cpp util\TextureContentProvider.cpp util\ThreadPool.cpp util\UDim.cpp util\URL.cpp util\UintSet.cpp util\Units.cpp util\Vector3int32.cpp util\WinHeap.cpp util\WinHttp.cpp util\WinInet.cpp util\Win\CheatEngine.cpp util\Win\FileSystem.cpp util\XboxHttp2.cpp util\quadedge.cpp util\rbxrandom.cpp util\standardout.cpp v8datamodel\Accoutrement.cpp v8datamodel\AdService.cpp v8datamodel\Adornment.cpp v8datamodel\AnimatableRootJoint.cpp v8datamodel\Animation.cpp v8datamodel\AnimationController.cpp v8datamodel\AnimationTrack.cpp v8datamodel\AnimationTrackState.cpp v8datamodel\Animator.cpp v8datamodel\ArcHandles.cpp v8datamodel\AssetService.cpp v8datamodel\Attachment.cpp v8datamodel\Backpack.cpp v8datamodel\BadgeService.cpp v8datamodel\BaseRenderJob.cpp v8datamodel\BasicPartInstance.cpp v8datamodel\BevelMesh.cpp v8datamodel\BillboardGui.cpp v8datamodel\Bindable.cpp v8datamodel\BlockMesh.cpp v8datamodel\CSGDictionaryService.cpp v8datamodel\CSGMesh.cpp v8datamodel\Camera.cpp v8datamodel\ChangeHistory.cpp v8datamodel\CharacterAppearance.cpp v8datamodel\CharacterMesh.cpp v8datamodel\ChatService.cpp v8datamodel\ClickDetector.cpp v8datamodel\CollectionService.cpp v8datamodel\ColorSequence.cpp v8datamodel\CommonVerbs.cpp v8datamodel\Configuration.cpp v8datamodel\ContextActionService.cpp v8datamodel\CookiesEngineService.cpp v8datamodel\CornerWedgeInstance.cpp v8datamodel\CustomEvent.cpp v8datamodel\CustomEventReceiver.cpp v8datamodel\CustomParticleEmitter.cpp v8datamodel\CylinderMesh.cpp v8datamodel\DataModelJob.cpp v8datamodel\DataModelMesh.cpp v8datamodel\DataStore.cpp v8datamodel\DataStoreService.cpp v8datamodel\DebrisService.cpp v8datamodel\DebugSettings.cpp v8datamodel\Decal.cpp v8datamodel\DialogChoice.cpp v8datamodel\DialogRoot.cpp v8datamodel\Effect.cpp v8datamodel\Enums.cpp v8datamodel\ExtrudedPartInstance.cpp v8datamodel\FaceInstance.cpp v8datamodel\FastLogSettings.cpp v8datamodel\Feature.cpp v8datamodel\FileMesh.cpp v8datamodel\Filters.cpp v8datamodel\Fire.cpp v8datamodel\Flag.cpp v8datamodel\FlagStand.cpp v8datamodel\FloorWire.cpp v8datamodel\FlyweightService.cpp v8datamodel\Folder.cpp v8datamodel\ForceField.cpp v8datamodel\Frame.cpp v8datamodel\FriendService.cpp v8datamodel\Game.cpp v8datamodel\GameBasicSettings.cpp v8datamodel\GamePassService.cpp v8datamodel\GameSettings.cpp v8datamodel\GamepadService.cpp v8datamodel\GeometryService.cpp v8datamodel\GlobalSettings.cpp v8datamodel\GroupService.cpp v8datamodel\GuiBase.cpp v8datamodel\GuiBase2d.cpp v8datamodel\GuiBase3d.cpp v8datamodel\GuiBuilder.cpp v8datamodel\GuiLayerCollector.cpp v8datamodel\GuiObject.cpp v8datamodel\GuiService.cpp v8datamodel\Gyro.cpp v8datamodel\HandleAdornment.cpp v8datamodel\Handles.cpp v8datamodel\HandlesBase.cpp v8datamodel\HapticService.cpp v8datamodel\Hopper.cpp v8datamodel\HttpRbxApiService.cpp v8datamodel\HttpService.cpp v8datamodel\ICharacterSubject.cpp v8datamodel\IEquipable.cpp v8datamodel\ImageButton.cpp v8datamodel\ImageLabel.cpp v8datamodel\InputObject.cpp v8datamodel\InsertService.cpp v8datamodel\JointsService.cpp v8datamodel\Keyframe.cpp v8datamodel\KeyframeSequence.cpp v8datamodel\KeyframeSequenceProvider.cpp v8datamodel\Light.cpp v8datamodel\Lighting.cpp v8datamodel\LocalWorkspace.cpp v8datamodel\LogService.cpp v8datamodel\LoginService.cpp v8datamodel\ManualJointHelper.cpp v8datamodel\MarketplaceService.cpp v8datamodel\MegaCluster.cpp v8datamodel\Message.cpp v8datamodel\ModelInstance.cpp v8datamodel\Mouse.cpp v8datamodel\MouseCommand.cpp v8datamodel\NonReplicatedCSGDictionaryService.cpp v8datamodel\NotificationService.cpp v8datamodel\NumberRange.cpp v8datamodel\NumberSequence.cpp v8datamodel\PVInstance.cpp v8datamodel\ParallelRampInstance.cpp v8datamodel\ParametricPartInstance.cpp v8datamodel\PartCookie.cpp v8datamodel\PartInstance.cpp v8datamodel\PartOperation.cpp v8datamodel\PartOperationAsset.cpp v8datamodel\PathfindingService.cpp v8datamodel\PersonalServerService.cpp v8datamodel\PhysicsInstructions.cpp v8datamodel\PhysicsService.cpp v8datamodel\PhysicsSettings.cpp v8datamodel\Platform.cpp v8datamodel\PlayerGui.cpp v8datamodel\PlayerMouse.cpp v8datamodel\PlayerScripts.cpp v8datamodel\PluginManager.cpp v8datamodel\PluginMouse.cpp v8datamodel\PointsService.cpp v8datamodel\Pose.cpp v8datamodel\PrismInstance.cpp v8datamodel\PyramidInstance.cpp v8datamodel\Remote.cpp v8datamodel\RenderHooksService.cpp v8datamodel\ReplicatedFirst.cpp v8datamodel\ReplicatedStorage.cpp v8datamodel\RightAngleRampInstance.cpp v8datamodel\RobloxReplicatedStorage.cpp v8datamodel\RootInstance.cpp v8datamodel\SafeChat.cpp v8datamodel\Scale9Frame.cpp v8datamodel\ScreenGui.cpp v8datamodel\ScriptMouseCommand.cpp v8datamodel\ScriptService.cpp v8datamodel\ScrollingFrame.cpp v8datamodel\Seat.cpp v8datamodel\Selection.cpp v8datamodel\SelectionBox.cpp v8datamodel\SelectionLasso.cpp v8datamodel\SelectionSphere.cpp v8datamodel\ServerScriptService.cpp v8datamodel\ServerStorage.cpp v8datamodel\SkateboardController.cpp v8datamodel\SkateboardPlatform.cpp v8datamodel\Sky.cpp v8datamodel\SleepingJob.cpp v8datamodel\Smoke.cpp v8datamodel\SocialService.cpp v8datamodel\SolidModelContentProvider.cpp v8datamodel\Sparkles.cpp v8datamodel\SpawnLocation.cpp v8datamodel\SpecialMesh.cpp v8datamodel\StarterPlayerService.cpp v8datamodel\Stats.cpp v8datamodel\StudioTool.cpp v8datamodel\StudioToolMouseCommand.cpp v8datamodel\StudioToolVerb.cpp v8datamodel\Surface.cpp v8datamodel\SurfaceGui.cpp v8datamodel\SurfaceSelection.cpp v8datamodel\Team.cpp v8datamodel\Teams.cpp v8datamodel\TeleportService.cpp v8datamodel\TerrainRegion.cpp v8datamodel\Test.cpp v8datamodel\TextBox.cpp v8datamodel\TextButton.cpp v8datamodel\TextLabel.cpp v8datamodel\TextService.cpp v8datamodel\TextureTrail.cpp v8datamodel\TimerService.cpp v8datamodel\Tool.cpp v8datamodel\ToolMouseCommand.cpp v8datamodel\ToolsModel.cpp v8datamodel\ToolsPart.cpp v8datamodel\TouchInputService.cpp v8datamodel\TouchTransmitter.cpp v8datamodel\TweenService.cpp v8datamodel\UserController.cpp v8datamodel\UserInputService.cpp v8datamodel\VehicleSeat.cpp v8datamodel\VideoAudioOutput.cpp v8datamodel\VideoFrame.cpp v8datamodel\VideoPlayback.cpp v8datamodel\VideoService.cpp v8datamodel\VirtualUser.cpp v8datamodel\Visit.cpp v8datamodel\legacy.cpp v8kernel\BulletShapeConnectors.cpp v8kernel\BuoyancyConnector.cpp v8kernel\Cofm.cpp v8kernel\ContactConnector.cpp v8kernel\Link.cpp v8kernel\Point.cpp v8kernel\PolyConnectors.cpp v8kernel\SimBody.cpp v8tree\Instance.cpp v8tree\Property.cpp v8tree\Service.cpp v8tree\Verb.cpp v8world\Assembly.cpp v8world\AssemblyHistory.cpp v8world\AssemblyStage.cpp v8world\BallCellContact.cpp v8world\BallPolyContact.cpp v8world\BulletContact.cpp v8world\BulletGeometryPoolObjects.cpp v8world\BulletShapeCellContact.cpp v8world\BulletShapeContact.cpp v8world\Buoyancy.cpp v8world\CellContact.cpp v8world\CleanStage.cpp v8world\Clump.cpp v8world\ContactManager.cpp v8world\ContactManagerSpatialHash.cpp v8world\Controller.cpp v8world\CornerWedgePoly.cpp v8world\Cylinder.cpp v8world\Edge.cpp v8world\EdgeBuffer.cpp v8world\EdgeStage.cpp v8world\GlueJoint.cpp v8world\GroundStage.cpp v8world\HumanoidStage.cpp v8world\IMoving.cpp v8world\IWorldStage.cpp v8world\JointBuilder.cpp v8world\JointStage.cpp v8world\KDTree.cpp v8world\KernelJoint.cpp v8world\MacroTypes.cpp v8world\MaterialProperties.cpp v8world\MechToAssemblyStage.cpp v8world\MegaClusterPoly.cpp v8world\Mesh.cpp v8world\Motor6DJoint.cpp v8world\MotorJoint.cpp v8world\MovingAssemblyStage.cpp v8world\MovingStage.cpp v8world\MutilJoint.cpp v8world\ParallelRampPoly.cpp v8world\Poly.cpp v8world\PolyCellContact.cpp v8world\PolyContact.cpp v8world\PolyPolyContact.cpp v8world\Primitive.cpp v8world\PrismPoly.cpp v8world\PyramidPoly.cpp v8world\RightAngleRampPoly.cpp v8world\RigidJoint.cpp v8world\RotateJoint.cpp v8world\SendPhysics.cpp v8world\SimJob.cpp v8world\SimulateStage.cpp v8world\SmoothClusterGeometry.cpp v8world\SnapJoint.cpp v8world\SpatialFilter.cpp v8world\SpatialHashMultiRes.cpp v8world\StepJointsStage.cpp v8world\TerrainPartition.cpp v8world\TreeStage.cpp v8world\TriangleMesh.cpp v8world\WedgePoly.cpp v8world\WeldJoint.cpp v8xml\SerializerBinary.cpp v8xml\SerializerV2.cpp v8xml\WebParser.cpp v8xml\WebSerializer.cpp voxel2\MaterialTable.cpp voxel2\Mesher.cpp voxel\Cell.cpp voxel\Grid.Chunk.cpp voxel\Grid.cpp voxel\Serializer.cpp voxel\Util.cpp voxel\Voxelizer.cpp voxel\Water.cpp
+         CountersClient.cpp
+         RobloxServicesTools.cpp
+         ChatOutput.cpp
+         EquationDisplay.cpp
+         GUI.cpp
+         GuiDraw.cpp
+         Widget.cpp
+         AxisMoveTool.cpp
+         AxisRotateTool.cpp
+         CloneTool.cpp
+         DragTool.cpp
+         DragUtilities.cpp
+         Dragger.cpp
+         GameTool.cpp
+         GrabTool.cpp
+         GroupDragTool.cpp
+         HammerTool.cpp
+         MegaDragger.cpp
+         PartDragTool.cpp
+         RunDragger.cpp
+         ToolsArrow.cpp
+         ContentProvider.cpp
+         Extents.cpp
+         Math.cpp
+         NormalId.cpp
+         Quaternion.cpp
+         RunStateOwner.cpp
+         UserInputBase.cpp
+         Utilities.cpp
+         Commands.cpp
+         DataModel.cpp
+         Explosion.cpp
+         JointInstance.cpp
+         ToolsSurface.cpp
+         Workspace.cpp
+         Body.cpp
+         Connector.cpp
+         Constants.cpp
+         Pair.cpp
+         Ball.cpp
+         Block.cpp
+         Contact.cpp
+         ContactStage.cpp
+         IPipelined.cpp
+         Joint.cpp
+         Mechanism.cpp
+         SleepStage.cpp
+         World.cpp
+         XmlElement.cpp
+         XmlSerializer.cpp
+         ChatWidget.cpp
+         ProfanityFilter.cpp
+         Balancing.cpp
+         FallingDown.cpp
+         Flying.cpp
+         Freefall.cpp
+         GettingUp.cpp
+         Humanoid.cpp
+         HumanoidState.cpp
+         Jumping.cpp
+         MovingNoPhysicsBase.cpp
+         Ragdoll.cpp
+         Running.cpp
+         RunningBase.cpp
+         RunningNoPhysics.cpp
+         Seated.cpp
+         StatusInstance.cpp
+         StrafingNoPhysics.cpp
+         Swimming.cpp
+         Callback.cpp
+         Event.cpp
+         reflection_function.cpp
+         reflection_object.cpp
+         reflection_property.cpp
+         CoreScript.cpp
+         DebuggerManager.cpp
+         LuaArguments.cpp
+         LuaAtomicClasses.cpp
+         LuaBridge.cpp
+         LuaCoreFunctions.cpp
+         LuaEnum.cpp
+         LuaInstanceBridge.cpp
+         LuaLibrary.cpp
+         LuaMemory.cpp
+         LuaSettings.cpp
+         LuaSignalBridge.cpp
+         LuaSourceContainer.cpp
+         LuaVM.cpp
+         ModuleScript.cpp
+         Script.cpp
+         ScriptAnalyzer.cpp
+         ScriptContext.cpp
+         ScriptEvent.cpp
+         ScriptStats.cpp
+         ThreadRef.cpp
+         FuzzyTokens.cpp
+         SecurityContext.cpp
+         Constraint.cpp
+         ConstraintJacobian.cpp
+         Solver.cpp
+         SolverBody.cpp
+         SolverConfig.cpp
+         SolverKernel.cpp
+         AdvDragTool.cpp
+         AdvLuaDragTool.cpp
+         AdvLuaDragger.cpp
+         AdvMoveTool.cpp
+         AdvRotateTool.cpp
+         AdvRunDragger.cpp
+         DropTool.cpp
+         GroupDropTool.cpp
+         LuaDragTool.cpp
+         LuaDragger.cpp
+         MoveResizeJoinTool.cpp
+         NullTool.cpp
+         PartDropTool.cpp
+         ResizeTool.cpp
+         Action.cpp
+         Analytics.cpp
+         AnimationId.cpp
+         AsyncHttpQueue.cpp
+         Axes.cpp
+         Base64BinaryInputStream.cpp
+         Base64BinaryOutputStream.cpp
+         BrickColor.cpp
+         CacheableContentProvider.cpp
+         CameraSubject.cpp
+         CellID.cpp
+         Color.cpp
+         ContentFilter.cpp
+         ContentId.cpp
+         ContentProviderJob.cpp
+         Face.cpp
+         Faces.cpp
+         FileSystemIndependent.cpp
+         Guid.cpp
+         Handle.cpp
+         HeartbeatInstance.cpp
+         HitTest.cpp
+         HttpAsync.cpp
+         IndexBox.cpp
+         IndexedMesh.cpp
+         IndexedTree.cpp
+         KeyCode.cpp
+         KeywordFilter.cpp
+         LegacyContentTable.cpp
+         LuaWebService.cpp
+         MD5Hasher.cpp
+         MachineIdUploader.cpp
+         MachineIdUploader_Windows.cpp
+         MemoryStatsCommon.cpp
+         MeshContentProvider.cpp
+         MeshId.cpp
+         MovementHistory.cpp
+         Name.cpp
+         NamedMutex.cpp
+         PathInterpolatedCFrame.cpp
+         PhysicalProperties.cpp
+         Profiling.cpp
+         ProgramMemoryChecker.cpp
+         ProtectedString.cpp
+         Rect.cpp
+         Region2.cpp
+         Region3.cpp
+         Region3int16.cpp
+         Region3int32.cpp
+         RobloxGoogleAnalytics.cpp
+         RunningAverage.cpp
+         ScriptInformationProvider.cpp
+         Sound.cpp
+         SoundChannel.cpp
+         SoundService.cpp
+         SoundWorld.cpp
+         SpanningEdge.cpp
+         SpanningNode.cpp
+         SpanningTree.cpp
+         SpatialRegion.cpp
+         Statistics.cpp
+         SteppedInstance.cpp
+         StreamRegion.cpp
+         SystemAddress.cpp
+         TextureContentProvider.cpp
+         ThreadPool.cpp
+         UDim.cpp
+         URL.cpp
+         UintSet.cpp
+         Units.cpp
+         Vector3int32.cpp
+         WinHeap.cpp
+         WinHttp.cpp
+         WinInet.cpp
+         CheatEngine.cpp
+         FileSystem.cpp
+         XboxHttp2.cpp
+         quadedge.cpp
+         rbxrandom.cpp
+         standardout.cpp
+         Accoutrement.cpp
+         AdService.cpp
+         Adornment.cpp
+         AnimatableRootJoint.cpp
+         Animation.cpp
+         AnimationController.cpp
+         AnimationTrack.cpp
+         AnimationTrackState.cpp
+         Animator.cpp
+         ArcHandles.cpp
+         AssetService.cpp
+         Attachment.cpp
+         Backpack.cpp
+         BadgeService.cpp
+         BaseRenderJob.cpp
+         BasicPartInstance.cpp
+         BevelMesh.cpp
+         BillboardGui.cpp
+         Bindable.cpp
+         BlockMesh.cpp
+         CSGDictionaryService.cpp
+         CSGMesh.cpp
+         Camera.cpp
+         ChangeHistory.cpp
+         CharacterAppearance.cpp
+         CharacterMesh.cpp
+         ChatService.cpp
+         ClickDetector.cpp
+         CollectionService.cpp
+         ColorSequence.cpp
+         CommonVerbs.cpp
+         Configuration.cpp
+         ContextActionService.cpp
+         CookiesEngineService.cpp
+         CornerWedgeInstance.cpp
+         CustomEvent.cpp
+         CustomEventReceiver.cpp
+         CustomParticleEmitter.cpp
+         CylinderMesh.cpp
+         DataModelJob.cpp
+         DataModelMesh.cpp
+         DataStore.cpp
+         DataStoreService.cpp
+         DebrisService.cpp
+         DebugSettings.cpp
+         Decal.cpp
+         DialogChoice.cpp
+         DialogRoot.cpp
+         Effect.cpp
+         Enums.cpp
+         ExtrudedPartInstance.cpp
+         FaceInstance.cpp
+         FastLogSettings.cpp
+         Feature.cpp
+         FileMesh.cpp
+         Filters.cpp
+         Fire.cpp
+         Flag.cpp
+         FlagStand.cpp
+         FloorWire.cpp
+         FlyweightService.cpp
+         Folder.cpp
+         ForceField.cpp
+         Frame.cpp
+         FriendService.cpp
+         Game.cpp
+         GameBasicSettings.cpp
+         GamePassService.cpp
+         GameSettings.cpp
+         GamepadService.cpp
+         GeometryService.cpp
+         GlobalSettings.cpp
+         GroupService.cpp
+         GuiBase.cpp
+         GuiBase2d.cpp
+         GuiBase3d.cpp
+         GuiBuilder.cpp
+         GuiLayerCollector.cpp
+         GuiObject.cpp
+         GuiService.cpp
+         Gyro.cpp
+         HandleAdornment.cpp
+         Handles.cpp
+         HandlesBase.cpp
+         HapticService.cpp
+         Hopper.cpp
+         HttpRbxApiService.cpp
+         HttpService.cpp
+         ICharacterSubject.cpp
+         IEquipable.cpp
+         ImageButton.cpp
+         ImageLabel.cpp
+         InputObject.cpp
+         InsertService.cpp
+         JointsService.cpp
+         Keyframe.cpp
+         KeyframeSequence.cpp
+         KeyframeSequenceProvider.cpp
+         Light.cpp
+         Lighting.cpp
+         LocalWorkspace.cpp
+         LogService.cpp
+         LoginService.cpp
+         ManualJointHelper.cpp
+         MarketplaceService.cpp
+         MegaCluster.cpp
+         Message.cpp
+         ModelInstance.cpp
+         Mouse.cpp
+         MouseCommand.cpp
+         NonReplicatedCSGDictionaryService.cpp
+         NotificationService.cpp
+         NumberRange.cpp
+         NumberSequence.cpp
+         PVInstance.cpp
+         ParallelRampInstance.cpp
+         ParametricPartInstance.cpp
+         PartCookie.cpp
+         PartInstance.cpp
+         PartOperation.cpp
+         PartOperationAsset.cpp
+         PathfindingService.cpp
+         PersonalServerService.cpp
+         PhysicsInstructions.cpp
+         PhysicsService.cpp
+         PhysicsSettings.cpp
+         Platform.cpp
+         PlayerGui.cpp
+         PlayerMouse.cpp
+         PlayerScripts.cpp
+         PluginManager.cpp
+         PluginMouse.cpp
+         PointsService.cpp
+         Pose.cpp
+         PrismInstance.cpp
+         PyramidInstance.cpp
+         Remote.cpp
+         RenderHooksService.cpp
+         ReplicatedFirst.cpp
+         ReplicatedStorage.cpp
+         RightAngleRampInstance.cpp
+         RobloxReplicatedStorage.cpp
+         RootInstance.cpp
+         SafeChat.cpp
+         Scale9Frame.cpp
+         ScreenGui.cpp
+         ScriptMouseCommand.cpp
+         ScriptService.cpp
+         ScrollingFrame.cpp
+         Seat.cpp
+         Selection.cpp
+         SelectionBox.cpp
+         SelectionLasso.cpp
+         SelectionSphere.cpp
+         ServerScriptService.cpp
+         ServerStorage.cpp
+         SkateboardController.cpp
+         SkateboardPlatform.cpp
+         Sky.cpp
+         SleepingJob.cpp
+         Smoke.cpp
+         SocialService.cpp
+         SolidModelContentProvider.cpp
+         Sparkles.cpp
+         SpawnLocation.cpp
+         SpecialMesh.cpp
+         StarterPlayerService.cpp
+         Stats.cpp
+         StudioTool.cpp
+         StudioToolMouseCommand.cpp
+         StudioToolVerb.cpp
+         Surface.cpp
+         SurfaceGui.cpp
+         SurfaceSelection.cpp
+         Team.cpp
+         Teams.cpp
+         TeleportService.cpp
+         TerrainRegion.cpp
+         Test.cpp
+         TextBox.cpp
+         TextButton.cpp
+         TextLabel.cpp
+         TextService.cpp
+         TextureTrail.cpp
+         TimerService.cpp
+         Tool.cpp
+         ToolMouseCommand.cpp
+         ToolsModel.cpp
+         ToolsPart.cpp
+         TouchInputService.cpp
+         TouchTransmitter.cpp
+         TweenService.cpp
+         UserController.cpp
+         UserInputService.cpp
+         VehicleSeat.cpp
+         VideoAudioOutput.cpp
+         VideoFrame.cpp
+         VideoPlayback.cpp
+         VideoService.cpp
+         VirtualUser.cpp
+     1>v8datamodel\VideoService.cpp(289): warning C4101: 'e' : unreferenced local variable
+         Visit.cpp
+         legacy.cpp
+         BulletShapeConnectors.cpp
+         BuoyancyConnector.cpp
+         Cofm.cpp
+         ContactConnector.cpp
+         Link.cpp
+         Point.cpp
+         PolyConnectors.cpp
+         SimBody.cpp
+         Instance.cpp
+         Property.cpp
+         Service.cpp
+         Verb.cpp
+         Assembly.cpp
+         AssemblyHistory.cpp
+         AssemblyStage.cpp
+         BallCellContact.cpp
+         BallPolyContact.cpp
+         BulletContact.cpp
+         BulletGeometryPoolObjects.cpp
+         BulletShapeCellContact.cpp
+         BulletShapeContact.cpp
+         Buoyancy.cpp
+         CellContact.cpp
+         CleanStage.cpp
+         Clump.cpp
+         ContactManager.cpp
+         ContactManagerSpatialHash.cpp
+         Controller.cpp
+         CornerWedgePoly.cpp
+         Cylinder.cpp
+         Edge.cpp
+         EdgeBuffer.cpp
+         EdgeStage.cpp
+         GlueJoint.cpp
+         GroundStage.cpp
+         HumanoidStage.cpp
+         IMoving.cpp
+         IWorldStage.cpp
+         JointBuilder.cpp
+         JointStage.cpp
+         KDTree.cpp
+         KernelJoint.cpp
+         MacroTypes.cpp
+         MaterialProperties.cpp
+         MechToAssemblyStage.cpp
+         MegaClusterPoly.cpp
+         Mesh.cpp
+         Motor6DJoint.cpp
+         MotorJoint.cpp
+         MovingAssemblyStage.cpp
+         MovingStage.cpp
+         MutilJoint.cpp
+         ParallelRampPoly.cpp
+         Poly.cpp
+         PolyCellContact.cpp
+         PolyContact.cpp
+         PolyPolyContact.cpp
+         Primitive.cpp
+         PrismPoly.cpp
+         PyramidPoly.cpp
+         RightAngleRampPoly.cpp
+         RigidJoint.cpp
+         RotateJoint.cpp
+         SendPhysics.cpp
+         SimJob.cpp
+         SimulateStage.cpp
+         SmoothClusterGeometry.cpp
+         SnapJoint.cpp
+         SpatialFilter.cpp
+         SpatialHashMultiRes.cpp
+         StepJointsStage.cpp
+         TerrainPartition.cpp
+         TreeStage.cpp
+         TriangleMesh.cpp
+         WedgePoly.cpp
+         WeldJoint.cpp
+         SerializerBinary.cpp
+         SerializerV2.cpp
+         WebParser.cpp
+         WebSerializer.cpp
+         MaterialTable.cpp
+         Mesher.cpp
+         Cell.cpp
+         Grid.Chunk.cpp
+         Grid.cpp
+         Serializer.cpp
+         Util.cpp
+         Voxelizer.cpp
+         Water.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP reflection\type.cpp util\Shared\Http.cpp util\Shared\HttpPlatformImpl.cpp v8tree\EnumProperty.cpp
+         type.cpp
+         Http.cpp
+         HttpPlatformImpl.cpp
+         EnumProperty.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /openmp- /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP V8Kernel\Kernel.cpp
+         Kernel.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\Feature1.obj" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP v8world\Feature.cpp
+         Feature.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /bigobj /D "_SECURE_SCL=0" /Zm130 /MP v8datamodel\factoryregistration.cpp
+         factoryregistration.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\Value1.obj" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP v8datamodel\Value.cpp
+         Value.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /wd4996 /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP "Lua-5.1.4\src\lapi.c" "Lua-5.1.4\src\lauxlib.c" "Lua-5.1.4\src\lbaselib.c" "Lua-5.1.4\src\lcode.c" "Lua-5.1.4\src\ldblib.c" "Lua-5.1.4\src\ldebug.c" "Lua-5.1.4\src\ldo.c" "Lua-5.1.4\src\ldump.c" "Lua-5.1.4\src\lfunc.c" "Lua-5.1.4\src\lgc.c" "Lua-5.1.4\src\linit.c" "Lua-5.1.4\src\liolib.c" "Lua-5.1.4\src\llex.c" "Lua-5.1.4\src\lmathlib.c" "Lua-5.1.4\src\lmem.c" "Lua-5.1.4\src\loadlib.c" "Lua-5.1.4\src\lobject.c" "Lua-5.1.4\src\lopcodes.c" "Lua-5.1.4\src\loslib.c" "Lua-5.1.4\src\lparser.c" "Lua-5.1.4\src\lstate.c" "Lua-5.1.4\src\lstring.c" "Lua-5.1.4\src\lstrlib.c" "Lua-5.1.4\src\ltable.c" "Lua-5.1.4\src\ltablib.c" "Lua-5.1.4\src\ltm.c" "Lua-5.1.4\src\lundump.c" "Lua-5.1.4\src\lvm.c" "Lua-5.1.4\src\lzio.c"
+         lapi.c
+         lauxlib.c
+         lbaselib.c
+         lcode.c
+         ldblib.c
+         ldebug.c
+         ldo.c
+         ldump.c
+         lfunc.c
+         lgc.c
+         linit.c
+         liolib.c
+         llex.c
+         lmathlib.c
+         lmem.c
+         loadlib.c
+         lobject.c
+         lopcodes.c
+         loslib.c
+         lparser.c
+         lstate.c
+         lstring.c
+         lstrlib.c
+         ltable.c
+         ltablib.c
+         ltm.c
+         lundump.c
+         lvm.c
+         lzio.c
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /IC:\Trunk2012\Contribs\boost_1_56_0\lib /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\Release\App.pch" /Fo"obj\Release\\Grid1.obj" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP voxel2\Grid.cpp
+         Grid.cpp
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (7:3) on node 1 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     5>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 2 (GetResolvedLinkLibs target(s)).
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:3) on node 5 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:3) on node 4 (GetResolvedLinkLibs target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     2>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(345,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
-     2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:3) on node 2 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (8:3) on node 2 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:3) on node 3 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:3) on node 4 (GetResolvedLinkLibs target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     2>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(345,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
+     5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetResolvedLinkLibs target(s)).
+     8>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetResolvedLinkLibs target(s)).
+     2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetResolvedLinkLibs target(s)).
      6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:3) on node 4 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 5 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetResolvedLinkLibs target(s)).
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8:3) on node 3 (GetResolvedLinkLibs target(s)).
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (9:3) on node 3 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetResolvedLinkLibs target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Lib:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\App.lib" /NOLOGO obj\Release\HTList.obj
+         obj\Release\HTMemory.obj
+         obj\Release\HTParse.obj
+         obj\Release\HTString.obj
+         obj\Release\lz4.obj
+         obj\Release\lz4hc.obj
+         obj\Release\LuaCoreFunctions.obj
+         obj\Release\LuaSourceContainer.obj
+         obj\Release\LuaVM.obj
+         obj\Release\ModuleScript.obj
+         obj\Release\ScriptAnalyzer.obj
+         obj\Release\FuzzyTokens.obj
+         obj\Release\Constraint.obj
+         obj\Release\ConstraintJacobian.obj
+         obj\Release\Solver.obj
+         obj\Release\SolverBody.obj
+         obj\Release\SolverConfig.obj
+         obj\Release\SolverKernel.obj
+         obj\Release\FileSystemIndependent.obj
+         obj\Release\HttpAsync.obj
+         obj\Release\KeyCode.obj
+         obj\Release\MachineIdUploader.obj
+         obj\Release\MachineIdUploader_Windows.obj
+         obj\Release\md5.obj
+         obj\Release\MemoryStats.obj
+         obj\Release\MemoryStatsCommon.obj
+         obj\Release\MovementHistory.obj
+         obj\Release\NamedMutex.obj
+         obj\Release\PathInterpolatedCFrame.obj
+         obj\Release\PhysicalProperties.obj
+         obj\Release\ProgramMemoryChecker.obj
+         obj\Release\rbxrandom.obj
+         obj\Release\Region3int32.obj
+         obj\Release\RobloxGoogleAnalytics.obj
+         obj\Release\Analytics.obj
+         obj\Release\URL.obj
+         obj\Release\Http.obj
+         obj\Release\HttpCacheEntry.obj
+         obj\Release\HttpPlatformImpl.obj
+         obj\Release\Sound.obj
+         obj\Release\SoundService.obj
+         obj\Release\SpatialRegion.obj
+         obj\Release\stdafx.obj
+         obj\Release\StreamRegion.obj
+         obj\Release\CheatEngine.obj
+         obj\Release\FileSystem.obj
+         obj\Release\XboxHttp2.obj
+         obj\Release\xxhash.obj
+         obj\Release\AdService.obj
+         obj\Release\AnimationController.obj
+         obj\Release\AssetService.obj
+         obj\Release\Attachment.obj
+         obj\Release\BaseRenderJob.obj
+         obj\Release\ColorSequence.obj
+         obj\Release\ContextActionService.obj
+         obj\Release\CSGDictionaryService.obj
+         obj\Release\CSGMesh.obj
+         obj\Release\CustomParticleEmitter.obj
+         obj\Release\DataStore.obj
+         obj\Release\FlyweightService.obj
+         obj\Release\Folder.obj
+         obj\Release\GamepadService.obj
+         obj\Release\GroupService.obj
+         obj\Release\GuiLayerCollector.obj
+         obj\Release\HandleAdornment.obj
+         obj\Release\HapticService.obj
+         obj\Release\HttpRbxApiService.obj
+         obj\Release\HttpService.obj
+         obj\Release\InputObject.obj
+         obj\Release\Light.obj
+         obj\Release\LoginService.obj
+         obj\Release\LogService.obj
+         obj\Release\NonReplicatedCSGDictionaryService.obj
+         obj\Release\NotificationService.obj
+         obj\Release\NumberRange.obj
+         obj\Release\NumberSequence.obj
+         obj\Release\PartCookie.obj
+         obj\Release\PartOperationAsset.obj
+         obj\Release\PathfindingService.obj
+         obj\Release\PlayerScripts.obj
+         obj\Release\PointsService.obj
+         obj\Release\ReplicatedFirst.obj
+         obj\Release\RobloxReplicatedStorage.obj
+         obj\Release\ScrollingFrame.obj
+         obj\Release\PartOperation.obj
+         obj\Release\SelectionSphere.obj
+         obj\Release\SolidModelContentProvider.obj
+         obj\Release\StarterPlayerService.obj
+         obj\Release\TerrainRegion.obj
+         obj\Release\SurfaceGui.obj
+         obj\Release\DataStoreService.obj
+         obj\Release\Remote.obj
+         obj\Release\ReplicatedStorage.obj
+         obj\Release\ScriptService.obj
+         obj\Release\ServerScriptService.obj
+         obj\Release\ServerStorage.obj
+         obj\Release\SleepingJob.obj
+         obj\Release\TouchInputService.obj
+         obj\Release\Body.obj
+         obj\Release\BulletShapeConnectors.obj
+         obj\Release\BuoyancyConnector.obj
+         obj\Release\Cofm.obj
+         obj\Release\Connector.obj
+         obj\Release\Constants.obj
+         obj\Release\ContactConnector.obj
+         obj\Release\Kernel.obj
+         obj\Release\Link.obj
+         obj\Release\Pair.obj
+         obj\Release\Point.obj
+         obj\Release\PolyConnectors.obj
+         obj\Release\SimBody.obj
+         obj\Release\Assembly.obj
+         obj\Release\AssemblyHistory.obj
+         obj\Release\AssemblyStage.obj
+         obj\Release\BulletContact.obj
+         obj\Release\BulletGeometryPoolObjects.obj
+         obj\Release\BulletShapeCellContact.obj
+         obj\Release\BulletShapeContact.obj
+         obj\Release\Buoyancy.obj
+         obj\Release\CleanStage.obj
+         obj\Release\Clump.obj
+         obj\Release\ContactManager.obj
+         obj\Release\ContactManagerSpatialHash.obj
+         obj\Release\ContactStage.obj
+         obj\Release\Controller.obj
+         obj\Release\Cylinder.obj
+         obj\Release\Edge.obj
+         obj\Release\EdgeBuffer.obj
+         obj\Release\EdgeStage.obj
+         obj\Release\GlueJoint.obj
+         obj\Release\GroundStage.obj
+         obj\Release\HumanoidStage.obj
+         obj\Release\IMoving.obj
+         obj\Release\IPipelined.obj
+         obj\Release\IWorldStage.obj
+         obj\Release\Joint.obj
+         obj\Release\JointBuilder.obj
+         obj\Release\JointStage.obj
+         obj\Release\KDTree.obj
+         obj\Release\KernelJoint.obj
+         obj\Release\MacroTypes.obj
+         obj\Release\MaterialProperties.obj
+         obj\Release\Mechanism.obj
+         obj\Release\MechToAssemblyStage.obj
+         obj\Release\Motor6DJoint.obj
+         obj\Release\MotorJoint.obj
+         obj\Release\MovingAssemblyStage.obj
+         obj\Release\MovingStage.obj
+         obj\Release\MutilJoint.obj
+         obj\Release\Primitive.obj
+         obj\Release\RigidJoint.obj
+         obj\Release\RotateJoint.obj
+         obj\Release\SendPhysics.obj
+         obj\Release\SimJob.obj
+         obj\Release\SimulateStage.obj
+         obj\Release\SleepStage.obj
+         obj\Release\SmoothClusterGeometry.obj
+         obj\Release\SnapJoint.obj
+         obj\Release\SpatialFilter.obj
+         obj\Release\SpatialHashMultiRes.obj
+         obj\Release\StepJointsStage.obj
+         obj\Release\TerrainPartition.obj
+         obj\Release\TreeStage.obj
+         obj\Release\TriangleMesh.obj
+         obj\Release\WeldJoint.obj
+         obj\Release\World.obj
+         obj\Release\Ball.obj
+         obj\Release\BallCellContact.obj
+         obj\Release\BallPolyContact.obj
+         obj\Release\Block.obj
+         obj\Release\CellContact.obj
+         obj\Release\Contact.obj
+         obj\Release\CornerWedgePoly.obj
+         obj\Release\MegaClusterPoly.obj
+         obj\Release\Mesh.obj
+         obj\Release\ParallelRampPoly.obj
+         obj\Release\Poly.obj
+         obj\Release\PolyCellContact.obj
+         obj\Release\PolyContact.obj
+         obj\Release\PolyPolyContact.obj
+         obj\Release\PrismPoly.obj
+         obj\Release\PyramidPoly.obj
+         obj\Release\RightAngleRampPoly.obj
+         obj\Release\WedgePoly.obj
+         obj\Release\Accoutrement.obj
+         obj\Release\Backpack.obj
+         obj\Release\BadgeService.obj
+         obj\Release\BevelMesh.obj
+         obj\Release\Bindable.obj
+         obj\Release\BlockMesh.obj
+         obj\Release\Camera.obj
+         obj\Release\ChangeHistory.obj
+         obj\Release\CharacterAppearance.obj
+         obj\Release\CharacterMesh.obj
+         obj\Release\ChatService.obj
+         obj\Release\ClickDetector.obj
+         obj\Release\CollectionService.obj
+         obj\Release\Commands.obj
+         obj\Release\CommonVerbs.obj
+         obj\Release\Configuration.obj
+         obj\Release\CookiesEngineService.obj
+         obj\Release\CustomEvent.obj
+         obj\Release\CustomEventReceiver.obj
+         obj\Release\CylinderMesh.obj
+         obj\Release\DataModel.obj
+         obj\Release\DataModelJob.obj
+         obj\Release\DataModelMesh.obj
+         obj\Release\DebrisService.obj
+         obj\Release\DebugSettings.obj
+         obj\Release\Decal.obj
+         obj\Release\DialogChoice.obj
+         obj\Release\DialogRoot.obj
+         obj\Release\Effect.obj
+         obj\Release\Enums.obj
+         obj\Release\Explosion.obj
+         obj\Release\FaceInstance.obj
+         obj\Release\factoryregistration.obj
+         obj\Release\FastLogSettings.obj
+         obj\Release\Feature.obj
+         obj\Release\FileMesh.obj
+         obj\Release\Filters.obj
+         obj\Release\Fire.obj
+         obj\Release\Flag.obj
+         obj\Release\FlagStand.obj
+         obj\Release\FloorWire.obj
+         obj\Release\ForceField.obj
+         obj\Release\FriendService.obj
+         obj\Release\Game.obj
+         obj\Release\GameBasicSettings.obj
+         obj\Release\GamePassService.obj
+         obj\Release\GameSettings.obj
+         obj\Release\GeometryService.obj
+         obj\Release\GlobalSettings.obj
+         obj\Release\GuiBuilder.obj
+         obj\Release\Gyro.obj
+         obj\Release\Hopper.obj
+         obj\Release\ICharacterSubject.obj
+         obj\Release\IEquipable.obj
+         obj\Release\InsertService.obj
+         obj\Release\JointInstance.obj
+         obj\Release\JointsService.obj
+         obj\Release\legacy.obj
+         obj\Release\Lighting.obj
+         obj\Release\LocalWorkspace.obj
+         obj\Release\ManualJointHelper.obj
+         obj\Release\MarketplaceService.obj
+         obj\Release\Message.obj
+         obj\Release\ModelInstance.obj
+         obj\Release\Mouse.obj
+         obj\Release\MouseCommand.obj
+         obj\Release\PersonalServerService.obj
+         obj\Release\PhysicsInstructions.obj
+         obj\Release\PhysicsService.obj
+         obj\Release\PhysicsSettings.obj
+         obj\Release\PlayerMouse.obj
+         obj\Release\PluginManager.obj
+         obj\Release\PluginMouse.obj
+         obj\Release\PVInstance.obj
+         obj\Release\RenderHooksService.obj
+         obj\Release\RootInstance.obj
+         obj\Release\SafeChat.obj
+         obj\Release\ScriptMouseCommand.obj
+         obj\Release\Selection.obj
+         obj\Release\SkateboardController.obj
+         obj\Release\Sky.obj
+         obj\Release\Smoke.obj
+         obj\Release\SocialService.obj
+         obj\Release\Sparkles.obj
+         obj\Release\SpawnLocation.obj
+         obj\Release\SpecialMesh.obj
+         obj\Release\Stats.obj
+         obj\Release\Surface.obj
+         obj\Release\Team.obj
+         obj\Release\Teams.obj
+         obj\Release\TeleportService.obj
+         obj\Release\Test.obj
+         obj\Release\TextureTrail.obj
+         obj\Release\TimerService.obj
+         obj\Release\Tool.obj
+         obj\Release\ToolMouseCommand.obj
+         obj\Release\ToolsModel.obj
+         obj\Release\ToolsPart.obj
+         obj\Release\ToolsSurface.obj
+         obj\Release\TouchTransmitter.obj
+         obj\Release\UserController.obj
+         obj\Release\UserInputService.obj
+         obj\Release\VirtualUser.obj
+         obj\Release\Visit.obj
+         obj\Release\Workspace.obj
+         obj\Release\BasicPartInstance.obj
+         obj\Release\CornerWedgeInstance.obj
+         obj\Release\ExtrudedPartInstance.obj
+         obj\Release\MegaCluster.obj
+         obj\Release\ParallelRampInstance.obj
+         obj\Release\ParametricPartInstance.obj
+         obj\Release\PartInstance.obj
+         obj\Release\Platform.obj
+         obj\Release\PrismInstance.obj
+         obj\Release\PyramidInstance.obj
+         obj\Release\RightAngleRampInstance.obj
+         obj\Release\Seat.obj
+         obj\Release\SkateboardPlatform.obj
+         obj\Release\VehicleSeat.obj
+         obj\Release\BillboardGui.obj
+         obj\Release\Frame.obj
+         obj\Release\GuiBase.obj
+         obj\Release\GuiBase2d.obj
+         obj\Release\GuiObject.obj
+         obj\Release\GuiService.obj
+         obj\Release\ImageButton.obj
+         obj\Release\ImageLabel.obj
+         obj\Release\VideoAudioOutput.obj
+         obj\Release\VideoFrame.obj
+         obj\Release\VideoPlayback.obj
+         obj\Release\VideoService.obj
+         obj\Release\PlayerGui.obj
+         obj\Release\Scale9Frame.obj
+         obj\Release\ScreenGui.obj
+         obj\Release\TextBox.obj
+         obj\Release\TextButton.obj
+         obj\Release\TextLabel.obj
+         obj\Release\TextService.obj
+         obj\Release\TweenService.obj
+         obj\Release\Adornment.obj
+         obj\Release\ArcHandles.obj
+         obj\Release\GuiBase3d.obj
+         obj\Release\Handles.obj
+         obj\Release\HandlesBase.obj
+         obj\Release\SelectionBox.obj
+         obj\Release\SelectionLasso.obj
+         obj\Release\SurfaceSelection.obj
+         obj\Release\AnimatableRootJoint.obj
+         obj\Release\Animation.obj
+         obj\Release\AnimationTrack.obj
+         obj\Release\AnimationTrackState.obj
+         obj\Release\Animator.obj
+         obj\Release\Keyframe.obj
+         obj\Release\KeyframeSequence.obj
+         obj\Release\KeyframeSequenceProvider.obj
+         obj\Release\Pose.obj
+         obj\Release\StudioTool.obj
+         obj\Release\StudioToolMouseCommand.obj
+         obj\Release\StudioToolVerb.obj
+         obj\Release\SerializerBinary.obj
+         obj\Release\SerializerV2.obj
+         obj\Release\WebParser.obj
+         obj\Release\WebSerializer.obj
+         obj\Release\XmlElement.obj
+         obj\Release\XmlSerializer.obj
+         obj\Release\EnumProperty.obj
+         obj\Release\Instance.obj
+         obj\Release\Property.obj
+         obj\Release\Service.obj
+         obj\Release\Verb.obj
+         obj\Release\Action.obj
+         obj\Release\AnimationId.obj
+         obj\Release\AsyncHttpQueue.obj
+         obj\Release\Axes.obj
+         obj\Release\Base64BinaryInputStream.obj
+         obj\Release\Base64BinaryOutputStream.obj
+         obj\Release\BrickColor.obj
+         obj\Release\CacheableContentProvider.obj
+         obj\Release\CameraSubject.obj
+         obj\Release\CellID.obj
+         obj\Release\Color.obj
+         obj\Release\ContentFilter.obj
+         obj\Release\ContentId.obj
+         obj\Release\ContentProvider.obj
+         obj\Release\ContentProviderJob.obj
+         obj\Release\CountersClient.obj
+         obj\Release\Extents.obj
+         obj\Release\Face.obj
+         obj\Release\Faces.obj
+         obj\Release\format_string.obj
+         obj\Release\gpc.obj
+         obj\Release\Guid.obj
+         obj\Release\Handle.obj
+         obj\Release\Hash.obj
+         obj\Release\HeartbeatInstance.obj
+         obj\Release\HitTest.obj
+         obj\Release\IndexBox.obj
+         obj\Release\IndexedMesh.obj
+         obj\Release\IndexedTree.obj
+         obj\Release\KeywordFilter.obj
+         obj\Release\LegacyContentTable.obj
+         obj\Release\LuaWebService.obj
+         obj\Release\Math.obj
+         obj\Release\MD5Hasher.obj
+         obj\Release\MeshContentProvider.obj
+         obj\Release\MeshId.obj
+         obj\Release\Name.obj
+         obj\Release\NormalId.obj
+         obj\Release\Profiling.obj
+         obj\Release\ProtectedString.obj
+         obj\Release\quadedge.obj
+         obj\Release\Quaternion.obj
+         obj\Release\RbxStringTable.obj
+         obj\Release\Rect.obj
+         obj\Release\Region2.obj
+         obj\Release\Region3.obj
+         obj\Release\Region3int16.obj
+         obj\Release\RobloxServicesTools.obj
+         obj\Release\RunningAverage.obj
+         obj\Release\RunStateOwner.obj
+         obj\Release\ScriptInformationProvider.obj
+         obj\Release\SoundChannel.obj
+         obj\Release\SoundWorld.obj
+         obj\Release\SpanningEdge.obj
+         obj\Release\SpanningNode.obj
+         obj\Release\SpanningTree.obj
+         obj\Release\standardout.obj
+         obj\Release\Statistics.obj
+         obj\Release\SteppedInstance.obj
+         obj\Release\SystemAddress.obj
+         obj\Release\TextureContentProvider.obj
+         obj\Release\ThreadPool.obj
+         obj\Release\UDim.obj
+         obj\Release\UintSet.obj
+         obj\Release\Units.obj
+         obj\Release\UserInputBase.obj
+         obj\Release\Utilities.obj
+         obj\Release\Vector3int32.obj
+         obj\Release\WinHeap.obj
+         obj\Release\WinHttp.obj
+         obj\Release\WinInet.obj
+         obj\Release\CoreScript.obj
+         obj\Release\DebuggerManager.obj
+         obj\Release\LuaArguments.obj
+         obj\Release\LuaAtomicClasses.obj
+         obj\Release\LuaBridge.obj
+         obj\Release\LuaEnum.obj
+         obj\Release\LuaInstanceBridge.obj
+         obj\Release\LuaLibrary.obj
+         obj\Release\LuaMemory.obj
+         obj\Release\LuaSettings.obj
+         obj\Release\LuaSignalBridge.obj
+         obj\Release\Script.obj
+         obj\Release\ScriptContext.obj
+         obj\Release\ScriptEvent.obj
+         obj\Release\ScriptStats.obj
+         obj\Release\ThreadRef.obj
+         obj\Release\Callback.obj
+         obj\Release\Event.obj
+         obj\Release\reflection_function.obj
+         obj\Release\reflection_object.obj
+         obj\Release\reflection_property.obj
+         obj\Release\type.obj
+         obj\Release\Balancing.obj
+         obj\Release\FallingDown.obj
+         obj\Release\Flying.obj
+         obj\Release\Freefall.obj
+         obj\Release\GettingUp.obj
+         obj\Release\Humanoid.obj
+         obj\Release\HumanoidState.obj
+         obj\Release\Jumping.obj
+         obj\Release\MovingNoPhysicsBase.obj
+         obj\Release\Ragdoll.obj
+         obj\Release\Running.obj
+         obj\Release\RunningBase.obj
+         obj\Release\RunningNoPhysics.obj
+         obj\Release\Seated.obj
+         obj\Release\StatusInstance.obj
+         obj\Release\StrafingNoPhysics.obj
+         obj\Release\Swimming.obj
+         obj\Release\AdvDragTool.obj
+         obj\Release\AdvLuaDragger.obj
+         obj\Release\AdvLuaDragTool.obj
+         obj\Release\AdvMoveTool.obj
+         obj\Release\AdvRotateTool.obj
+         obj\Release\AdvRunDragger.obj
+         obj\Release\AxisMoveTool.obj
+         obj\Release\AxisRotateTool.obj
+         obj\Release\CloneTool.obj
+         obj\Release\Dragger.obj
+         obj\Release\DragTool.obj
+         obj\Release\DragUtilities.obj
+         obj\Release\DropTool.obj
+         obj\Release\GameTool.obj
+         obj\Release\GrabTool.obj
+         obj\Release\GroupDragTool.obj
+         obj\Release\GroupDropTool.obj
+         obj\Release\HammerTool.obj
+         obj\Release\LuaDragger.obj
+         obj\Release\LuaDragTool.obj
+         obj\Release\MegaDragger.obj
+         obj\Release\MoveResizeJoinTool.obj
+         obj\Release\NullTool.obj
+         obj\Release\PartDragTool.obj
+         obj\Release\PartDropTool.obj
+         obj\Release\ResizeTool.obj
+         obj\Release\RunDragger.obj
+         obj\Release\ToolsArrow.obj
+         obj\Release\SecurityContext.obj
+         obj\Release\ChatOutput.obj
+         obj\Release\ChatWidget.obj
+         obj\Release\EquationDisplay.obj
+         obj\Release\GUI.obj
+         obj\Release\GuiDraw.obj
+         obj\Release\ProfanityFilter.obj
+         obj\Release\Widget.obj
+         obj\Release\lapi.obj
+         obj\Release\lauxlib.obj
+         obj\Release\lbaselib.obj
+         obj\Release\lcode.obj
+         obj\Release\ldblib.obj
+         obj\Release\ldebug.obj
+         obj\Release\ldo.obj
+         obj\Release\ldump.obj
+         obj\Release\lfunc.obj
+         obj\Release\lgc.obj
+         obj\Release\linit.obj
+         obj\Release\liolib.obj
+         obj\Release\llex.obj
+         obj\Release\lmathlib.obj
+         obj\Release\lmem.obj
+         obj\Release\loadlib.obj
+         obj\Release\lobject.obj
+         obj\Release\lopcodes.obj
+         obj\Release\loslib.obj
+         obj\Release\lparser.obj
+         obj\Release\lstate.obj
+         obj\Release\lstring.obj
+         obj\Release\lstrlib.obj
+         obj\Release\ltable.obj
+         obj\Release\ltablib.obj
+         obj\Release\ltm.obj
+         obj\Release\lundump.obj
+         obj\Release\lvm.obj
+         obj\Release\lzio.obj
+         obj\Release\MaterialTable.obj
+         obj\Release\Mesher.obj
+         obj\Release\Cell.obj
+         obj\Release\Grid.Chunk.obj
+         obj\Release\Grid.obj
+         obj\Release\Serializer.obj
+         obj\Release\Util.obj
+         obj\Release\Voxelizer.obj
+         obj\Release\Water.obj
+         obj\Release\Feature1.obj
+         obj\Release\Value1.obj
+         obj\Release\\Grid1.obj
+     1>lparser.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
+     1>lcode.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
          App.vcxproj -> C:\Trunk2012\Build\App\bin\Release\App.lib
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (7:4) on node 1 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:4) on node 5 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     7>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
+     5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:4) on node 5 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (7:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (9:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     7>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      1>Done Building Project "C:\Trunk2012\Build\App\App.vcxproj" (Build target(s)).
 
 Build succeeded.
 
-Time Elapsed 00:00:04.36
+Time Elapsed 00:56:29.36

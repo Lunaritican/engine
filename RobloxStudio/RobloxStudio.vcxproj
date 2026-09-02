@@ -628,6 +628,7 @@ xcopy /E /Y "$(SolutionDir)BuiltInPlugins" "$(ProjectDir)$(OutDir)BuiltInPlugins
     <Moc Include="RobloxGameExplorer.h" />
     <Moc Include="RobloxChatWidget.h" />
     <Moc Include="PlayersDataManager.h" />
+    <ClInclude Include="resource.h" />
     <ClInclude Include="RobloxNetworkAccessManager.h" />
     <Moc Include="RobloxNetworkReply.h" />
     <Moc Include="RobloxPrizeAwarder.h" />
@@ -988,6 +989,9 @@ xcopy /E /Y "$(SolutionDir)BuiltInPlugins" "$(ProjectDir)$(OutDir)BuiltInPlugins
   </ItemGroup>
   <ItemGroup>
     <Library Include="..\SDL2\Win\2.0.4\SDL2.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="images\RobloxStudio.ico" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

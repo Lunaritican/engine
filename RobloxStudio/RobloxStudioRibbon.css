@@ -1,6 +1,6 @@
 QAbstractItemView
 {
-    selection-color: black;
+    selection-color: white;
     selection-background-color: transparent;
 }
 
@@ -11,34 +11,35 @@ QAbstractItemView::item
 
 QAbstractItemView::item:hover 
 {
-    border: 1px solid #F1CA58;
+    border: 1px solid #0E35A7;
     background: QLinearGradient(
         x1: 0, y1: 0, 
         x2: 0, y2: 1, 
-        stop: 0 #FDEEB3, 
-        stop: 1 #FDFDEB ); 
+        stop: 0 #02114C, 
+        stop: 1 #020214 ); 
 }
 
 QAbstractItemView::item:selected 
 {
-    border: 1px solid #FDFDEB;
+    border: 1px solid #020214;
 }
 
-QAbstractItemView::item:selected:active,QAbstractItemView::item:selected:!active
+QAbstractItemView::item:selected:active,
+QAbstractItemView::item:selected:!active
 {
     background: QLinearGradient(
         x1: 0, y1: 0, 
         x2: 0, y2: 1, 
-        stop: 0 #FFE374,
-        stop: 1 #FFE574 );
+        stop: 0 #001C8B,
+        stop: 1 #001A8B );
 }
 
 QComboBox QAbstractItemView
 { 
-    color: black;
+    color: white;
     selection-background-color: QLinearGradient(
         x1: 0, y1: 0, 
         x2: 0, y2: 1, 
-        stop: 0 #FFE374,
-        stop: 1 #FFE574 );
+        stop: 0 #001C8B,
+        stop: 1 #001A8B );
 }

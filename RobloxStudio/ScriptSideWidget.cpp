@@ -189,8 +189,7 @@ void ScriptSideWidget::toggleAllFolds(bool expand)
 void ScriptSideWidget::paintEvent(QPaintEvent* evt)
 {
 	QPainter painter(this);
-
-    painter.fillRect(rect(),QColor(Qt::lightGray).lighter(115));
+    painter.fillRect(rect(),QApplication::palette().color(QPalette::Base));
     painter.setFont(m_font);
 
     const QFontMetrics fm(m_font);
@@ -248,10 +247,10 @@ void ScriptSideWidget::paintEvent(QPaintEvent* evt)
 	// Breakpoints region
 	int xofsB = width() - (m_debugArea  + m_foldArea);
 	if (FFlag::LuaDebugger)
-		painter.fillRect(xofsB, 0, m_debugArea, height(),QColor(Qt::lightGray).lighter(120));
+		painter.fillRect(xofsB, 0, m_debugArea, height(),QApplication::palette().color(QPalette::Base));
 
     // Code Folding
-    painter.fillRect(xofs,0,m_foldArea,height(),QColor(Qt::lightGray).lighter(130));
+    painter.fillRect(xofs,0,m_foldArea,height(),QApplication::palette().color(QPalette::Base));
     block = m_pScriptEditor->firstVisibleBlock();
     while ( block.isValid() )
     {

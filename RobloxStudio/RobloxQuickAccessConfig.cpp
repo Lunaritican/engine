@@ -154,7 +154,7 @@ BaseListWidget::BaseListWidget(QWidget* parent)
 	setItemDelegate(new ActionItemDelegate(this));
 
 	setStyleSheet(STRINGIFY(
-		QTreeView::item:selected:!active { background: lightgray;}
+		QTreeView::item:selected:!active { background: #3A3A3A;}
 		QTreeView::item { border: none; }
 		));
 }
@@ -198,7 +198,7 @@ void BaseListWidget::drawRow(QPainter *painter, const QStyleOptionViewItem &opti
 	QTreeWidgetItem *pItem = itemFromIndex(index);
 	if (!pItem)
 	{
-		const QColor c = QColor(233, 233, 233);
+		const QColor c = QColor(45, 45, 45);
         painter->fillRect(option.rect, c);
         opt.palette.setColor(QPalette::AlternateBase, c);
 	}

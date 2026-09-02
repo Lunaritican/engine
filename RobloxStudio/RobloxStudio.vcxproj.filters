@@ -773,6 +773,9 @@
     <ClInclude Include="ui_TeamCreate.h">
       <Filter>Generated Files</Filter>
     </ClInclude>
+    <ClInclude Include="resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
   <ItemGroup>
     <Uic Include="RBXMainWindow.ui">
@@ -1166,5 +1169,10 @@
   </ItemGroup>
   <ItemGroup>
     <Library Include="..\SDL2\Win\2.0.4\SDL2.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="images\RobloxStudio.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
   </ItemGroup>
 </Project>

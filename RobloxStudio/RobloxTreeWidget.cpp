@@ -569,21 +569,21 @@ void RobloxTreeWidgetItem::setViewState()
 	if (pTreeWidget->isFilterEmpty())
 	{
 		setExpanded(data(1, ExpandRole).toBool());
-		setTextColor(0, Qt::black);
+		setTextColor(0, QApplication::palette().color(QPalette::Text));
 		setHidden(false);
 		setDisabled(false);
 	}
 	else if (pTreeWidget->isFoundItem(getInstance()))
 	{
 		setExpanded(true);
-		setTextColor(0, Qt::black);
+		setTextColor(0, QApplication::palette().color(QPalette::Text));
 		setHidden(false);
 		setDisabled(false);
 	}
 	else if (pTreeWidget->isAncestorOfFoundItem(getInstance()))
 	{
 		setExpanded(true);
-		setTextColor(0, Qt::gray);
+		setTextColor(0, QApplication::palette().color(QPalette::Text));
 		setHidden(false);
 		setDisabled(false);
 	}
@@ -971,39 +971,6 @@ RobloxTreeWidget::RobloxTreeWidget(boost::shared_ptr<RBX::DataModel> pDataModel)
 
 	if (!UpdateUIManager::Instance().getMainWindow().isRibbonStyle())
 	{
-		setStyleSheet(STRINGIFY(
-			QTreeView 
-			{
-				 show-decoration-selected: 1;
-				 selection-color: white;
-			}
-
-			QTreeView::item 
-			{
-				border: 1px solid transparent;
-			}
-
-			QTreeView::item:hover 
-			{
-				border: 1px solid #BFCDE4;
-				background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #E7EFFD, stop: 1 #CBDAF1);
-			}
-
-			QTreeView::item:selected 
-			{
-				border: 1px solid #567DBC;
-			}
-
-			QTreeView::item:selected:active
-			{
-				background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6EA1F1, stop: 1 #567DBC);
-			}
-
-			QTreeView::item:selected:!active 
-			{
-				background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop: 0 #6B9BE8, stop: 1 #577FBF);
-			}
-		) );
 	}
 
 	initTreeView(pDataModel);

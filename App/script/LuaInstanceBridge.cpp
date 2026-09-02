@@ -637,6 +637,12 @@ static void assignLuaValue(RBX::Reflection::Property p, lua_State *L, int index,
         return;
     }
 
+	const TypedPropertyDescriptor<RBX::ContentId>* contentProp = dynamic_cast<const TypedPropertyDescriptor<RBX::ContentId>*>(&p.getDescriptor());
+	if (contentProp != NULL)
+	{
+	    p.setValue<RBX::ContentId>(ContentId(throwable_lua_tostring(L, index)));
+  	    return;
+	}
 
 	const TypedPropertyDescriptor<RBX::Soundscape::SoundId>* soundProp = dynamic_cast<const TypedPropertyDescriptor<RBX::Soundscape::SoundId>*>(&p.getDescriptor());
 	if (soundProp!=NULL)

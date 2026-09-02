@@ -32,8 +32,9 @@ AutoSaveDialog::AutoSaveDialog(QWidget* Parent)
 #ifdef Q_WS_WIN32
 
     QString text = tr(
-        "<font size=4><b>An auto-save recovery file was detected!</b></font><br><br>"
-        "This means that Roblox Studio was not shut down properly and <u><i>may not have saved your data</i></u>!<br><br>"
+		"<font color=\"#DCDCDC\">"
+        "<font color=\"#DCDCDC\" size=4><b>An auto-save recovery file was detected!</b></font><br><br>"
+        "This means that Lunarix Studio was not shut down properly and <u><i>may not have saved your data</i></u>!<br><br>"
         "Do you want to load the auto-save recovery file?<br>"
         "<ul>"
         "    <li>"
@@ -49,13 +50,15 @@ AutoSaveDialog::AutoSaveDialog(QWidget* Parent)
         "        <font size=4><b><i>Delete</i></b></font> will ask to delete all auto-save files.<br>"
         "    </li>"
         "</ul>"
-        "<br><br>" );
+        "<br><br>"
+		"</font>" );
 
 #else
 
     QString text = tr(
-        "<font size=4><font size=6><b>An auto-save recovery file was detected!</b></font><br><br>"
-        "This means that Roblox Studio was not shut down properly and <u><i>may not have saved your data</i></u>!<br><br>"
+		"<font color=\"#DCDCDC\">"
+        "<font color=\"#DCDCDC\" size=4><b>An auto-save recovery file was detected!</b></font><br><br>"
+        "This means that Lunarix Studio was not shut down properly and <u><i>may not have saved your data</i></u>!<br><br>"
         "Do you want to load the auto-save recovery file?<br>"
         "<ul>"
         "    <li>"
@@ -71,10 +74,17 @@ AutoSaveDialog::AutoSaveDialog(QWidget* Parent)
         "        <font size=5><b><i>Delete</i></b></font> will ask to delete all auto-save files.<br>"
         "    </li>"
         "</ul>"
-        "<br><br></font>" );
+        "<br><br></font>"
+		"</font>" );
 
 #endif
 
+    m_UI.label->setStyleSheet(
+        "QLabel {"
+        "color: #DCDCDC;"
+        "background-color: transparent;"
+        "}"
+    );
     m_UI.label->setText(text);
 
     connect(m_UI.openButton,SIGNAL(clicked()),this,SLOT(onOpen()));

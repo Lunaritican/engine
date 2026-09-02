@@ -1652,7 +1652,7 @@ void RibbonPaintManager::drawBackstage(const QStyleOption* opt, QPainter* p, con
     Q_UNUSED(widget);
     if (const StyleOptionRibbonBackstage* optBackstage = qstyleoption_cast<const StyleOptionRibbonBackstage*>(opt)) 
     {
-        p->fillRect(opt->rect, QColor(255, 255, 255));
+        p->fillRect(opt->rect, QColor(30, 30, 30));
 
         QPixmap pixmap = cached(tr("BackstageTopBorder.png"));
         if (!pixmap.isNull())
@@ -1674,7 +1674,7 @@ void RibbonPaintManager::drawRibbonBackstageMenu(const QStyleOption* opt, QPaint
         bool dis = !(menuitem->state & QStyle::State_Enabled);
 
         QPalette pal = menuitem->palette;
-        QColor clrText = focus ? QColor(Qt::white) : helper().getColor(tr("Ribbon"), tr("BackstageMenuTextColor"), QColor(Qt::black));
+        QColor clrText = focus ? QColor(Qt::white) : helper().getColor(tr("Ribbon"), tr("BackstageMenuTextColor"), QColor(220, 220, 220));
         pal.setColor(QPalette::WindowText, clrText);
 
         QRect rcText(opt->rect);
@@ -1760,7 +1760,7 @@ bool RibbonPaintManager::drawRibbonBackstageSeparator(const QStyleOption* opt, Q
     bool ret = false;
     if (const QStyleOptionFrameV3* f = qstyleoption_cast<const QStyleOptionFrameV3*>(opt)) 
     {
-        p->fillRect(opt->rect, QColor(255, 255, 255));
+        p->fillRect(opt->rect, QColor(30, 30, 30));
 
         if (f->frameShape == QFrame::HLine)
         {
@@ -1887,7 +1887,7 @@ void RibbonPaintManager2013::drawRibbonBar(const QStyleOption* option, QPainter*
     QTN_D_STYLE(RibbonStyle)
     if (const StyleOptionRibbon* optRibbonBar = qstyleoption_cast<const StyleOptionRibbon*>(option))
     {
-		p->fillRect(optRibbonBar->rect, optRibbonBar->isBackstageVisible ? QColor(255, 255, 255) : d.m_clrRibbonFace.darker(105));
+		p->fillRect(optRibbonBar->rect, optRibbonBar->isBackstageVisible ? QColor(30, 30, 30) : d.m_clrRibbonFace.darker(105));
 
         if (!optRibbonBar->pixTitleBackground.isNull())
         {
@@ -2627,7 +2627,7 @@ void RibbonPaintManager2013::drawPopupResizeGripper(const QStyleOption* opt, QPa
         {
             for (int x = 0; x < 3 - y; x++)
             {
-                p->fillRect(QRect(QPoint(pt.x() + 1 - x * 4, pt.y() + 1 - y * 4), QSize(2, 2)), QColor(255, 255, 255));
+                p->fillRect(QRect(QPoint(pt.x() + 1 - x * 4, pt.y() + 1 - y * 4), QSize(2, 2)), QColor(90, 90, 90));
                 p->fillRect(QRect(QPoint(pt.x() + 0 - x * 4, pt.y() + 0 - y * 4), QSize(2, 2)), d.m_clrToolbarSeparator);
             }
         }
@@ -2819,7 +2819,7 @@ bool RibbonPaintManager2013::drawRibbonBackstageSeparator(const QStyleOption* op
     bool ret = false;
     if (const QStyleOptionFrameV3* f = qstyleoption_cast<const QStyleOptionFrameV3*>(opt)) 
     {
-        p->fillRect(opt->rect, QColor(255, 255, 255));
+        p->fillRect(opt->rect, QColor(30, 30, 30));
 
         if (f->frameShape == QFrame::HLine)
         {
@@ -2857,8 +2857,8 @@ void RibbonPaintManager2013::modifyColors()
     d.m_clrRibbonFace = m_clrBarFace;
     m_clrRibbonGroupsFill = m_clrBarLight;
     d.m_clrRibbonGroupCaptionText = m_clrBarText;
-    d.m_clrControlGallerySelected = QColor(255, 255, 255);
-    d.m_clrControlGalleryNormal   = QColor(255, 255, 255);
+    d.m_clrControlGallerySelected = QColor(45, 45, 45);
+    d.m_clrControlGalleryNormal   = QColor(45, 45, 45);
     d.m_clrControlGalleryBorder   = m_clrBarShadow;
 }
 
@@ -2897,7 +2897,7 @@ void RibbonPaintManager2013::drawRibbonSliderButton(const QStyleOption* opt, QPa
     }
     else
     {
-        clrLine = w && getParentWidget<const QStatusBar>(w) ? QColor(255, 255, 255) : m_clrBarText;
+        clrLine = w && getParentWidget<const QStatusBar>(w) ? QColor(220, 220, 220) : m_clrBarText;
     }
 
 
