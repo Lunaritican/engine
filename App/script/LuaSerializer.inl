@@ -258,6 +258,11 @@ private:
 #endif
 
 #ifdef LUAVM_DESERIALIZER
+
+static const int kMaxProtoNesting = 64;
+static const int kMaxProtoSize = 1 << 20;
+static const int kMaxStringCount = 1 << 20;
+
 class LuaDeserializer
 {
 public:
@@ -378,8 +383,8 @@ private:
 
         void seekg(size_t newoffset)
         {
-            RBXASSERT_VERY_FAST(newoffset <= data.size());
-
+            if (newoffset > data.size())
+                throw std::runtime_error("RSB1: bad seek");
             offset = newoffset;
         }
 
@@ -420,7 +425,7 @@ private:
         
         ss.seekg(streamStart + 4);
         
-        return readProto(ss, strings, L, source, modkey);
+        return readProto(ss, strings, L, source, modkey, 0);
     }
     
     static unsigned char readByte(VectorStream& ss)
@@ -448,33 +453,47 @@ private:
     {
         unsigned int index = readInt(ss);
         
-        RBXASSERT_VERY_FAST(index <= strings.size());
-        
+        if (index > strings.size())
+            throw std::runtime_error("RSB1: bad string index");
         return index ? strings[index - 1] : NULL;
     }
     
-    static Proto* readProto(VectorStream& ss, const std::vector<TString*>& strings, lua_State* L, TString* source, unsigned int modkey)
+    static Proto* readProto(VectorStream& ss, const std::vector<TString*>& strings, lua_State* L, TString* source, unsigned int modkey, int depth)
     {
+        if (depth > kMaxProtoNesting)
+            throw std::runtime_error("RSB1: proto nesting too deep");
         Proto* p = luaF_newproto(L);
         
         p->source = source;
         
         p->sizep = readInt(ss);
+        if (p->sizep < 0 || p->sizep > kMaxProtoSize)
+            throw std::runtime_error("RSB1: bad sizep");
         p->p = luaM_newvector(L, p->sizep, Proto*);
-        
+
         p->sizek = readInt(ss);
+        if (p->sizek < 0 || p->sizek > kMaxProtoSize)
+            throw std::runtime_error("RSB1: bad sizek");
         p->k = luaM_newvector(L, p->sizek, TValue);
-        
+
         p->sizecode = readInt(ss);
+        if (p->sizecode < 0 || p->sizecode > kMaxProtoSize)
+            throw std::runtime_error("RSB1: bad sizecode");
         p->code = luaM_newvector(L, p->sizecode, InstructionV);
-        
+
         p->sizelocvars = readInt(ss);
+        if (p->sizelocvars < 0 || p->sizelocvars > kMaxProtoSize)
+            throw std::runtime_error("RSB1: bad sizelocvars");
         p->locvars = luaM_newvector(L, p->sizelocvars, LocVar);
-        
+
         p->sizelineinfo = readInt(ss);
+        if (p->sizelineinfo < 0 || p->sizelineinfo > kMaxProtoSize)
+            throw std::runtime_error("RSB1: bad sizelineinfo");
         p->lineinfo = luaM_newvector(L, p->sizelineinfo, int);
-        
+
         p->sizeupvalues = readInt(ss);
+        if (p->sizeupvalues < 0 || p->sizeupvalues > 255)
+            throw std::runtime_error("RSB1: bad sizeupvalues");
         p->upvalues = luaM_newvector(L, p->sizeupvalues, TString*);
         
         p->maxstacksize = readByte(ss);
@@ -539,7 +558,7 @@ private:
             p->code[i].v = readInt(ss) * modkey;
         
         for (int i = 0; i < p->sizep; ++i)
-            p->p[i] = readProto(ss, strings, L, source, modkey);
+            p->p[i] = readProto(ss, strings, L, source, modkey, depth + 1);
         
         return p;
     }

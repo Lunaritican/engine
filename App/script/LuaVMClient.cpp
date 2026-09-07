@@ -47,6 +47,10 @@ namespace LuaVM
         {
             return LuaDeserializer::deserialize(L, source.getBytecode(), chunkname, modkey);
         }
+        catch (const std::runtime_error&)
+        {
+            return LuaDeserializer::deserializeFailure(L, chunkname);
+        }
         catch (std::bad_alloc&)
         {
             return LuaDeserializer::deserializeFailure(L, chunkname);

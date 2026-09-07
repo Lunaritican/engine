@@ -116,11 +116,11 @@ static void initVersion1()
 	// INTERNALiosapparklsfBEZF, 51022ea8bfd3ad08f5f67d622850c65c056ca65a
 	RBX::Network::securityKey = RBX::rot13("51022rn8osq3nq08s5s67q622850p65p056pn65n");
 #elif defined(_WIN32)
-	//1.2.0pcplayerarklsfBEZF, sha1: 2490d2cc5f4a4986f88e188c039d074c10931c37, then rot13 and put below
-	RBX::Network::securityKey = RBX::rot13("2490q2pp5s4n4986s88r188p039q074p10931p37");
+	//1.3.0pcplayerarklsfBEZF, sha1: 86c83d8a2fb6bb39d70a049d8fb38f3b36543f91, then rot13 and put below
+	RBX::Network::securityKey = RBX::rot13("86p83q8n2so6oo39q70n049q8so38s3o36543s91");
 #elif defined(__APPLE__) && defined(__i386)
-	//1.2.0macplayerarklsfBEZF, sha1: 8b8938712e4475ed1d5a16078f81b79be0cf1d0a, then rot13 and put below
-	RBX::Network::securityKey = RBX::rot13("8o8938712r4475rq1q5n16078s81o79or0ps1q0n");
+	//1.3.0macplayerarklsfBEZF, sha1: 0c8bd5b0c2ecbfd8c08cb177db86a667443e89f8, then rot13 and put below
+	RBX::Network::securityKey = RBX::rot13("0p8oq5o0p2rposq8p08po177qo86n667443r89s8");
 #else
     #error "Unsupported platform"
 #endif

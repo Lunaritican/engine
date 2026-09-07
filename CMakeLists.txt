@@ -67,12 +67,6 @@ if(NOT RBX_SETTINGS_INITIALIZED)
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -mfloat-abi=softfp -MMD -MP" CACHE STRING "" FORCE)
     set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -mfloat-abi=softfp -MMD -MP" CACHE STRING "" FORCE)
 
-    # because we're compiling for armeabi-v7a then enable neon
-    if(ANDROID_ABI STREQUAL "armeabi-v7a")
-        set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -mfpu=neon" CACHE STRING "" FORCE)
-        set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -mfpu=neon" CACHE STRING "" FORCE)
-    endif()
-
     # Because we want to use breakpad, let's even put debug symbols into our release builds.
     # These will be stripped out by the NDK when we package up an APK.
     set(CMAKE_C_FLAGS "${CMAKE_C_FLAGS} -g" CACHE STRING "" FORCE)

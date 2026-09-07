@@ -1,16 +1,16 @@
-﻿Build started 8/31/2026 7:17:06 AM.
+﻿Build started 9/3/2026 6:18:19 AM.
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" on node 4 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2) on node 2 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 2 (GetTargetPath target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5) on node 1 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4) on node 4 (GetTargetPath target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6) on node 2 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6) on node 4 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (7) on node 3 (GetTargetPath target(s)).
@@ -19,7 +19,7 @@
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8) on node 3 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetTargetPath target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9) on node 4 (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9) on node 1 (GetTargetPath target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetTargetPath target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:2) on node 2 (GetNativeManifest target(s)).
@@ -28,21 +28,21 @@
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:2) on node 1 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:2) on node 2 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:2) on node 1 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetNativeManifest target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetNativeManifest target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (7:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      7>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 4 (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:2) on node 2 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:2) on node 4 (GetNativeManifest target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetNativeManifest target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8:2) on node 3 (GetNativeManifest target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetNativeManifest target(s)).
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetNativeManifest target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:2) on node 4 (GetNativeManifest target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetNativeManifest target(s)).
      1>PreBuildEvent:
          @echo off
          set size=0
@@ -65,595 +65,50 @@
          Comparing files tmp.h and INCLUDE\SECURITY\RANDOMCONSTANT.H
          FC: no differences encountered
          
-       ClCompile:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D RBX_RCC_SECURITY /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Yu"stdafx.h" /Fp"obj\ReleaseRcc\App.pch" /Fo"obj\ReleaseRcc\\" /Fd"obj\ReleaseRcc\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP script\LuaInstanceBridge.cpp
-         LuaInstanceBridge.cpp
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\Include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I"C:\Trunk2012\Contribs\cpp-netlib-0.11.0-final" /I"C:\Trunk2012\Contribs\windows\x86\curl\curl-7.43.0\include" /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /I"C:\Trunk2012\Contribs\w3c-libwww-5.4.0\Library\src" /I.\include /I..\Base\include /I..\fmod\include /I".\lua-5.1.4\src" /I..\Rendering /I..\Rendering\g3d\include /I..\Rendering\g3d\zlib /I..\Rendering\RbxG3D\include /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\GfxVideo\include /I..\Network\include /I..\RBXCookies /I..\Log\Include /I..\ClientShared /I..\App.BulletPhysics /I..\Win /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D CURL_STATICLIB /D WWW_MSWINDOWS /D NDEBUG /D _LIB /D _RELEASE /D RBX_RCC_SECURITY /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\ReleaseRcc\\" /Fd"obj\ReleaseRcc\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /Zm130 /MP v8tree\EnumProperty.cpp
-         EnumProperty.cpp
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:3) on node 1 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\CSG\CSG.vcxproj" (7:3) on node 3 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:3) on node 1 (GetResolvedLinkLibs target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     7>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetResolvedLinkLibs target(s)).
+     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:3) on node 4 (GetResolvedLinkLibs target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:3) on node 2 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 4 (GetResolvedLinkLibs target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:3) on node 4 (GetResolvedLinkLibs target(s)).
-       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(345,5): warning MSB8004: Intermediate Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Intermediate Directory.
-     9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetResolvedLinkLibs target(s)).
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetResolvedLinkLibs target(s)).
-     7>Done Building Project "C:\Trunk2012\Build\CSG\CSG.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8:3) on node 3 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetResolvedLinkLibs target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:3) on node 2 (GetResolvedLinkLibs target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:3) on node 2 (GetResolvedLinkLibs target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetResolvedLinkLibs target(s)).
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetResolvedLinkLibs target(s)).
      1>Lib:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\ReleaseRcc\App.lib" /NOLOGO obj\ReleaseRcc\HTList.obj
-         obj\ReleaseRcc\HTMemory.obj
-         obj\ReleaseRcc\HTParse.obj
-         obj\ReleaseRcc\HTString.obj
-         obj\ReleaseRcc\lz4.obj
-         obj\ReleaseRcc\lz4hc.obj
-         obj\ReleaseRcc\LuaCoreFunctions.obj
-         obj\ReleaseRcc\LuaSourceContainer.obj
-         obj\ReleaseRcc\LuaVM.obj
-         obj\ReleaseRcc\ModuleScript.obj
-         obj\ReleaseRcc\ScriptAnalyzer.obj
-         obj\ReleaseRcc\FuzzyTokens.obj
-         obj\ReleaseRcc\Constraint.obj
-         obj\ReleaseRcc\ConstraintJacobian.obj
-         obj\ReleaseRcc\Solver.obj
-         obj\ReleaseRcc\SolverBody.obj
-         obj\ReleaseRcc\SolverConfig.obj
-         obj\ReleaseRcc\SolverKernel.obj
-         obj\ReleaseRcc\FileSystemIndependent.obj
-         obj\ReleaseRcc\HttpAsync.obj
-         obj\ReleaseRcc\KeyCode.obj
-         obj\ReleaseRcc\MachineIdUploader.obj
-         obj\ReleaseRcc\MachineIdUploader_Windows.obj
-         obj\ReleaseRcc\md5.obj
-         obj\ReleaseRcc\MemoryStats.obj
-         obj\ReleaseRcc\MemoryStatsCommon.obj
-         obj\ReleaseRcc\MovementHistory.obj
-         obj\ReleaseRcc\NamedMutex.obj
-         obj\ReleaseRcc\PathInterpolatedCFrame.obj
-         obj\ReleaseRcc\PhysicalProperties.obj
-         obj\ReleaseRcc\ProgramMemoryChecker.obj
-         obj\ReleaseRcc\rbxrandom.obj
-         obj\ReleaseRcc\Region3int32.obj
-         obj\ReleaseRcc\RobloxGoogleAnalytics.obj
-         obj\ReleaseRcc\Analytics.obj
-         obj\ReleaseRcc\URL.obj
-         obj\ReleaseRcc\Http.obj
-         obj\ReleaseRcc\HttpCacheEntry.obj
-         obj\ReleaseRcc\HttpPlatformImpl.obj
-         obj\ReleaseRcc\Sound.obj
-         obj\ReleaseRcc\SoundService.obj
-         obj\ReleaseRcc\SpatialRegion.obj
-         obj\ReleaseRcc\stdafx.obj
-         obj\ReleaseRcc\StreamRegion.obj
-         obj\ReleaseRcc\CheatEngine.obj
-         obj\ReleaseRcc\FileSystem.obj
-         obj\ReleaseRcc\XboxHttp2.obj
-         obj\ReleaseRcc\xxhash.obj
-         obj\ReleaseRcc\AdService.obj
-         obj\ReleaseRcc\AnimationController.obj
-         obj\ReleaseRcc\AssetService.obj
-         obj\ReleaseRcc\Attachment.obj
-         obj\ReleaseRcc\BaseRenderJob.obj
-         obj\ReleaseRcc\ColorSequence.obj
-         obj\ReleaseRcc\ContextActionService.obj
-         obj\ReleaseRcc\CSGDictionaryService.obj
-         obj\ReleaseRcc\CSGMesh.obj
-         obj\ReleaseRcc\CustomParticleEmitter.obj
-         obj\ReleaseRcc\DataStore.obj
-         obj\ReleaseRcc\FlyweightService.obj
-         obj\ReleaseRcc\Folder.obj
-         obj\ReleaseRcc\GamepadService.obj
-         obj\ReleaseRcc\GroupService.obj
-         obj\ReleaseRcc\GuiLayerCollector.obj
-         obj\ReleaseRcc\HandleAdornment.obj
-         obj\ReleaseRcc\HapticService.obj
-         obj\ReleaseRcc\HttpRbxApiService.obj
-         obj\ReleaseRcc\HttpService.obj
-         obj\ReleaseRcc\InputObject.obj
-         obj\ReleaseRcc\Light.obj
-         obj\ReleaseRcc\LoginService.obj
-         obj\ReleaseRcc\LogService.obj
-         obj\ReleaseRcc\NonReplicatedCSGDictionaryService.obj
-         obj\ReleaseRcc\NotificationService.obj
-         obj\ReleaseRcc\NumberRange.obj
-         obj\ReleaseRcc\NumberSequence.obj
-         obj\ReleaseRcc\PartCookie.obj
-         obj\ReleaseRcc\PartOperationAsset.obj
-         obj\ReleaseRcc\PathfindingService.obj
-         obj\ReleaseRcc\PlayerScripts.obj
-         obj\ReleaseRcc\PointsService.obj
-         obj\ReleaseRcc\ReplicatedFirst.obj
-         obj\ReleaseRcc\RobloxReplicatedStorage.obj
-         obj\ReleaseRcc\ScrollingFrame.obj
-         obj\ReleaseRcc\PartOperation.obj
-         obj\ReleaseRcc\SelectionSphere.obj
-         obj\ReleaseRcc\SolidModelContentProvider.obj
-         obj\ReleaseRcc\StarterPlayerService.obj
-         obj\ReleaseRcc\TerrainRegion.obj
-         obj\ReleaseRcc\SurfaceGui.obj
-         obj\ReleaseRcc\DataStoreService.obj
-         obj\ReleaseRcc\Remote.obj
-         obj\ReleaseRcc\ReplicatedStorage.obj
-         obj\ReleaseRcc\ScriptService.obj
-         obj\ReleaseRcc\ServerScriptService.obj
-         obj\ReleaseRcc\ServerStorage.obj
-         obj\ReleaseRcc\SleepingJob.obj
-         obj\ReleaseRcc\TouchInputService.obj
-         obj\ReleaseRcc\Body.obj
-         obj\ReleaseRcc\BulletShapeConnectors.obj
-         obj\ReleaseRcc\BuoyancyConnector.obj
-         obj\ReleaseRcc\Cofm.obj
-         obj\ReleaseRcc\Connector.obj
-         obj\ReleaseRcc\Constants.obj
-         obj\ReleaseRcc\ContactConnector.obj
-         obj\ReleaseRcc\Kernel.obj
-         obj\ReleaseRcc\Link.obj
-         obj\ReleaseRcc\Pair.obj
-         obj\ReleaseRcc\Point.obj
-         obj\ReleaseRcc\PolyConnectors.obj
-         obj\ReleaseRcc\SimBody.obj
-         obj\ReleaseRcc\Assembly.obj
-         obj\ReleaseRcc\AssemblyHistory.obj
-         obj\ReleaseRcc\AssemblyStage.obj
-         obj\ReleaseRcc\BulletContact.obj
-         obj\ReleaseRcc\BulletGeometryPoolObjects.obj
-         obj\ReleaseRcc\BulletShapeCellContact.obj
-         obj\ReleaseRcc\BulletShapeContact.obj
-         obj\ReleaseRcc\Buoyancy.obj
-         obj\ReleaseRcc\CleanStage.obj
-         obj\ReleaseRcc\Clump.obj
-         obj\ReleaseRcc\ContactManager.obj
-         obj\ReleaseRcc\ContactManagerSpatialHash.obj
-         obj\ReleaseRcc\ContactStage.obj
-         obj\ReleaseRcc\Controller.obj
-         obj\ReleaseRcc\Cylinder.obj
-         obj\ReleaseRcc\Edge.obj
-         obj\ReleaseRcc\EdgeBuffer.obj
-         obj\ReleaseRcc\EdgeStage.obj
-         obj\ReleaseRcc\GlueJoint.obj
-         obj\ReleaseRcc\GroundStage.obj
-         obj\ReleaseRcc\HumanoidStage.obj
-         obj\ReleaseRcc\IMoving.obj
-         obj\ReleaseRcc\IPipelined.obj
-         obj\ReleaseRcc\IWorldStage.obj
-         obj\ReleaseRcc\Joint.obj
-         obj\ReleaseRcc\JointBuilder.obj
-         obj\ReleaseRcc\JointStage.obj
-         obj\ReleaseRcc\KDTree.obj
-         obj\ReleaseRcc\KernelJoint.obj
-         obj\ReleaseRcc\MacroTypes.obj
-         obj\ReleaseRcc\MaterialProperties.obj
-         obj\ReleaseRcc\Mechanism.obj
-         obj\ReleaseRcc\MechToAssemblyStage.obj
-         obj\ReleaseRcc\Motor6DJoint.obj
-         obj\ReleaseRcc\MotorJoint.obj
-         obj\ReleaseRcc\MovingAssemblyStage.obj
-         obj\ReleaseRcc\MovingStage.obj
-         obj\ReleaseRcc\MutilJoint.obj
-         obj\ReleaseRcc\Primitive.obj
-         obj\ReleaseRcc\RigidJoint.obj
-         obj\ReleaseRcc\RotateJoint.obj
-         obj\ReleaseRcc\SendPhysics.obj
-         obj\ReleaseRcc\SimJob.obj
-         obj\ReleaseRcc\SimulateStage.obj
-         obj\ReleaseRcc\SleepStage.obj
-         obj\ReleaseRcc\SmoothClusterGeometry.obj
-         obj\ReleaseRcc\SnapJoint.obj
-         obj\ReleaseRcc\SpatialFilter.obj
-         obj\ReleaseRcc\SpatialHashMultiRes.obj
-         obj\ReleaseRcc\StepJointsStage.obj
-         obj\ReleaseRcc\TerrainPartition.obj
-         obj\ReleaseRcc\TreeStage.obj
-         obj\ReleaseRcc\TriangleMesh.obj
-         obj\ReleaseRcc\WeldJoint.obj
-         obj\ReleaseRcc\World.obj
-         obj\ReleaseRcc\Ball.obj
-         obj\ReleaseRcc\BallCellContact.obj
-         obj\ReleaseRcc\BallPolyContact.obj
-         obj\ReleaseRcc\Block.obj
-         obj\ReleaseRcc\CellContact.obj
-         obj\ReleaseRcc\Contact.obj
-         obj\ReleaseRcc\CornerWedgePoly.obj
-         obj\ReleaseRcc\MegaClusterPoly.obj
-         obj\ReleaseRcc\Mesh.obj
-         obj\ReleaseRcc\ParallelRampPoly.obj
-         obj\ReleaseRcc\Poly.obj
-         obj\ReleaseRcc\PolyCellContact.obj
-         obj\ReleaseRcc\PolyContact.obj
-         obj\ReleaseRcc\PolyPolyContact.obj
-         obj\ReleaseRcc\PrismPoly.obj
-         obj\ReleaseRcc\PyramidPoly.obj
-         obj\ReleaseRcc\RightAngleRampPoly.obj
-         obj\ReleaseRcc\WedgePoly.obj
-         obj\ReleaseRcc\Accoutrement.obj
-         obj\ReleaseRcc\Backpack.obj
-         obj\ReleaseRcc\BadgeService.obj
-         obj\ReleaseRcc\BevelMesh.obj
-         obj\ReleaseRcc\Bindable.obj
-         obj\ReleaseRcc\BlockMesh.obj
-         obj\ReleaseRcc\Camera.obj
-         obj\ReleaseRcc\ChangeHistory.obj
-         obj\ReleaseRcc\CharacterAppearance.obj
-         obj\ReleaseRcc\CharacterMesh.obj
-         obj\ReleaseRcc\ChatService.obj
-         obj\ReleaseRcc\ClickDetector.obj
-         obj\ReleaseRcc\CollectionService.obj
-         obj\ReleaseRcc\Commands.obj
-         obj\ReleaseRcc\CommonVerbs.obj
-         obj\ReleaseRcc\Configuration.obj
-         obj\ReleaseRcc\CookiesEngineService.obj
-         obj\ReleaseRcc\CustomEvent.obj
-         obj\ReleaseRcc\CustomEventReceiver.obj
-         obj\ReleaseRcc\CylinderMesh.obj
-         obj\ReleaseRcc\DataModel.obj
-         obj\ReleaseRcc\DataModelJob.obj
-         obj\ReleaseRcc\DataModelMesh.obj
-         obj\ReleaseRcc\DebrisService.obj
-         obj\ReleaseRcc\DebugSettings.obj
-         obj\ReleaseRcc\Decal.obj
-         obj\ReleaseRcc\DialogChoice.obj
-         obj\ReleaseRcc\DialogRoot.obj
-         obj\ReleaseRcc\Effect.obj
-         obj\ReleaseRcc\Enums.obj
-         obj\ReleaseRcc\Explosion.obj
-         obj\ReleaseRcc\FaceInstance.obj
-         obj\ReleaseRcc\factoryregistration.obj
-         obj\ReleaseRcc\FastLogSettings.obj
-         obj\ReleaseRcc\Feature.obj
-         obj\ReleaseRcc\FileMesh.obj
-         obj\ReleaseRcc\Filters.obj
-         obj\ReleaseRcc\Fire.obj
-         obj\ReleaseRcc\Flag.obj
-         obj\ReleaseRcc\FlagStand.obj
-         obj\ReleaseRcc\FloorWire.obj
-         obj\ReleaseRcc\ForceField.obj
-         obj\ReleaseRcc\FriendService.obj
-         obj\ReleaseRcc\Game.obj
-         obj\ReleaseRcc\GameBasicSettings.obj
-         obj\ReleaseRcc\GamePassService.obj
-         obj\ReleaseRcc\GameSettings.obj
-         obj\ReleaseRcc\GeometryService.obj
-         obj\ReleaseRcc\GlobalSettings.obj
-         obj\ReleaseRcc\GuiBuilder.obj
-         obj\ReleaseRcc\Gyro.obj
-         obj\ReleaseRcc\Hopper.obj
-         obj\ReleaseRcc\ICharacterSubject.obj
-         obj\ReleaseRcc\IEquipable.obj
-         obj\ReleaseRcc\InsertService.obj
-         obj\ReleaseRcc\JointInstance.obj
-         obj\ReleaseRcc\JointsService.obj
-         obj\ReleaseRcc\legacy.obj
-         obj\ReleaseRcc\Lighting.obj
-         obj\ReleaseRcc\LocalWorkspace.obj
-         obj\ReleaseRcc\ManualJointHelper.obj
-         obj\ReleaseRcc\MarketplaceService.obj
-         obj\ReleaseRcc\Message.obj
-         obj\ReleaseRcc\ModelInstance.obj
-         obj\ReleaseRcc\Mouse.obj
-         obj\ReleaseRcc\MouseCommand.obj
-         obj\ReleaseRcc\PersonalServerService.obj
-         obj\ReleaseRcc\PhysicsInstructions.obj
-         obj\ReleaseRcc\PhysicsService.obj
-         obj\ReleaseRcc\PhysicsSettings.obj
-         obj\ReleaseRcc\PlayerMouse.obj
-         obj\ReleaseRcc\PluginManager.obj
-         obj\ReleaseRcc\PluginMouse.obj
-         obj\ReleaseRcc\PVInstance.obj
-         obj\ReleaseRcc\RenderHooksService.obj
-         obj\ReleaseRcc\RootInstance.obj
-         obj\ReleaseRcc\SafeChat.obj
-         obj\ReleaseRcc\ScriptMouseCommand.obj
-         obj\ReleaseRcc\Selection.obj
-         obj\ReleaseRcc\SkateboardController.obj
-         obj\ReleaseRcc\Sky.obj
-         obj\ReleaseRcc\Smoke.obj
-         obj\ReleaseRcc\SocialService.obj
-         obj\ReleaseRcc\Sparkles.obj
-         obj\ReleaseRcc\SpawnLocation.obj
-         obj\ReleaseRcc\SpecialMesh.obj
-         obj\ReleaseRcc\Stats.obj
-         obj\ReleaseRcc\Surface.obj
-         obj\ReleaseRcc\Team.obj
-         obj\ReleaseRcc\Teams.obj
-         obj\ReleaseRcc\TeleportService.obj
-         obj\ReleaseRcc\Test.obj
-         obj\ReleaseRcc\TextureTrail.obj
-         obj\ReleaseRcc\TimerService.obj
-         obj\ReleaseRcc\Tool.obj
-         obj\ReleaseRcc\ToolMouseCommand.obj
-         obj\ReleaseRcc\ToolsModel.obj
-         obj\ReleaseRcc\ToolsPart.obj
-         obj\ReleaseRcc\ToolsSurface.obj
-         obj\ReleaseRcc\TouchTransmitter.obj
-         obj\ReleaseRcc\UserController.obj
-         obj\ReleaseRcc\UserInputService.obj
-         obj\ReleaseRcc\VirtualUser.obj
-         obj\ReleaseRcc\Visit.obj
-         obj\ReleaseRcc\Workspace.obj
-         obj\ReleaseRcc\BasicPartInstance.obj
-         obj\ReleaseRcc\CornerWedgeInstance.obj
-         obj\ReleaseRcc\ExtrudedPartInstance.obj
-         obj\ReleaseRcc\MegaCluster.obj
-         obj\ReleaseRcc\ParallelRampInstance.obj
-         obj\ReleaseRcc\ParametricPartInstance.obj
-         obj\ReleaseRcc\PartInstance.obj
-         obj\ReleaseRcc\Platform.obj
-         obj\ReleaseRcc\PrismInstance.obj
-         obj\ReleaseRcc\PyramidInstance.obj
-         obj\ReleaseRcc\RightAngleRampInstance.obj
-         obj\ReleaseRcc\Seat.obj
-         obj\ReleaseRcc\SkateboardPlatform.obj
-         obj\ReleaseRcc\VehicleSeat.obj
-         obj\ReleaseRcc\BillboardGui.obj
-         obj\ReleaseRcc\Frame.obj
-         obj\ReleaseRcc\GuiBase.obj
-         obj\ReleaseRcc\GuiBase2d.obj
-         obj\ReleaseRcc\GuiObject.obj
-         obj\ReleaseRcc\GuiService.obj
-         obj\ReleaseRcc\ImageButton.obj
-         obj\ReleaseRcc\ImageLabel.obj
-         obj\ReleaseRcc\VideoAudioOutput.obj
-         obj\ReleaseRcc\VideoFrame.obj
-         obj\ReleaseRcc\VideoPlayback.obj
-         obj\ReleaseRcc\VideoService.obj
-         obj\ReleaseRcc\PlayerGui.obj
-         obj\ReleaseRcc\Scale9Frame.obj
-         obj\ReleaseRcc\ScreenGui.obj
-         obj\ReleaseRcc\TextBox.obj
-         obj\ReleaseRcc\TextButton.obj
-         obj\ReleaseRcc\TextLabel.obj
-         obj\ReleaseRcc\TextService.obj
-         obj\ReleaseRcc\TweenService.obj
-         obj\ReleaseRcc\Adornment.obj
-         obj\ReleaseRcc\ArcHandles.obj
-         obj\ReleaseRcc\GuiBase3d.obj
-         obj\ReleaseRcc\Handles.obj
-         obj\ReleaseRcc\HandlesBase.obj
-         obj\ReleaseRcc\SelectionBox.obj
-         obj\ReleaseRcc\SelectionLasso.obj
-         obj\ReleaseRcc\SurfaceSelection.obj
-         obj\ReleaseRcc\AnimatableRootJoint.obj
-         obj\ReleaseRcc\Animation.obj
-         obj\ReleaseRcc\AnimationTrack.obj
-         obj\ReleaseRcc\AnimationTrackState.obj
-         obj\ReleaseRcc\Animator.obj
-         obj\ReleaseRcc\Keyframe.obj
-         obj\ReleaseRcc\KeyframeSequence.obj
-         obj\ReleaseRcc\KeyframeSequenceProvider.obj
-         obj\ReleaseRcc\Pose.obj
-         obj\ReleaseRcc\StudioTool.obj
-         obj\ReleaseRcc\StudioToolMouseCommand.obj
-         obj\ReleaseRcc\StudioToolVerb.obj
-         obj\ReleaseRcc\SerializerBinary.obj
-         obj\ReleaseRcc\SerializerV2.obj
-         obj\ReleaseRcc\WebParser.obj
-         obj\ReleaseRcc\WebSerializer.obj
-         obj\ReleaseRcc\XmlElement.obj
-         obj\ReleaseRcc\XmlSerializer.obj
-         obj\ReleaseRcc\EnumProperty.obj
-         obj\ReleaseRcc\Instance.obj
-         obj\ReleaseRcc\Property.obj
-         obj\ReleaseRcc\Service.obj
-         obj\ReleaseRcc\Verb.obj
-         obj\ReleaseRcc\Action.obj
-         obj\ReleaseRcc\AnimationId.obj
-         obj\ReleaseRcc\AsyncHttpQueue.obj
-         obj\ReleaseRcc\Axes.obj
-         obj\ReleaseRcc\Base64BinaryInputStream.obj
-         obj\ReleaseRcc\Base64BinaryOutputStream.obj
-         obj\ReleaseRcc\BrickColor.obj
-         obj\ReleaseRcc\CacheableContentProvider.obj
-         obj\ReleaseRcc\CameraSubject.obj
-         obj\ReleaseRcc\CellID.obj
-         obj\ReleaseRcc\Color.obj
-         obj\ReleaseRcc\ContentFilter.obj
-         obj\ReleaseRcc\ContentId.obj
-         obj\ReleaseRcc\ContentProvider.obj
-         obj\ReleaseRcc\ContentProviderJob.obj
-         obj\ReleaseRcc\CountersClient.obj
-         obj\ReleaseRcc\Extents.obj
-         obj\ReleaseRcc\Face.obj
-         obj\ReleaseRcc\Faces.obj
-         obj\ReleaseRcc\format_string.obj
-         obj\ReleaseRcc\gpc.obj
-         obj\ReleaseRcc\Guid.obj
-         obj\ReleaseRcc\Handle.obj
-         obj\ReleaseRcc\Hash.obj
-         obj\ReleaseRcc\HeartbeatInstance.obj
-         obj\ReleaseRcc\HitTest.obj
-         obj\ReleaseRcc\IndexBox.obj
-         obj\ReleaseRcc\IndexedMesh.obj
-         obj\ReleaseRcc\IndexedTree.obj
-         obj\ReleaseRcc\KeywordFilter.obj
-         obj\ReleaseRcc\LegacyContentTable.obj
-         obj\ReleaseRcc\LuaWebService.obj
-         obj\ReleaseRcc\Math.obj
-         obj\ReleaseRcc\MD5Hasher.obj
-         obj\ReleaseRcc\MeshContentProvider.obj
-         obj\ReleaseRcc\MeshId.obj
-         obj\ReleaseRcc\Name.obj
-         obj\ReleaseRcc\NormalId.obj
-         obj\ReleaseRcc\Profiling.obj
-         obj\ReleaseRcc\ProtectedString.obj
-         obj\ReleaseRcc\quadedge.obj
-         obj\ReleaseRcc\Quaternion.obj
-         obj\ReleaseRcc\RbxStringTable.obj
-         obj\ReleaseRcc\Rect.obj
-         obj\ReleaseRcc\Region2.obj
-         obj\ReleaseRcc\Region3.obj
-         obj\ReleaseRcc\Region3int16.obj
-         obj\ReleaseRcc\RobloxServicesTools.obj
-         obj\ReleaseRcc\RunningAverage.obj
-         obj\ReleaseRcc\RunStateOwner.obj
-         obj\ReleaseRcc\ScriptInformationProvider.obj
-         obj\ReleaseRcc\SoundChannel.obj
-         obj\ReleaseRcc\SoundWorld.obj
-         obj\ReleaseRcc\SpanningEdge.obj
-         obj\ReleaseRcc\SpanningNode.obj
-         obj\ReleaseRcc\SpanningTree.obj
-         obj\ReleaseRcc\standardout.obj
-         obj\ReleaseRcc\Statistics.obj
-         obj\ReleaseRcc\SteppedInstance.obj
-         obj\ReleaseRcc\SystemAddress.obj
-         obj\ReleaseRcc\TextureContentProvider.obj
-         obj\ReleaseRcc\ThreadPool.obj
-         obj\ReleaseRcc\UDim.obj
-         obj\ReleaseRcc\UintSet.obj
-         obj\ReleaseRcc\Units.obj
-         obj\ReleaseRcc\UserInputBase.obj
-         obj\ReleaseRcc\Utilities.obj
-         obj\ReleaseRcc\Vector3int32.obj
-         obj\ReleaseRcc\WinHeap.obj
-         obj\ReleaseRcc\WinHttp.obj
-         obj\ReleaseRcc\WinInet.obj
-         obj\ReleaseRcc\CoreScript.obj
-         obj\ReleaseRcc\DebuggerManager.obj
-         obj\ReleaseRcc\LuaArguments.obj
-         obj\ReleaseRcc\LuaAtomicClasses.obj
-         obj\ReleaseRcc\LuaBridge.obj
-         obj\ReleaseRcc\LuaEnum.obj
-         obj\ReleaseRcc\LuaInstanceBridge.obj
-         obj\ReleaseRcc\LuaLibrary.obj
-         obj\ReleaseRcc\LuaMemory.obj
-         obj\ReleaseRcc\LuaSettings.obj
-         obj\ReleaseRcc\LuaSignalBridge.obj
-         obj\ReleaseRcc\Script.obj
-         obj\ReleaseRcc\ScriptContext.obj
-         obj\ReleaseRcc\ScriptEvent.obj
-         obj\ReleaseRcc\ScriptStats.obj
-         obj\ReleaseRcc\ThreadRef.obj
-         obj\ReleaseRcc\Callback.obj
-         obj\ReleaseRcc\Event.obj
-         obj\ReleaseRcc\reflection_function.obj
-         obj\ReleaseRcc\reflection_object.obj
-         obj\ReleaseRcc\reflection_property.obj
-         obj\ReleaseRcc\type.obj
-         obj\ReleaseRcc\Balancing.obj
-         obj\ReleaseRcc\FallingDown.obj
-         obj\ReleaseRcc\Flying.obj
-         obj\ReleaseRcc\Freefall.obj
-         obj\ReleaseRcc\GettingUp.obj
-         obj\ReleaseRcc\Humanoid.obj
-         obj\ReleaseRcc\HumanoidState.obj
-         obj\ReleaseRcc\Jumping.obj
-         obj\ReleaseRcc\MovingNoPhysicsBase.obj
-         obj\ReleaseRcc\Ragdoll.obj
-         obj\ReleaseRcc\Running.obj
-         obj\ReleaseRcc\RunningBase.obj
-         obj\ReleaseRcc\RunningNoPhysics.obj
-         obj\ReleaseRcc\Seated.obj
-         obj\ReleaseRcc\StatusInstance.obj
-         obj\ReleaseRcc\StrafingNoPhysics.obj
-         obj\ReleaseRcc\Swimming.obj
-         obj\ReleaseRcc\AdvDragTool.obj
-         obj\ReleaseRcc\AdvLuaDragger.obj
-         obj\ReleaseRcc\AdvLuaDragTool.obj
-         obj\ReleaseRcc\AdvMoveTool.obj
-         obj\ReleaseRcc\AdvRotateTool.obj
-         obj\ReleaseRcc\AdvRunDragger.obj
-         obj\ReleaseRcc\AxisMoveTool.obj
-         obj\ReleaseRcc\AxisRotateTool.obj
-         obj\ReleaseRcc\CloneTool.obj
-         obj\ReleaseRcc\Dragger.obj
-         obj\ReleaseRcc\DragTool.obj
-         obj\ReleaseRcc\DragUtilities.obj
-         obj\ReleaseRcc\DropTool.obj
-         obj\ReleaseRcc\GameTool.obj
-         obj\ReleaseRcc\GrabTool.obj
-         obj\ReleaseRcc\GroupDragTool.obj
-         obj\ReleaseRcc\GroupDropTool.obj
-         obj\ReleaseRcc\HammerTool.obj
-         obj\ReleaseRcc\LuaDragger.obj
-         obj\ReleaseRcc\LuaDragTool.obj
-         obj\ReleaseRcc\MegaDragger.obj
-         obj\ReleaseRcc\MoveResizeJoinTool.obj
-         obj\ReleaseRcc\NullTool.obj
-         obj\ReleaseRcc\PartDragTool.obj
-         obj\ReleaseRcc\PartDropTool.obj
-         obj\ReleaseRcc\ResizeTool.obj
-         obj\ReleaseRcc\RunDragger.obj
-         obj\ReleaseRcc\ToolsArrow.obj
-         obj\ReleaseRcc\SecurityContext.obj
-         obj\ReleaseRcc\ChatOutput.obj
-         obj\ReleaseRcc\ChatWidget.obj
-         obj\ReleaseRcc\EquationDisplay.obj
-         obj\ReleaseRcc\GUI.obj
-         obj\ReleaseRcc\GuiDraw.obj
-         obj\ReleaseRcc\ProfanityFilter.obj
-         obj\ReleaseRcc\Widget.obj
-         obj\ReleaseRcc\lapi.obj
-         obj\ReleaseRcc\lauxlib.obj
-         obj\ReleaseRcc\lbaselib.obj
-         obj\ReleaseRcc\lcode.obj
-         obj\ReleaseRcc\ldblib.obj
-         obj\ReleaseRcc\ldebug.obj
-         obj\ReleaseRcc\ldo.obj
-         obj\ReleaseRcc\ldump.obj
-         obj\ReleaseRcc\lfunc.obj
-         obj\ReleaseRcc\lgc.obj
-         obj\ReleaseRcc\linit.obj
-         obj\ReleaseRcc\liolib.obj
-         obj\ReleaseRcc\llex.obj
-         obj\ReleaseRcc\lmathlib.obj
-         obj\ReleaseRcc\lmem.obj
-         obj\ReleaseRcc\loadlib.obj
-         obj\ReleaseRcc\lobject.obj
-         obj\ReleaseRcc\lopcodes.obj
-         obj\ReleaseRcc\loslib.obj
-         obj\ReleaseRcc\lparser.obj
-         obj\ReleaseRcc\lstate.obj
-         obj\ReleaseRcc\lstring.obj
-         obj\ReleaseRcc\lstrlib.obj
-         obj\ReleaseRcc\ltable.obj
-         obj\ReleaseRcc\ltablib.obj
-         obj\ReleaseRcc\ltm.obj
-         obj\ReleaseRcc\lundump.obj
-         obj\ReleaseRcc\lvm.obj
-         obj\ReleaseRcc\lzio.obj
-         obj\ReleaseRcc\MaterialTable.obj
-         obj\ReleaseRcc\Mesher.obj
-         obj\ReleaseRcc\Cell.obj
-         obj\ReleaseRcc\Grid.Chunk.obj
-         obj\ReleaseRcc\Grid.obj
-         obj\ReleaseRcc\Serializer.obj
-         obj\ReleaseRcc\Util.obj
-         obj\ReleaseRcc\Voxelizer.obj
-         obj\ReleaseRcc\Water.obj
-         obj\ReleaseRcc\Feature1.obj
-         obj\ReleaseRcc\Value1.obj
-         obj\ReleaseRcc\\Grid1.obj
-     1>lparser.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
-     1>lcode.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
          App.vcxproj -> C:\Trunk2012\Build\App\bin\ReleaseRcc\App.lib
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (5:4) on node 1 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      5>Done Building Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (9:4) on node 1 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      9>Done Building Project "C:\Trunk2012\Build\Rendering\RbxG3D\RbxG3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (2:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      2>Done Building Project "C:\Trunk2012\Build\App.BulletPhysics\App.BulletPhysics.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:4) on node 4 (GetCopyToOutputDirectoryItems target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (8:4) on node 3 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      8>Done Building Project "C:\Trunk2012\Build\Rendering\g3d\graphics3D.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
-     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (6:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
+     1>Project "C:\Trunk2012\Build\App\App.vcxproj" (1) is building "C:\Trunk2012\Build\Base\Base.vcxproj" (4:4) on node 2 (GetCopyToOutputDirectoryItems target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     6>Done Building Project "C:\Trunk2012\Build\Rendering\AppDraw\AppDraw.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
+     4>Done Building Project "C:\Trunk2012\Build\Base\Base.vcxproj" (GetCopyToOutputDirectoryItems target(s)).
      1>Done Building Project "C:\Trunk2012\Build\App\App.vcxproj" (Build target(s)).
 
 Build succeeded.
 
-Time Elapsed 00:01:45.85
+Time Elapsed 00:00:03.63
