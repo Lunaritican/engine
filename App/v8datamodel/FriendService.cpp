@@ -34,9 +34,9 @@ FriendService::FriendService()
 	:enable(false)
 {
 	setName(sFriendService);
-	//setMakeFriendUrl("http://siteapp3.lunarix.pw/Friend/CreateFriend?firstUserId=%d&secondUserId=%d");
-	//setGetFriendsUrl("http://siteapp3.lunarix.pw/Friend/AreFriends?userId=%d");
-	//setBreakFriendUrl("http://siteapp3.lunarix.pw/Friend/BreakFriend?firstUserId=%d&secondUserId=%d");
+	//setMakeFriendUrl("http://siteapp3.lunarix.lol/Friend/CreateFriend?firstUserId=%d&secondUserId=%d");
+	//setGetFriendsUrl("http://siteapp3.lunarix.lol/Friend/AreFriends?userId=%d");
+	//setBreakFriendUrl("http://siteapp3.lunarix.lol/Friend/BreakFriend?firstUserId=%d&secondUserId=%d");
 }
 
 void FriendService::setEnable(bool value)

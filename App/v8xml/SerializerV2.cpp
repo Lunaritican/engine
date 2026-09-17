@@ -48,7 +48,7 @@ public:
 			RBXASSERT(foundString);
 //			RBXASSERT(idMap.find(s)==idMap.end());		// This is in BugHost for Erik - implies we are writing references multiple times
 														// See this file to make the assert pop:
-														// game.Workspace:insertContent("http://lunarix.pw/asset/?id=2286288")
+														// game.Workspace:insertContent("http://lunarix.lol/asset/?id=2286288")
 
 			idMap[s].linkTo(shared_from(source));
 			if (source)
@@ -250,7 +250,7 @@ XmlElement* SerializerV2::newRootElement(const std::string& type)
 	XmlElement* root = new XmlElement(tag_roblox);
 	root->addAttribute(tag_xmlnsxmime, "http://www.w3.org/2005/05/xmlmime");
 	root->addAttribute(tag_xmlnsxsi, "http://www.w3.org/2001/XMLSchema-instance");
-	root->addAttribute(tag_xsinoNamespaceSchemaLocation, "http://www.lunarix.pw/roblox.xsd");
+	root->addAttribute(tag_xsinoNamespaceSchemaLocation, "http://www.lunarix.lol/roblox.xsd");
 	root->addAttribute(tag_version, SerializerV2::CURRENT_SCHEMA_VERSION);
 	if(!type.empty()){
 		root->addAttribute(tag_assettype, type);

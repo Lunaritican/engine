@@ -370,7 +370,7 @@ public:
 
     void startServerHeadless(DataModel* dm)
     {
-        const ProtectedString serverScript = ProtectedString::fromTrustedSource("loadfile('http://www.lunarix.pw/game/gameserver.ashx')(0, 53640)\n");
+        const ProtectedString serverScript = ProtectedString::fromTrustedSource("loadfile('http://www.lunarix.lol/game/gameserver.ashx')(0, 53640)\n");
 
         DataModel::LegacyLock lock(dm, DataModelJob::Write);
 
@@ -382,7 +382,7 @@ public:
     void connectClientHeadless(DataModel* dm)
     {
         std::string response;
-        Http("http://www.lunarix.pw/game/join.ashx?UserID=0&serverPort=53640").get(response);
+        Http("http://www.lunarix.lol/game/join.ashx?UserID=0&serverPort=53640").get(response);
 
         int firstNewLineIndex = response.find("\r\n");
         if (response[firstNewLineIndex+2] == '{')

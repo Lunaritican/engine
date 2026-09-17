@@ -1756,7 +1756,4 @@ Global
 		{85FF2E31-E863-40CC-B1D6-C6C1875EC5A1} = {0E953883-6CEC-4DA1-8DFA-B105167E4256}
 		{861565CE-687B-48BB-AC86-786988D83B1B} = {71228DEB-4137-49C3-9F61-340A7EAE2BE7}
 	EndGlobalSection
-	GlobalSection(Performance) = preSolution
-		HasPerformanceSessions = true
-	EndGlobalSection
 EndGlobal

@@ -212,7 +212,7 @@ END
 
 STRINGTABLE
 BEGIN
-    IDS_DEFAULT_IMAGE_INFO  "A screenshot from Lunarix.  Learn more at http://www.lunarix.pw"
+    IDS_DEFAULT_IMAGE_INFO  "A screenshot from Lunarix.  Learn more at http://www.lunarix.lol"
 END
 
 #endif    // English (United States) resources

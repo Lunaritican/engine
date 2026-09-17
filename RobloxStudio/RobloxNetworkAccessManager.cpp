@@ -16,7 +16,7 @@
 RobloxNetworkAccessManager::RobloxNetworkAccessManager()
 : QNetworkAccessManager()
 {
-	// When we enable the Cookie Persistence, logging into mail.lunarix.pw stops working, but works fine for www.lunarix.pw with persistence
+	// When we enable the Cookie Persistence, logging into mail.lunarix.lol stops working, but works fine for www.lunarix.lol with persistence
 	setCookieJar(new RobloxCookieJar());
 }
 void RobloxNetworkAccessManager::initUserAgent()

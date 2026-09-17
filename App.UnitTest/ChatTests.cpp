@@ -206,7 +206,7 @@ public:
 			RBX::DataModel::LegacyLock lock(&serverDm, RBX::DataModelJob::Write);
 
             RBX::Reflection::Tuple args;
-			serverDm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.pw')", args);
+			serverDm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.lol')", args);
 
 			serverDm->create<Network::Players>()->visitChildren(boost::bind(&PublicCustomFilteredChatTester::loadChatInfo, this, _1));
 		}

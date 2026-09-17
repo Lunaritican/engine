@@ -976,7 +976,7 @@ void PublishToRobloxAsVerb::doIt(RBX::IDataState*)
 		initDialog();
 	else
 	{
-		// "http://www.lunarix.pw/IDE/Upload.aspx"
+		// "http://www.lunarix.lol/IDE/Upload.aspx"
 		QString initialUrl = QString("%1/IDE/Upload.aspx").arg(RobloxSettings::getBaseURL());
 
 		if (!m_dlg)
@@ -1143,7 +1143,7 @@ void PublishSelectionToRobloxVerb::doIt(RBX::IDataState*)
 		}
 	}
 
-	// "http://www.lunarix.pw/UI/Save.aspx"
+	// "http://www.lunarix.lol/UI/Save.aspx"
 	QString initialUrl;
 	if(isScript)
 		initialUrl = QString("%1/UI/Save.aspx?type=Lua").arg(RobloxSettings::getBaseURL());
@@ -1476,7 +1476,7 @@ CreatePluginVerb::CreatePluginVerb( RBX::VerbContainer* pVerbContainer )
 
 void CreatePluginVerb::doIt( RBX::IDataState* dataState )
 {
-	QDesktopServices::openUrl(QUrl("http://wiki.lunarix.pw/index.php/How_To_Make_Plugins"));
+	QDesktopServices::openUrl(QUrl("http://wiki.lunarix.lol/index.php/How_To_Make_Plugins"));
 }
 
 PlaySoloVerb::PlaySoloVerb(RBX::VerbContainer* pVerbContainer)
@@ -1504,7 +1504,7 @@ void PlaySoloVerb::doIt(RBX::IDataState*)
         return;
     }
 
-	// loadfile('http://www.lunarix.pw/game/visit.ashx')()
+	// loadfile('http://www.lunarix.lol/game/visit.ashx')()
 	QString script;
 	script = QString("loadfile(\"%1/game/visit.ashx?IsPlaySolo=1&placeId=%2&universeId=%3\")()\n")
 		.arg(RobloxSettings::getBaseURL())
@@ -1625,7 +1625,7 @@ void StartServerVerb::doIt(RBX::IDataState*)
         return;
     }
 
-	// loadfile('http://www.lunarix.pw/game/gameserver.ashx')(<placeid>, 53640)
+	// loadfile('http://www.lunarix.lol/game/gameserver.ashx')(<placeid>, 53640)
 	QString script;
 	script = QString(
 		"loadfile(\"%1/game/gameserver.ashx\")("
@@ -1650,7 +1650,7 @@ StartPlayerVerb::StartPlayerVerb(RBX::VerbContainer* pVerbContainer)
 
 void StartPlayerVerb::doIt(RBX::IDataState*)
 {
-    // loadfile('http://www.lunarix.pw//game/join.ashx?UserID=0&serverPort=53640')()
+    // loadfile('http://www.lunarix.lol//game/join.ashx?UserID=0&serverPort=53640')()
 	QString script;
 	script = QString("loadfile(\"%1/game/join.ashx?UserID=0&serverPort=53640&universeId=%2\")()\n")
 		.arg(RobloxSettings::getBaseURL())
@@ -2046,7 +2046,7 @@ QString ScreenshotVerb::getSEOStr()
 {
 	QString seo = QString::fromStdString(m_spDataModel->getScreenshotSEOInfo());
 	if (seo.isEmpty())
-		seo = tr("A screenshot from Roblox.  Learn more at http://www.lunarix.pw");
+		seo = tr("A screenshot from Roblox.  Learn more at http://www.lunarix.lol");
 	return seo;
 }
 
@@ -2428,7 +2428,7 @@ JointToolHelpDialogVerb::JointToolHelpDialogVerb( RBX::VerbContainer* pVerbConta
 
 void JointToolHelpDialogVerb::doIt( RBX::IDataState* dataState )
 {
-	QDesktopServices::openUrl(QUrl("http://wiki.lunarix.pw/index.php/Joint#Automatic_creation"));
+	QDesktopServices::openUrl(QUrl("http://wiki.lunarix.lol/index.php/Joint#Automatic_creation"));
 }
 
 StudioMaterialVerb::StudioMaterialVerb(RBX::DataModel* dataModel)

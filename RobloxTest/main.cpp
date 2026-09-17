@@ -63,7 +63,7 @@ main( int argc, char* argv[] )
 		if (arg.find("--client_app_settings") == 0)
 		{
             setClientAppSettings(arg);
-			std::string baseURL = "http://www.lunarix.pw/";
+			std::string baseURL = "http://www.lunarix.lol/";
 			if (arg.find("--client_app_settings=") == 0)
 			{
 				const char* settingsArg = "--client_app_settings=";
@@ -77,7 +77,7 @@ main( int argc, char* argv[] )
 				else if (siteArg ==  "gt4")
 					baseURL = "www.gametest4.robloxlabs.com";
 				else
-					baseURL = "http://www.lunarix.pw/";
+					baseURL = "http://www.lunarix.lol/";
 			}
 			SetBaseURL(baseURL);
 			RBX::ClientAppSettings::Initialize();

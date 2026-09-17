@@ -742,7 +742,7 @@ void RbxWorkspace::UploadVideo(const QString &token, bool doPost, int postSettin
 		int placeId = m_pDataModel->getPlaceID();
 		if (placeId > 0) 
 		{
-			QString str(QString("To play this game, please visit: http://www.lunarix.pw/item.aspx?id=%1&amp;rbx_source=youtube&amp;rbx_medium=uservideo").arg(placeId));
+			QString str(QString("To play this game, please visit: http://www.lunarix.lol/item.aspx?id=%1&amp;rbx_source=youtube&amp;rbx_medium=uservideo").arg(placeId));
 			videoSEOInfo = str.toStdString();
 		} 
 	}
@@ -802,7 +802,7 @@ void UploadVideoThread::run()
 				"<media:title type=\"plain\">" + m_videoTitle + "</media:title>\r\n"
 				"<media:description type=\"plain\">\r\n"
 				"" + m_videoSEOInfo + "\r\n"
-				"For more games visit http://www.lunarix.pw\r\n"
+				"For more games visit http://www.lunarix.lol\r\n"
 				"</media:description>\r\n"
 				"<media:category\r\n"
 				"scheme=\"http://gdata.youtube.com/schemas/2007/categories.cat\">Games\r\n"

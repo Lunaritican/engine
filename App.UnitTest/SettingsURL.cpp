@@ -6,11 +6,11 @@ BOOST_AUTO_TEST_SUITE(SettingsUrl)
 
 BOOST_AUTO_TEST_CASE(SettingsUrlProd)
 {
-	std::string testUrl = "http://clientsettings.api.lunarix.pw/Setting/QuietGet/Test/?apiKey=TestKey";
-	std::string url = GetSettingsUrl("www.lunarix.pw", "Test", "TestKey");
+	std::string testUrl = "http://clientsettings.api.lunarix.lol/Setting/QuietGet/Test/?apiKey=TestKey";
+	std::string url = GetSettingsUrl("www.lunarix.lol", "Test", "TestKey");
 	BOOST_CHECK_EQUAL(url, testUrl);
 
-	url = GetSettingsUrl("http://www.lunarix.pw", "Test", "TestKey");
+	url = GetSettingsUrl("http://www.lunarix.lol", "Test", "TestKey");
 	BOOST_CHECK_EQUAL(url, testUrl);
 }
 
@@ -26,11 +26,11 @@ BOOST_AUTO_TEST_CASE(SettingsUrlNewGametest)
 
 BOOST_AUTO_TEST_CASE(SettingsUrlGametest)
 {
-	std::string testUrl = "http://clientsettings.api.gametest1.lunarix.pw/Setting/QuietGet/Test/?apiKey=TestKey";
-	std::string url = GetSettingsUrl("www.gametest1.lunarix.pw", "Test", "TestKey");
+	std::string testUrl = "http://clientsettings.api.gametest1.lunarix.lol/Setting/QuietGet/Test/?apiKey=TestKey";
+	std::string url = GetSettingsUrl("www.gametest1.lunarix.lol", "Test", "TestKey");
 	BOOST_CHECK_EQUAL(url, testUrl);
 
-	url = GetSettingsUrl("http://www.gametest1.lunarix.pw", "Test", "TestKey");
+	url = GetSettingsUrl("http://www.gametest1.lunarix.lol", "Test", "TestKey");
 	BOOST_CHECK_EQUAL(url, testUrl);
 }
 

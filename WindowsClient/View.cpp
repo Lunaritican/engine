@@ -220,7 +220,7 @@ void View::initializeView()
         ::WriteProfileString("Settings", "lastGFXMode", "-1");
 		throw initialization_error(
 			"Your graphics drivers seem to be too old for Roblox to use.\n\n"
-			"Visit http://www.lunarix.pw/drivers for info on how to perform a driver upgrade.");
+			"Visit http://www.lunarix.lol/drivers for info on how to perform a driver upgrade.");
 	}
 
     RBXASSERT( view );

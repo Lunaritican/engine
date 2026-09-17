@@ -31,44 +31,44 @@ BOOST_AUTO_TEST_SUITE( ContentProvider )
 
 BOOST_AUTO_TEST_CASE( UrlReconstruction)
 {
-	::SetBaseURL("http://www.lunarix.pw");
+	::SetBaseURL("http://www.lunarix.lol");
 
-	std::string host = "http://www.lunarix.pw";
+	std::string host = "http://www.lunarix.lol";
 	if (DFFlag::UrlReconstructToAssetGame)
-		host = "https://assetgame.lunarix.pw";
+		host = "https://assetgame.lunarix.lol";
 
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/thumbs/asset.ashx?id=123", host + "/thumbs/asset.ashx?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/thumbs/avatar.ashx?id=123", host + "/thumbs/avatar.ashx?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/thumbs/asset.ashx?id=123", host + "/thumbs/asset.ashx?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/thumbs/avatar.ashx?id=123", host + "/thumbs/avatar.ashx?id=123", true);
 	TestProvider::testContentIdAssetUrlReconstruction(
-		"http://www.lunarix.pw/Game/Tools/ThumbnailAsset.ashx?fmt=png&wd=75&ht=75&aid=56450668",
+		"http://www.lunarix.lol/Game/Tools/ThumbnailAsset.ashx?fmt=png&wd=75&ht=75&aid=56450668",
 		host + "/Game/Tools/ThumbnailAsset.ashx?fmt=png&wd=75&ht=75&aid=56450668", true);
 
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/?id=123&version=1", host + "/asset/?id=123&version=1", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/ /asset/   ?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/?id=123   ", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset /?id=1 23", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset////?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw///asset/?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw////asset////?id=123", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw//asset/?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/?id=123&version=1", host + "/asset/?id=123&version=1", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/ /asset/   ?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/?id=123   ", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset /?id=1 23", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset////?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol///asset/?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol////asset////?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol//asset/?id=123", host + "/asset/?id=123", true);
 	
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/blah/../?id=123  ", host + "/asset/?id=123", true);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/../asset/?id=1234", host + "/asset/?id=1234", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/blah/../?id=123  ", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/../asset/?id=1234", host + "/asset/?id=1234", true);
 
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/../?id=123  ", "", false);	
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/blah/?id=123&version=1", "", false);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/asset/id=123&version=1", "", false);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw/?id=123", "", false);
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.pw", "", false);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/../?id=123  ", "", false);	
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/blah/?id=123&version=1", "", false);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/asset/id=123&version=1", "", false);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol/?id=123", "", false);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.lunarix.lol", "", false);
 	TestProvider::testContentIdAssetUrlReconstruction(
-		"http://www.lunarix.pw/asset/../Bloxxer-Cap-item?id=51353039"
+		"http://www.lunarix.lol/asset/../Bloxxer-Cap-item?id=51353039"
 		"&__EVENTTARGET=&__EVENTARGUMENT=&ctl00%24cphRoblox"
 		"%24ProceedWithTicketsPurchaseButton=Buy%20now!",
 		"", false);
 
-	TestProvider::testContentIdAssetUrlReconstruction("http://www.notlunarix.pw/asset/?id=123", host + "/asset/?id=123", true);
+	TestProvider::testContentIdAssetUrlReconstruction("http://www.notlunarix.lol/asset/?id=123", host + "/asset/?id=123", true);
 
 	::SetBaseURL("http://www.gametest1.robloxlabs.com");
 	host = "http://www.gametest1.robloxlabs.com";

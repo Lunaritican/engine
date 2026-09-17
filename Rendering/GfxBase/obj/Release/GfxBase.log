@@ -1,9 +1,20 @@
-﻿Build started 9/3/2026 5:15:06 AM.
-     1>Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" on node 3 (Build target(s)).
+﻿Build started 9/13/2026 11:40:23 AM.
+     1>Project "C:\Trunk2012\Build\Rendering\GfxBase\GfxBase.vcxproj" on node 4 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /I..\..\TBB_4_1\include /I"..\SDL-1.2.6\include" /I..\G3D\png /I..\g3d\include /I.\include /I..\..\Base\include /I..\g3d\include\zlib /IC:\Trunk2012\Contribs\boost_1_56_0\include /I..\..\app\include /I..\App\include /I..\GfxBase\include /I..\AppDraw\include /I..\RbxG3D\include /I..\..\Log\include /I..\..\App.BulletPhysics /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D WIN32 /D NDEBUG /D _LIB /D RBX_TEST_BUILD /D _VC80_UPGRADE=0x0710 /D _MBCS /GF /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" /MP Adorn.cpp AdornBillboarder.cpp AdornBillboarder2D.cpp AdornSurface.cpp FileMeshData.cpp GfxPart.cpp IAdornableCollector.cpp PartIdentifier.cpp ViewportBillboarder.cpp
+         Adorn.cpp
+         AdornBillboarder.cpp
+         AdornBillboarder2D.cpp
+         AdornSurface.cpp
+         FileMeshData.cpp
+         GfxPart.cpp
+         IAdornableCollector.cpp
+         PartIdentifier.cpp
+         ViewportBillboarder.cpp
      1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1299,5): warning MSB8012: TargetPath(C:\Trunk2012\Build\Rendering\GfxBase\bin\Release\GfxBase.lib) does not match the Library's OutputFile property value (C:\Trunk2012\Build\Rendering\GfxBase\bin\Release\RenderLibBase.lib). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
      1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(1301,5): warning MSB8012: TargetName(GfxBase) does not match the Library's OutputFile property value (RenderLibBase). This may cause your project to build incorrectly. To correct this, please make sure that $(OutDir), $(TargetName) and $(TargetExt) property values match the value specified in %(Lib.OutputFile).
-     1>Lib:
+       Lib:
          C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\RenderLibBase.lib" /NOLOGO obj\Release\Adorn.obj
          obj\Release\AdornBillboarder.obj
          obj\Release\AdornBillboarder2D.obj
@@ -23,4 +34,4 @@
 
 Build succeeded.
 
-Time Elapsed 00:00:01.26
+Time Elapsed 00:02:46.87

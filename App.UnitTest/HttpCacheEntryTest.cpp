@@ -16,7 +16,7 @@ namespace
 struct Fixture
 {
     Fixture() :
-        url("http://www.lunarix.pw/alphabetcity.html"),
+        url("http://www.lunarix.lol/alphabetcity.html"),
         httpHeaders(
         "HTTP/1.1 200 OK\r\n"
         "Cache-Control: private\r\n"

@@ -321,7 +321,7 @@ BOOST_AUTO_TEST_SUITE(WebParser)
 
 		{
 			response = "<Value Type=\"instance\">"
-	"<roblox xmlns:xmime=\"http://www.w3.org/2005/05/xmlmime\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"http://www.lunarix.pw/roblox.xsd\" version=\"4\">"
+	"<roblox xmlns:xmime=\"http://www.w3.org/2005/05/xmlmime\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"http://www.lunarix.lol/roblox.xsd\" version=\"4\">"
 	"<External>null</External>								"
 	"<External>nil</External>								"
 	"<Item class=\"Part\" referent=\"RBX0\">				"
@@ -404,7 +404,7 @@ BOOST_AUTO_TEST_SUITE(WebParser)
 
 		{
 			response = "<Value Type=\"instance\">"
-	"<roblox xmlns:xmime=\"http://www.w3.org/2005/05/xmlmime\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"http://www.lunarix.pw/roblox.xsd\" version=\"4\">"
+	"<roblox xmlns:xmime=\"http://www.w3.org/2005/05/xmlmime\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"http://www.lunarix.lol/roblox.xsd\" version=\"4\">"
 	"<External>null</External>								"
 	"<External>nil</External>								"
 	"<Item class=\"Part\" referent=\"RBX0\">				"

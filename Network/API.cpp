@@ -31,7 +31,7 @@
 
 FASTSTRINGVARIABLE(ClientExternalBrowserUserAgent, "Roblox/WinInet")
 
-#define ROBLOX_URL_IDENTIFIER "lunarix.pw/"
+#define ROBLOX_URL_IDENTIFIER "lunarix.lol/"
 #define ROBLOXLABS_URL_IDENTIFIER ".robloxlabs.com/"
 
 #pragma comment (lib, "Ws2_32.lib")

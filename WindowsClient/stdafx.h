@@ -8,6 +8,11 @@
 #define WIN32_LEAN_AND_MEAN 
 #define _CRT_SECURE_NO_WARNINGS 1 // Microsoft's standard function deprecation crap: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead.
 
+#define __STDC_CONSTANT_MACROS
+#define __STDC_FORMAT_MACROS
+#define __STDC_LIMIT_MACROS
+#include <stdint.h>
+
 // Windows and library header files
 #include <windows.h>
 #include <atlsync.h>

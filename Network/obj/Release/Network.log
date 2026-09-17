@@ -1,11 +1,177 @@
-﻿Build started 9/3/2026 6:22:13 AM.
+﻿Build started 9/17/2026 7:48:40 AM.
      1>Project "C:\Trunk2012\Build\Network\Network.vcxproj" on node 2 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
      1>ClCompile:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I. /I.\include /I..\Base\include /I.\include\network /I"..\App\lua-5.1.4\src" /I..\App\include /I.\raknet\source /I..\TBB_4_1\include /I..\fmod\include /I..\Rendering\g3d\include /I..\Rendering\g3d\include\zlib /I..\Rendering\g3d\png /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\RbxG3D\include /I..\Log\include /I..\ClientShared /I..\App.BulletPhysics /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D BOOST_THREAD_BUILD_LIB /D WIN32 /D NDEBUG /D _LIB /D _CRT_SECURE_NO_WARNINGS /D _VC80_UPGRADE=0x0710 /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" API.cpp
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I. /I.\include /I..\Base\include /I.\include\network /I"..\App\lua-5.1.4\src" /I..\App\include /I.\raknet\source /I..\TBB_4_1\include /I..\fmod\include /I..\Rendering\g3d\include /I..\Rendering\g3d\include\zlib /I..\Rendering\g3d\png /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\RbxG3D\include /I..\Log\include /I..\ClientShared /I..\App.BulletPhysics /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D BOOST_THREAD_BUILD_LIB /D WIN32 /D NDEBUG /D _LIB /D _CRT_SECURE_NO_WARNINGS /D _VC80_UPGRADE=0x0710 /D _WINDLL /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" API.cpp BoostAppend.cpp ChatFilter.cpp Client.cpp ClientReplicator.cpp ClusterUpdateBuffer.cpp Compressor.cpp ConcurrentRakPeer.cpp CrashReporter.cpp DataBlockEncryptor.cpp Dictionary.cpp DirectPhysicsReceiver.cpp ErrorCompPhysicsSender.cpp ErrorCompPhysicsSender2.cpp GamePerfMonitor.cpp GuidRegistryService.cpp InterpolatingPhysicsReceiver.cpp Item.cpp Marker.cpp MovementHistoryJob.cpp NetPmc.cpp NetworkClusterPacketCache.cpp NetworkFilter.cpp NetworkOwnerJob.cpp NetworkPacketCache.cpp NetworkProfiler.cpp NetworkSettings.cpp Peer.cpp PersistentDataStore.cpp PhysicsReceiver.cpp PhysicsSender.cpp Player.cpp GameConfigurer.cpp Players.cpp raknet\Source\SQLite3Plugin\SQLite3ClientPlugin.cpp raknet\Source\SQLite3Plugin\SQLite3PluginCommon.cpp raknet\Source\SQLite3Plugin\SQLiteClientLoggerPlugin.cpp raknet\Source\SQLite3Plugin\SQLiteLoggerCommon.cpp Replicator.ChangePropertyItem.cpp Replicator.cpp Replicator.DeleteInstanceItem.cpp Replicator.EventInvocationItem.cpp Replicator.GCJob.cpp Replicator.HashItem.cpp Replicator.ItemSender.cpp Replicator.JoinDataItem.cpp Replicator.MarkerItem.cpp Replicator.NewInstanceItem.cpp Replicator.PingBackItem.cpp Replicator.PingItem.cpp Replicator.ReferencePropertyChangedItem.cpp Replicator.RockyItem.cpp Replicator.StatsItem.cpp Replicator.StreamJob.cpp Replicator.TagItem.cpp ReplicatorStats.cpp rijndael.cpp RoundRobinPhysicsSender.cpp Server.cpp ServerReplicator.cpp Streaming.cpp TopNErrorsPhysicsSender.cpp Util.cpp MechanismItem.cpp raknet\Source\_FindFirst.cpp raknet\Source\BitStream.cpp raknet\Source\CCRakNetSlidingWindow.cpp raknet\Source\CCRakNetUDT.cpp raknet\Source\CheckSum.cpp raknet\Source\CommandParserInterface.cpp raknet\Source\ConnectionGraph2.cpp raknet\Source\DataCompressor.cpp raknet\Source\DirectoryDeltaTransfer.cpp raknet\Source\DS_BytePool.cpp raknet\Source\DS_ByteQueue.cpp raknet\Source\DS_HuffmanEncodingTree.cpp raknet\Source\DS_Table.cpp raknet\Source\EmailSender.cpp raknet\Source\EncodeClassName.cpp raknet\Source\EpochTimeToString.cpp raknet\Source\FileList.cpp raknet\Source\FileListTransfer.cpp raknet\Source\FileOperations.cpp raknet\Source\FormatString.cpp raknet\Source\FullyConnectedMesh2.cpp raknet\Source\Getche.cpp raknet\Source\GetTime.cpp raknet\Source\gettimeofday.cpp raknet\Source\GridSectorizer.cpp raknet\Source\HTTPConnection.cpp raknet\Source\IncrementalReadInterface.cpp raknet\Source\Itoa.cpp raknet\Source\LinuxStrings.cpp raknet\Source\LocklessTypes.cpp raknet\Source\LogCommandParser.cpp raknet\Source\MessageFilter.cpp raknet\Source\NatPunchthroughClient.cpp raknet\Source\NatPunchthroughServer.cpp raknet\Source\NatTypeDetectionClient.cpp raknet\Source\NatTypeDetectionCommon.cpp raknet\Source\NatTypeDetectionServer.cpp raknet\Source\NetworkIDManager.cpp raknet\Source\NetworkIDObject.cpp raknet\Source\PacketConsoleLogger.cpp raknet\Source\PacketFileLogger.cpp raknet\Source\PacketizedTCP.cpp raknet\Source\PacketLogger.cpp raknet\Source\PacketOutputWindowLogger.cpp raknet\Source\PluginInterface2.cpp raknet\Source\RakMemoryOverride.cpp raknet\Source\RakNetCommandParser.cpp raknet\Source\RakNetSocket.cpp raknet\Source\RakNetStatistics.cpp raknet\Source\RakNetTransport2.cpp raknet\Source\RakNetTypes.cpp raknet\Source\RakPeer.cpp raknet\Source\RakSleep.cpp raknet\Source\RakString.cpp raknet\Source\RakThread.cpp raknet\Source\Rand.cpp raknet\Source\rdlmalloc.cpp raknet\Source\ReadyEvent.cpp raknet\Source\ReliabilityLayer.cpp raknet\Source\ReplicaManager3.cpp raknet\Source\Router2.cpp raknet\Source\RPC4Plugin.cpp raknet\Source\SendToThread.cpp raknet\Source\SHA1.cpp raknet\Source\SignaledEvent.cpp raknet\Source\SimpleMutex.cpp raknet\Source\SocketLayer.cpp raknet\Source\StringCompressor.cpp raknet\Source\StringTable.cpp raknet\Source\SuperFastHash.cpp raknet\Source\TableSerializer.cpp raknet\Source\TCPInterface.cpp raknet\Source\TeamBalancer.cpp raknet\Source\TelnetTransport.cpp raknet\Source\ThreadsafePacketLogger.cpp raknet\Source\UDPForwarder.cpp raknet\Source\UDPProxyClient.cpp raknet\Source\UDPProxyCoordinator.cpp raknet\Source\UDPProxyServer.cpp raknet\Source\VariableDeltaSerializer.cpp raknet\Source\VariableListDeltaTracker.cpp raknet\Source\VariadicSQLParser.cpp raknet\Source\WSAStartupSingleton.cpp WebChatFilter.cpp
          API.cpp
-       Lib:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\Network.lib" /NOLOGO obj\Release\API.obj
+         BoostAppend.cpp
+         ChatFilter.cpp
+         Client.cpp
+         ClientReplicator.cpp
+         ClusterUpdateBuffer.cpp
+         Compressor.cpp
+         ConcurrentRakPeer.cpp
+         CrashReporter.cpp
+         DataBlockEncryptor.cpp
+         Dictionary.cpp
+         DirectPhysicsReceiver.cpp
+         ErrorCompPhysicsSender.cpp
+         ErrorCompPhysicsSender2.cpp
+         GamePerfMonitor.cpp
+         GuidRegistryService.cpp
+         InterpolatingPhysicsReceiver.cpp
+         Item.cpp
+         Marker.cpp
+         MovementHistoryJob.cpp
+         Generating Code...
+         Compiling...
+         NetPmc.cpp
+         NetworkClusterPacketCache.cpp
+         NetworkFilter.cpp
+         NetworkOwnerJob.cpp
+         NetworkPacketCache.cpp
+         NetworkProfiler.cpp
+         NetworkSettings.cpp
+         Peer.cpp
+         PersistentDataStore.cpp
+         PhysicsReceiver.cpp
+         PhysicsSender.cpp
+         Player.cpp
+         GameConfigurer.cpp
+         Players.cpp
+         SQLite3ClientPlugin.cpp
+         SQLite3PluginCommon.cpp
+         SQLiteClientLoggerPlugin.cpp
+         SQLiteLoggerCommon.cpp
+         Replicator.ChangePropertyItem.cpp
+         Replicator.cpp
+         Generating Code...
+         Compiling...
+         Replicator.DeleteInstanceItem.cpp
+         Replicator.EventInvocationItem.cpp
+         Replicator.GCJob.cpp
+         Replicator.HashItem.cpp
+         Replicator.ItemSender.cpp
+         Replicator.JoinDataItem.cpp
+         Replicator.MarkerItem.cpp
+         Replicator.NewInstanceItem.cpp
+         Replicator.PingBackItem.cpp
+         Replicator.PingItem.cpp
+         Replicator.ReferencePropertyChangedItem.cpp
+         Replicator.RockyItem.cpp
+         Replicator.StatsItem.cpp
+         Replicator.StreamJob.cpp
+         Replicator.TagItem.cpp
+         ReplicatorStats.cpp
+         rijndael.cpp
+         RoundRobinPhysicsSender.cpp
+         Server.cpp
+         ServerReplicator.cpp
+         Generating Code...
+         Compiling...
+         Streaming.cpp
+         TopNErrorsPhysicsSender.cpp
+         Util.cpp
+         MechanismItem.cpp
+         _FindFirst.cpp
+         BitStream.cpp
+         CCRakNetSlidingWindow.cpp
+         CCRakNetUDT.cpp
+         CheckSum.cpp
+         CommandParserInterface.cpp
+         ConnectionGraph2.cpp
+         DataCompressor.cpp
+         DirectoryDeltaTransfer.cpp
+         DS_BytePool.cpp
+         DS_ByteQueue.cpp
+         DS_HuffmanEncodingTree.cpp
+         DS_Table.cpp
+         EmailSender.cpp
+         EncodeClassName.cpp
+         EpochTimeToString.cpp
+         Generating Code...
+         Compiling...
+         FileList.cpp
+         FileListTransfer.cpp
+         FileOperations.cpp
+         FormatString.cpp
+         FullyConnectedMesh2.cpp
+         Getche.cpp
+         GetTime.cpp
+         gettimeofday.cpp
+         GridSectorizer.cpp
+         HTTPConnection.cpp
+         IncrementalReadInterface.cpp
+         Itoa.cpp
+         LinuxStrings.cpp
+         LocklessTypes.cpp
+         LogCommandParser.cpp
+         MessageFilter.cpp
+         NatPunchthroughClient.cpp
+         NatPunchthroughServer.cpp
+         NatTypeDetectionClient.cpp
+         NatTypeDetectionCommon.cpp
+         Generating Code...
+         Compiling...
+         NatTypeDetectionServer.cpp
+         NetworkIDManager.cpp
+         NetworkIDObject.cpp
+         PacketConsoleLogger.cpp
+         PacketFileLogger.cpp
+         PacketizedTCP.cpp
+         PacketLogger.cpp
+         PacketOutputWindowLogger.cpp
+         PluginInterface2.cpp
+         RakMemoryOverride.cpp
+         RakNetCommandParser.cpp
+         RakNetSocket.cpp
+         RakNetStatistics.cpp
+         RakNetTransport2.cpp
+         RakNetTypes.cpp
+         RakPeer.cpp
+         RakSleep.cpp
+         RakString.cpp
+         RakThread.cpp
+         Rand.cpp
+         Generating Code...
+         Compiling...
+         rdlmalloc.cpp
+         ReadyEvent.cpp
+         ReliabilityLayer.cpp
+         ReplicaManager3.cpp
+         Router2.cpp
+         RPC4Plugin.cpp
+         SendToThread.cpp
+         SHA1.cpp
+         SignaledEvent.cpp
+         SimpleMutex.cpp
+         SocketLayer.cpp
+         StringCompressor.cpp
+         StringTable.cpp
+         SuperFastHash.cpp
+         TableSerializer.cpp
+         TCPInterface.cpp
+         TeamBalancer.cpp
+         TelnetTransport.cpp
+         ThreadsafePacketLogger.cpp
+         UDPForwarder.cpp
+         Generating Code...
+         Compiling...
+         UDPProxyClient.cpp
+         UDPProxyCoordinator.cpp
+         UDPProxyServer.cpp
+         VariableDeltaSerializer.cpp
+         VariableListDeltaTracker.cpp
+         VariadicSQLParser.cpp
+         WSAStartupSingleton.cpp
+         WebChatFilter.cpp
+         Generating Code...
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2.0.4\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I. /I.\include /I..\Base\include /I.\include\network /I"..\App\lua-5.1.4\src" /I..\App\include /I.\raknet\source /I..\TBB_4_1\include /I..\fmod\include /I..\Rendering\g3d\include /I..\Rendering\g3d\include\zlib /I..\Rendering\g3d\png /I..\Rendering\AppDraw\include /I..\Rendering\GfxBase\include /I..\Rendering\RbxG3D\include /I..\Log\include /I..\ClientShared /I..\App.BulletPhysics /IC:\Trunk2012\Contribs\VMProtectWin_2.13 /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D BOOST_THREAD_BUILD_LIB /D WIN32 /D NDEBUG /D _LIB /D _CRT_SECURE_NO_WARNINGS /D _VC80_UPGRADE=0x0710 /D _WINDLL /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /GR /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TC /analyze- /errorReport:prompt /D "_SECURE_SCL=0" raknet\Source\SQLite3Plugin\sqlite3.c
+         sqlite3.c
+     1>raknet\Source\SQLite3Plugin\sqlite3.c(26272): warning C4996: 'GetVersionExA': was declared deprecated
+                 C:\Program Files (x86)\Windows Kits\8.0\Include\um\sysinfoapi.h(433) : see declaration of 'GetVersionExA'
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"bin\Release\Network.dll" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:"bin\Release\Network.pdb" /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"bin\Release\Network.lib" /MACHINE:X86 /SAFESEH /DLL obj\Release\API.obj
          obj\Release\BoostAppend.obj
          obj\Release\ChatFilter.obj
          obj\Release\Client.obj
@@ -154,10 +320,9 @@
          obj\Release\VariadicSQLParser.obj
          obj\Release\WSAStartupSingleton.obj
          obj\Release\WebChatFilter.obj
-     1>NetworkProfiler.obj : warning LNK4221: This object file does not define any previously undefined public symbols, so it will not be used by any link operation that consumes this library
-         Network.vcxproj -> C:\Trunk2012\Build\Network\bin\Release\Network.lib
-     1>Done Building Project "C:\Trunk2012\Build\Network\Network.vcxproj" (Build target(s)).
+     1>LINK : fatal error LNK1181: cannot open input file 'kernel32.lib'
+     1>Done Building Project "C:\Trunk2012\Build\Network\Network.vcxproj" (Build target(s)) -- FAILED.
 
-Build succeeded.
+Build FAILED.
 
-Time Elapsed 00:01:02.15
+Time Elapsed 00:41:42.51

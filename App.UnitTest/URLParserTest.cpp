@@ -7,11 +7,11 @@ BOOST_AUTO_TEST_SUITE(URLParser)
 BOOST_AUTO_TEST_CASE(Split)
 {
     {
-        const std::string url_string = "https://www.lunarix.pw/path";
+        const std::string url_string = "https://www.lunarix.lol/path";
         RBX::Url url = RBX::Url::fromString(url_string);
         BOOST_CHECK(url.isValid());
         BOOST_CHECK_EQUAL(url.scheme(), "https");
-        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.pw");
+        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.lol");
         BOOST_CHECK_EQUAL(url.path(), "/path");
         BOOST_CHECK(url.query().empty());
         BOOST_CHECK(url.fragment().empty());
@@ -19,11 +19,11 @@ BOOST_AUTO_TEST_CASE(Split)
     }
     
     {
-        const std::string url_string = "https://www.lunarix.pw/path?query";
+        const std::string url_string = "https://www.lunarix.lol/path?query";
         RBX::Url url = RBX::Url::fromString(url_string);
         BOOST_CHECK(url.isValid());
         BOOST_CHECK_EQUAL(url.scheme(), "https");
-        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.pw");
+        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.lol");
         BOOST_CHECK_EQUAL(url.path(), "/path");
         BOOST_CHECK_EQUAL(url.query(), "query");
         BOOST_CHECK(url.fragment().empty());
@@ -31,11 +31,11 @@ BOOST_AUTO_TEST_CASE(Split)
     }
     
     {
-        const std::string url_string = "https://www.lunarix.pw/path#fragment";
+        const std::string url_string = "https://www.lunarix.lol/path#fragment";
         RBX::Url url = RBX::Url::fromString(url_string);
         BOOST_CHECK(url.isValid());
         BOOST_CHECK_EQUAL(url.scheme(), "https");
-        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.pw");
+        BOOST_CHECK_EQUAL(url.host(), "www.lunarix.lol");
         BOOST_CHECK_EQUAL(url.path(), "/path");
         BOOST_CHECK(url.query().empty());
         BOOST_CHECK_EQUAL(url.fragment(), "fragment");
@@ -75,18 +75,18 @@ BOOST_AUTO_TEST_CASE(Split)
 
 BOOST_AUTO_TEST_CASE(Normalization)
 {
-    const std::string url_string = "HTtps://www.lunarix.pw/../a/../.c/.//Bb?Qu/../Ue&rr=Y#./../Fr?aq";
+    const std::string url_string = "HTtps://www.lunarix.lol/../a/../.c/.//Bb?Qu/../Ue&rr=Y#./../Fr?aq";
     
     RBX::Url url = RBX::Url::fromString(url_string);
     BOOST_CHECK(url.isValid());
     BOOST_CHECK_EQUAL(url.scheme(), "https");
-    BOOST_CHECK_EQUAL(url.host(), "www.lunarix.pw");
+    BOOST_CHECK_EQUAL(url.host(), "www.lunarix.lol");
     BOOST_CHECK_EQUAL(url.path(), "/.c/Bb");
     BOOST_CHECK_EQUAL(url.query(), "Qu/../Ue&rr=Y");
     BOOST_CHECK_EQUAL(url.fragment(), "./../Fr?aq");
 
     BOOST_CHECK_EQUAL(url.asString(),
-                      "https://www.lunarix.pw/.c/Bb?Qu/../Ue&rr=Y#./../Fr?aq");
+                      "https://www.lunarix.lol/.c/Bb?Qu/../Ue&rr=Y#./../Fr?aq");
 }
 
 namespace {
@@ -158,47 +158,47 @@ BOOST_AUTO_TEST_CASE(Invalid)
     }
     
     {
-        RBX::Url url = RBX::Url::fromString("lunarix.pw");
+        RBX::Url url = RBX::Url::fromString("lunarix.lol");
         BOOST_CHECK(!url.isValid());
         BOOST_CHECK(url.scheme().empty());
-        BOOST_CHECK_EQUAL(url.host(), "lunarix.pw");
+        BOOST_CHECK_EQUAL(url.host(), "lunarix.lol");
         BOOST_CHECK_EQUAL(url.path(), "/");
         BOOST_CHECK(url.query().empty());
         BOOST_CHECK(url.fragment().empty());
-        BOOST_CHECK_EQUAL(url.asString(), "lunarix.pw/");
+        BOOST_CHECK_EQUAL(url.asString(), "lunarix.lol/");
     }
     
     {
-        RBX::Url url = RBX::Url::fromString("lunarix.pw/path?#?");
+        RBX::Url url = RBX::Url::fromString("lunarix.lol/path?#?");
         BOOST_CHECK(!url.isValid());
         BOOST_CHECK(url.scheme().empty());
-        BOOST_CHECK_EQUAL(url.host(), "lunarix.pw");
+        BOOST_CHECK_EQUAL(url.host(), "lunarix.lol");
         BOOST_CHECK_EQUAL(url.path(), "/path");
         BOOST_CHECK(url.query().empty());
         BOOST_CHECK_EQUAL(url.fragment(), "?");
-        BOOST_CHECK_EQUAL(url.asString(), "lunarix.pw/path#?");
+        BOOST_CHECK_EQUAL(url.asString(), "lunarix.lol/path#?");
     }
 }
 
 BOOST_AUTO_TEST_CASE(Queries)
 {
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw").isSubdomainOf("com"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw").isSubdomainOf("lunarix.pw"));
-    BOOST_CHECK(RBX::Url::fromString("www.lunarix.pw").isSubdomainOf("lunarix.pw"));
-    BOOST_CHECK(!RBX::Url::fromString("notlunarix.pw").isSubdomainOf("lunarix.pw"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol").isSubdomainOf("com"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol").isSubdomainOf("lunarix.lol"));
+    BOOST_CHECK(RBX::Url::fromString("www.lunarix.lol").isSubdomainOf("lunarix.lol"));
+    BOOST_CHECK(!RBX::Url::fromString("notlunarix.lol").isSubdomainOf("lunarix.lol"));
     
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw").pathEquals(""));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw").pathEquals("/"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw///").pathEquals("/"));
-    BOOST_CHECK(!RBX::Url::fromString("lunarix.pw/PATH").pathEquals("path"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw/PATH").pathEqualsCaseInsensitive("path"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw/long/path").pathEquals("long/path"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw/long/path").pathEquals("/long/path"));
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw/long/path?query").pathEquals("long/path"));
-    BOOST_CHECK(!RBX::Url::fromString("lunarix.pw/long/path").pathEquals("long/path/with/stuff"));
-    BOOST_CHECK(!RBX::Url::fromString("lunarix.pw/long/path/with/stuff_here").pathEquals("long/path"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol").pathEquals(""));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol").pathEquals("/"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol///").pathEquals("/"));
+    BOOST_CHECK(!RBX::Url::fromString("lunarix.lol/PATH").pathEquals("path"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol/PATH").pathEqualsCaseInsensitive("path"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol/long/path").pathEquals("long/path"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol/long/path").pathEquals("/long/path"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol/long/path?query").pathEquals("long/path"));
+    BOOST_CHECK(!RBX::Url::fromString("lunarix.lol/long/path").pathEquals("long/path/with/stuff"));
+    BOOST_CHECK(!RBX::Url::fromString("lunarix.lol/long/path/with/stuff_here").pathEquals("long/path"));
     
-    BOOST_CHECK(RBX::Url::fromString("lunarix.pw/LONG/path").pathEqualsCaseInsensitive("long/PATH"));
+    BOOST_CHECK(RBX::Url::fromString("lunarix.lol/LONG/path").pathEqualsCaseInsensitive("long/PATH"));
 }
 
 BOOST_AUTO_TEST_SUITE_END()

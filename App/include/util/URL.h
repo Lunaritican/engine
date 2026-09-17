@@ -15,7 +15,7 @@ namespace RBX
 /* A class for parsing and assembling URLs with focus mostly on HTTP-specific subset of RFC3986.
  *
  * Works with strings having the following form:
- * https://www.lunarix.pw/very/long/path?query&arg=value#fragment
+ * https://www.lunarix.lol/very/long/path?query&arg=value#fragment
  * \___/   \____________/\_____________/ \_____________/ \______/
  *   |           |             |                |           |
  * scheme       host          path            query      fragment
@@ -87,9 +87,9 @@ public:
     }
 
     // Check whether the current host() is a subdomain of provided domain name.
-    // - "www.lunarix.pw" is a subdomain of "lunarix.pw"
-    // - "lunarix.pw" is a subdomain of "lunarix.pw"
-    // - "notlunarix.pw" is not a subdomain of "lunarix.pw"
+    // - "www.lunarix.lol" is a subdomain of "lunarix.lol"
+    // - "lunarix.lol" is a subdomain of "lunarix.lol"
+    // - "notlunarix.lol" is not a subdomain of "lunarix.lol"
     // Domain names are case insensitive
     bool isSubdomainOf(const char* domain) const;
     

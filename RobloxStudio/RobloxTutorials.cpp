@@ -37,9 +37,9 @@
 FASTFLAG(WebkitDeveloperToolsEnabled);
 FASTFLAGVARIABLE(StudioShowTutorialsByDefault, false);
 FASTFLAGVARIABLE(StudioTutorialSeeAll, false);
-FASTSTRINGVARIABLE(StudioTutorialsSeeAllUrl, "http://wiki.lunarix.pw/index.php?title=AllTutorials");
-FASTSTRINGVARIABLE(StudioTutorialsUrl, "http://wiki.lunarix.pw/index.php?title=StudioTutorials&studiomode=true");
-FASTSTRINGVARIABLE(StudioTutorialsTOCUrl, "http://wiki.lunarix.pw/index.php?title=Studio_Tutorials_Landing&studiomode=true");
+FASTSTRINGVARIABLE(StudioTutorialsSeeAllUrl, "http://wiki.lunarix.lol/index.php?title=AllTutorials");
+FASTSTRINGVARIABLE(StudioTutorialsUrl, "http://wiki.lunarix.lol/index.php?title=StudioTutorials&studiomode=true");
+FASTSTRINGVARIABLE(StudioTutorialsTOCUrl, "http://wiki.lunarix.lol/index.php?title=Studio_Tutorials_Landing&studiomode=true");
 
 RobloxTutorials::RobloxTutorials()
 : m_pWebView(NULL)

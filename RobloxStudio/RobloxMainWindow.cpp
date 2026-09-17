@@ -370,9 +370,9 @@ RobloxMainWindow::RobloxMainWindow(const QMap<QString, QString> argMap)
 		if (m_BuildMode == BM_BASIC)
 		{
 			// Set the account property id to either the Build Mode production account or the test account
-			// by checking the baseURL for the company domain "lunarix.pw".
+			// by checking the baseURL for the company domain "lunarix.lol".
 			QString baseURL(RobloxSettings().getBaseURL());
-			if (baseURL.endsWith("lunarix.pw", Qt::CaseInsensitive))
+			if (baseURL.endsWith("lunarix.lol", Qt::CaseInsensitive))
 				googleAnalyticsAccountPropId = "UA-43420590-4"; // Production
 			else
 				googleAnalyticsAccountPropId = "UA-43420590-5"; // Test
@@ -799,7 +799,7 @@ void RobloxMainWindow::parseCommandLineOptions(const QMap<QString, QString> argM
 	QString sWidth	= argMap[StudioUtilities::StudioWidthArgument];
 	QString sHeight	= argMap[StudioUtilities::StudioHeightArgument];
 
-	// convert loadfile('http://www.lunarix.pw/game/join.ashx')() to just the url
+	// convert loadfile('http://www.lunarix.lol/game/join.ashx')() to just the url
 	if (StudioUtilities::containsJoinScript(scriptArg) && scriptArg.contains("loadfile("))
 	{
 		int urlBegin = scriptArg.indexOf("(")+2; // skip over the qoute
@@ -1571,14 +1571,14 @@ void RobloxMainWindow::about()
     aboutMsg.append(copyrightString);
 	aboutMsg.append(tr("US Patents 7,874,921. Patents pending.</p>"));
 					   
-	aboutMsg.append(tr("<p>Contact us at info@lunarix.pw.</p></div>"));
+	aboutMsg.append(tr("<p>Contact us at info@lunarix.lol.</p></div>"));
 	
 	QMessageBox::about(this, tr("Welcome to ROBLOX!"), aboutMsg);
 }
 
 void RobloxMainWindow::onlineHelp()
 {
-	QUrl helpUrl("http://wiki.lunarix.pw/index.php/Studio", QUrl::TolerantMode);
+	QUrl helpUrl("http://wiki.lunarix.lol/index.php/Studio", QUrl::TolerantMode);
 	QDesktopServices::openUrl(helpUrl);
 }
 

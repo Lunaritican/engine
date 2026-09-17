@@ -100,20 +100,20 @@ BOOST_AUTO_TEST_CASE(HTTP_SYNC_GET_TESTS)
 	{
 		// Make a synchronous get request expecting data
 		{
-			RBX::Http a(guidify("http://www.lunarix.pw/Info/EULA.htm"));
+			RBX::Http a(guidify("http://www.lunarix.lol/Info/EULA.htm"));
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGet, boost::ref(a), false), RBX::Time::Interval(10));
-			RBX::Http b(guidify("http://www.lunarix.pw/Info/EULA.htm"), RBX::Http::WinHttp);
+			RBX::Http b(guidify("http://www.lunarix.lol/Info/EULA.htm"), RBX::Http::WinHttp);
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGet, boost::ref(b), false), RBX::Time::Interval(10));
-			RBX::Http c(guidify("http://www.lunarix.pw/Info/EULA.htm"), RBX::Http::WinInet);
+			RBX::Http c(guidify("http://www.lunarix.lol/Info/EULA.htm"), RBX::Http::WinInet);
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGet, boost::ref(c), false), RBX::Time::Interval(10));
 		}
 	
 		{
-			RBX::Http a(guidify("http://blahblah.lunarix.pw/this_should_fail.php"));
+			RBX::Http a(guidify("http://blahblah.lunarix.lol/this_should_fail.php"));
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGetFailure, boost::ref(a), false), RBX::Time::Interval(10));
-			RBX::Http b(guidify("http://blahblah.lunarix.pw/this_should_fail.php"), RBX::Http::WinHttp);
+			RBX::Http b(guidify("http://blahblah.lunarix.lol/this_should_fail.php"), RBX::Http::WinHttp);
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGetFailure, boost::ref(b), false), RBX::Time::Interval(10));
-			RBX::Http c(guidify("http://blahblah.lunarix.pw/this_should_fail.php"), RBX::Http::WinInet);
+			RBX::Http c(guidify("http://blahblah.lunarix.lol/this_should_fail.php"), RBX::Http::WinInet);
 			RBX_TEST_WITH_TIMEOUT(boost::bind(&testGetFailure, boost::ref(c), false), RBX::Time::Interval(10));
 		}
 		
@@ -200,7 +200,7 @@ BOOST_AUTO_TEST_CASE(API_PROXY_HTTP_SYNC_GET_TESTS)
 	RBX::DataModel::LegacyLock l(&dm, RBX::DataModelJob::Write);
 
 	RBX::Reflection::Tuple args;
-	dm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.pw/')", args);
+	dm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.lol/')", args);
 
 	NetworkFixture::startServer(dm);
 	RBX::HttpRbxApiService* apiService = RBX::ServiceProvider::create<RBX::HttpRbxApiService>(&dm);
@@ -233,7 +233,7 @@ BOOST_AUTO_TEST_CASE(API_PROXY_HTTP_ASYNC_GET_TESTS)
 	RBX::DataModel::LegacyLock l(&dm, RBX::DataModelJob::Write);
 
 	RBX::Reflection::Tuple args;
-	dm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.pw/')", args);
+	dm.execute("game:GetService('ContentProvider'):SetBaseUrl('http://www.lunarix.lol/')", args);
 
 	NetworkFixture::startServer(dm);
 	RBX::HttpRbxApiService* apiService = RBX::ServiceProvider::create<RBX::HttpRbxApiService>(&dm);

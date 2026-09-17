@@ -241,7 +241,7 @@ int main(int argc, char *argv[])
 	
 	// Platform independent settings
 	QApplication::setOrganizationName("Roblox");
-    QApplication::setOrganizationDomain("lunarix.pw");
+    QApplication::setOrganizationDomain("lunarix.lol");
     QApplication::setApplicationName("RobloxStudio");  
     QApplication::setApplicationVersion(RobloxSettings::getVersionString());
 

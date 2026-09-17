@@ -1787,6 +1787,18 @@
     <ClCompile Include="v8datamodel\Attachment.cpp">
       <Filter>Source Files\V8DataModel Source</Filter>
     </ClCompile>
+    <ClCompile Include="v8datamodel\VideoFrame.cpp">
+      <Filter>Source Files\V8DataModel Source</Filter>
+    </ClCompile>
+    <ClCompile Include="v8datamodel\VideoAudioOutput.cpp">
+      <Filter>Source Files\V8DataModel Source</Filter>
+    </ClCompile>
+    <ClCompile Include="v8datamodel\VideoPlayback.cpp">
+      <Filter>Source Files\V8DataModel Source</Filter>
+    </ClCompile>
+    <ClCompile Include="v8datamodel\VideoService.cpp">
+      <Filter>Source Files\V8DataModel Source</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Lua-5.1.4\src\lapi.h">
@@ -3672,6 +3684,18 @@
     </ClInclude>
     <ClInclude Include="include\v8datamodel\Attachment.h">
       <Filter>Header Files\V8DataModel Header</Filter>
+    </ClInclude>
+    <ClInclude Include="include\v8datamodel\VideoAudioOutput.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\v8datamodel\VideoFrame.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\v8datamodel\VideoPlayback.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\v8datamodel\VideoService.h">
+      <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>

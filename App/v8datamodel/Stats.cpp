@@ -473,8 +473,8 @@ static const bool jobsAsArray = true;
 			std::string baseUrl = baseUrlInput;
 
 			RBXASSERT(baseUrl.substr(0, 7) == "http://");
-			if (baseUrl.find("www.lunarix.pw") != std::string::npos)
-				baseUrl = "http://logging.service.lunarix.pw/";
+			if (baseUrl.find("www.lunarix.lol") != std::string::npos)
+				baseUrl = "http://logging.service.lunarix.lol/";
 			else
 				baseUrl.insert(7, "logging.service.");	// Inserted after http://
 			return baseUrl + "Gatherer/LogEntry?Shard=" + shard;
@@ -769,7 +769,7 @@ static const bool jobsAsArray = true;
 			/*
 			SettingsConsole.exe gametest get ClientSharedSettings
 			SettingsConsole.exe gametest set ClientSharedSettings.StatsGatheringScriptUrl=
-			SettingsConsole.exe gametest set ClientSharedSettings.StatsGatheringScriptUrl=http://logging.gametest.lunarix.pw/GameScript
+			SettingsConsole.exe gametest set ClientSharedSettings.StatsGatheringScriptUrl=http://logging.gametest.lunarix.lol/GameScript
 			*/
 			// TODO: This is a hack until we have a common way of getting the correct url
 			std::string baseUrl;

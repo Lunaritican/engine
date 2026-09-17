@@ -1,12 +1,7 @@
-﻿Build started 8/21/2026 7:54:59 AM.
+﻿Build started 9/13/2026 4:04:13 AM.
      1>Project "C:\Trunk2012\Build\Log\Log.vcxproj" on node 2 (Build target(s)).
        Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
-     1>ClCompile:
-         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /Iinclude /I..\Base\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /Zi /nologo /W3 /WX- /O2 /Ob2 /Oi /Oy- /D _MBCS /Gm- /EHsc /MD /GS- /arch:SSE2 /fp:fast /Zc:wchar_t /Zc:forScope /Fo"obj\Release\\" /Fd"obj\Release\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt /D "_SECURE_SCL=0" FastLog.cpp FastLogStream.cpp
-         FastLog.cpp
-         FastLogStream.cpp
-         Generating Code...
-       Lib:
+     1>Lib:
          C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\Lib.exe /OUT:"bin\Release\Log.lib" /NOLOGO obj\Release\FastLog.obj
          obj\Release\FastLogStream.obj
          Log.vcxproj -> C:\Trunk2012\Build\Log\bin\Release\Log.lib
@@ -14,4 +9,4 @@
 
 Build succeeded.
 
-Time Elapsed 00:00:15.08
+Time Elapsed 00:00:01.47

@@ -1,5 +1,51 @@
-﻿Build started 27-Jan-16 21:21:40.
+﻿Build started 9/15/2026 12:26:19 PM.
+     1>Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" on node 4 (Build target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     1>Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" (1) is building "C:\Trunk2012\Build\App\App.vcxproj" (2) on node 2 (GetTargetPath target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     2>Done Building Project "C:\Trunk2012\Build\App\App.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" (1) is building "C:\Trunk2012\Build\Network\Network.vcxproj" (6) on node 1 (GetTargetPath target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Network\Network.vcxproj" (GetTargetPath target(s)).
+     1>Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" (1) is building "C:\Trunk2012\Build\App\App.vcxproj" (2:2) on node 2 (GetNativeManifest target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     2>Done Building Project "C:\Trunk2012\Build\App\App.vcxproj" (GetNativeManifest target(s)).
+     1>Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" (1) is building "C:\Trunk2012\Build\Network\Network.vcxproj" (6:2) on node 1 (GetNativeManifest target(s)).
+       Project file contains ToolsVersion="14.0". This toolset may be unknown or missing, in which case you may be able to resolve this by installing the appropriate version of MSBuild, or the build may have been forced to a particular ToolsVersion for policy reasons. Treating the project as if it had ToolsVersion="4.0". For more information, please see http://go.microsoft.com/fwlink/?LinkId=291333.
+     6>Done Building Project "C:\Trunk2012\Build\Network\Network.vcxproj" (GetNativeManifest target(s)).
+     1>C:\Program Files (x86)\MSBuild\Microsoft.Cpp\v4.0\V110\Microsoft.CppBuild.targets(346,5): warning MSB8004: Output Directory does not end with a trailing slash.  This build instance will add the slash as it is required to allow proper evaluation of the Output Directory.
+     1>PreBuildEvent:
+         p4 edit tool/win32/*
+         :VCEnd
+         tool/win32/BuildCoreScripts.bat - file(s) not on client.
+         tool/win32/fmod.dll - file(s) not on client.
+         tool/win32/rsc.exe - file(s) not on client.
+         tool/win32/VMProtectSDK32.dll - file(s) not on client.
+       _PublishDLLDependency:
+         Copying C:\Trunk2012\Build\fmod\win32\fmod.dll
+         cmd.exe /C "C:\Users\Administrator\AppData\Local\Temp\2\tmp918b8cd47ae4429a89ca9659b841e750.cmd"
+         copy "C:\Trunk2012\Build\fmod\win32\fmod.dll" "C:\Trunk2012\Build\CoreScriptConverter2\tool\win32\"
+       _PublishDLLDependency:
+         Copying C:\Trunk2012\Build\VMProtect\VMProtectSDK32.dll
+         cmd.exe /C "C:\Users\Administrator\AppData\Local\Temp\2\tmp4e9cfd8b7cbc4bfeb2451358e75abb93.cmd"
+         copy "C:\Trunk2012\Build\VMProtect\VMProtectSDK32.dll" "C:\Trunk2012\Build\CoreScriptConverter2\tool\win32\"
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\bin\CL.exe /c /IC:\Trunk2012\Contribs\SDL2\include /IC:\Trunk2012\Contribs\boost_1_56_0\include /I..\App.BulletPhysics /I..\App\include /I..\Base\include /I..\Network\include /I..\Log\include /I..\Rendering\GfxBase\include /I..\Rendering\g3d\include /I..\Rendering\RbxG3D\include /I..\ClientShared /I..\fmod\api\inc /I. /ZI /nologo /W3 /WX- /sdl /Od /Oy- /D WIN32 /D _NOOPT /D NDEBUG /D _SECURE_SCL=0 /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MD /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"obj\NoOpt\\" /Fd"obj\NoOpt\vc110.pdb" /Gd /TP /analyze- /errorReport:prompt ..\App\script\LuaVMServer.cpp ..\ClientShared\DataModelEmptySerialize.cpp cscmain.cpp
+         cscmain.cpp
+         Using the /RTC option without specifying a debug runtime will lead to linker errors
+         Hint: go to the code generation options and switch to one of the debugging runtimes
+     1>c:\trunk2012\contribs\boost_1_56_0\include\boost\config\auto_link.hpp(111): fatal error C1189: #error :  "Incompatible build options"
+         DataModelEmptySerialize.cpp
+         Using the /RTC option without specifying a debug runtime will lead to linker errors
+         Hint: go to the code generation options and switch to one of the debugging runtimes
+     1>c:\trunk2012\contribs\boost_1_56_0\include\boost\config\auto_link.hpp(111): fatal error C1189: #error :  "Incompatible build options"
+         LuaVMServer.cpp
+         Using the /RTC option without specifying a debug runtime will lead to linker errors
+         Hint: go to the code generation options and switch to one of the debugging runtimes
+     1>c:\trunk2012\contribs\boost_1_56_0\include\boost\config\auto_link.hpp(111): fatal error C1189: #error :  "Incompatible build options"
+         Generating Code...
+     1>Done Building Project "C:\Trunk2012\Build\CoreScriptConverter2\CoreScriptConverter2.vcxproj" (Build target(s)) -- FAILED.
 
-Build succeeded.
+Build FAILED.
 
-Time Elapsed 00:00:00.01
+Time Elapsed 00:00:22.84

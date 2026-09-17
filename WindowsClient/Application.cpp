@@ -441,7 +441,7 @@ void Application::OnHelp()
 	if (!DFFlag::DontOpenWikiOnClient) 
 	{
 		ShellExecute(mainWindow, "open", "rundll32.exe", 
-			"url.dll,FileProtocolHandler http://wiki.lunarix.pw", NULL, SW_SHOWDEFAULT);
+			"url.dll,FileProtocolHandler http://wiki.lunarix.lol", NULL, SW_SHOWDEFAULT);
 	}
 }
 
@@ -756,7 +756,7 @@ bool Application::Initialize(HWND hWnd, HINSTANCE hInstance)
 	{
 		// Bootstrapper will wait for this event, to make sure that app was started
 		ATL::CEvent robloxStartedEvent;
-		if (robloxStartedEvent.Open(EVENT_MODIFY_STATE, FALSE, "www.lunarix.pw/robloxStartedEvent"))
+		if (robloxStartedEvent.Open(EVENT_MODIFY_STATE, FALSE, "www.lunarix.lol/robloxStartedEvent"))
 		{
 			robloxStartedEvent.Set();
 		}
@@ -1313,7 +1313,7 @@ void Application::waitForShowWindow(int delay)
 
 		// Bootstrapper will wait for this event, to make sure that app was started
 		ATL::CEvent robloxStartedEvent;
-		if (robloxStartedEvent.Open(EVENT_MODIFY_STATE, FALSE, "www.lunarix.pw/robloxStartedEvent"))
+		if (robloxStartedEvent.Open(EVENT_MODIFY_STATE, FALSE, "www.lunarix.lol/robloxStartedEvent"))
 		{
 			robloxStartedEvent.Set();
 		}
@@ -1352,7 +1352,7 @@ void Application::validateBootstrapperVersion()
 			if (pos == std::string::npos)
 				return;
 
-			// from www.lunarix.pw or www.gametest1.robloxlabs.com to setup.lunarix.pw or setup.gametest1.robloxlabs.com, etc...
+			// from www.lunarix.lol or www.gametest1.robloxlabs.com to setup.lunarix.lol or setup.gametest1.robloxlabs.com, etc...
 			installHost = "http://setup" + baseUrl.substr(pos+3);
 
 			{
